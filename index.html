@@ -21,7 +21,7 @@
 .ar-lead{font-size:15.5px!important;margin-bottom:12px!important}
 .ar-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 12px}
 .ar-q{background:#F6F1F6;background:color-mix(in srgb,var(--mostaza) 9%,#fff);border-radius:10px;padding:11px 14px 12px}
-.ar-q b{display:block;color:var(--mostaza);font-size:15.5px;line-height:1.3;margin-bottom:4px}
+.ar-q b{display:block;color:var(--acento-t,var(--mostaza));font-size:15.5px;line-height:1.3;margin-bottom:4px}
 .ar-q span{display:block;font-size:14px;line-height:1.45;color:var(--ink)}
 .ar-cierre{border-top:1.5px solid var(--line);padding-top:10px;font-size:14.5px!important;font-style:italic}
 @media (max-width:720px){.ar-grid{grid-template-columns:1fr;gap:8px}}
@@ -62,7 +62,7 @@ button{font-family:inherit}
 /* Apertura: título + lateral tintado, sin hueco entre ambos */
 .apertura{display:grid;grid-template-columns:1.6fr 1fr}
 .ap-tit{padding:40px 36px 26px 44px}
-.overline{font-weight:700;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mostaza);margin:0 0 14px}
+.overline{font-weight:700;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--acento-t,var(--mostaza));margin:0 0 14px}
 h1{font-family:var(--display);font-weight:800;font-size:64px;line-height:.98;letter-spacing:-.03em;color:var(--navy);margin:0 0 16px}
 .sub{font-size:17px;color:var(--muted);margin:0 0 18px;max-width:34em}
 .ilustracion{display:block;width:100%;height:auto;margin-top:6px}
@@ -80,14 +80,14 @@ h1{font-family:var(--display);font-weight:800;font-size:64px;line-height:.98;let
 .marco-txt p{margin:0 0 12px;font-size:14.5px;line-height:1.55;break-inside:avoid}
 .caso{margin-top:8px;display:flex;gap:14px;align-items:flex-start;background:var(--tint-2);border-left:3px solid var(--mostaza);padding:12px 16px}
 .caso p{margin:0;font-size:14.5px}
-.tag{flex:none;font-weight:700;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mostaza);padding-top:2px}
+.tag{flex:none;font-weight:700;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--acento-t,var(--mostaza));padding-top:2px}
 
 /* Pasos */
 .paso{display:grid;grid-template-columns:128px 1fr;border-top:1px solid var(--line-soft)}
 .margen{position:relative;padding:30px 0 0 44px}
 .margen::after{content:"";position:absolute;left:62px;top:96px;bottom:-30px;border-left:2px dotted var(--line)}
 .paso:last-of-type .margen::after{display:none}
-.num{display:block;font-family:var(--display);font-weight:800;font-size:54px;line-height:1;color:var(--mostaza);letter-spacing:-.04em}
+.num{display:block;font-family:var(--display);font-weight:800;font-size:54px;line-height:1;color:var(--acento-t,var(--mostaza));letter-spacing:-.04em}
 .rotulo{display:block;margin-top:8px;font-weight:700;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--navy);max-width:80px;line-height:1.25;position:relative;z-index:1;background:#fff;padding-bottom:6px}
 .cuerpo{padding:30px 44px 30px 6px;min-width:0}
 h2{font-family:var(--display);font-weight:700;font-size:30px;line-height:1.1;letter-spacing:-.02em;color:var(--navy);margin:2px 0 10px}
@@ -165,7 +165,7 @@ body.sin-ejemplos .ejemplo,body.sin-ejemplos .caso{display:none}
 #soloProducto{display:none}
 .bosq-ajustes{display:none;margin:4px 0 10px;background:var(--tint-2);border-radius:8px;padding:12px 16px 8px}
 .bosq-ajustes.on{display:block}
-.bosq-ajustes .aj-tit{margin:0 0 6px;font-weight:700;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mostaza)}
+.bosq-ajustes .aj-tit{margin:0 0 6px;font-weight:700;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--acento-t,var(--mostaza))}
 .bosq-ajustes ul{margin:0;padding-left:18px}
 .bosq-ajustes li{font-size:14px;color:#3A4160;margin:0 0 6px}
 [hidden]{display:none!important}
@@ -179,7 +179,7 @@ body.en-selector .tb-acciones,body.en-selector .tb-estado{display:none}
 .opcion--rec{border:2px solid var(--navy)}
 .op-tag{position:absolute;top:-11px;left:16px;background:var(--mostaza);color:#fff;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:4px}
 .op-top{display:flex;align-items:baseline;gap:8px}
-.op-num{font-family:var(--display);font-weight:800;font-size:54px;line-height:1;color:var(--mostaza);letter-spacing:-.04em}
+.op-num{font-family:var(--display);font-weight:800;font-size:54px;line-height:1;color:var(--acento-t,var(--mostaza));letter-spacing:-.04em}
 .op-unidad{font-weight:700;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--navy)}
 .op-nombre{font-family:var(--display);font-weight:700;font-size:27px;line-height:1.1;color:var(--navy);letter-spacing:-.02em;margin-top:6px}
 .op-tiempo{font-size:13.5px;font-weight:700;color:var(--muted)}
@@ -194,7 +194,7 @@ body.en-selector .tb-acciones,body.en-selector .tb-estado{display:none}
 .sel-guia-movil h4{font-family:var(--display);font-weight:700;font-size:15px;color:var(--navy);margin:14px 0 2px}
 .sel-guia-movil p{font-size:14.5px;color:var(--muted);margin:0}
 .entrada{padding:26px 44px 24px;border-top:1px solid var(--line-soft)}
-.entrada-tit{margin:0 0 8px;font-weight:700;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mostaza)}
+.entrada-tit{margin:0 0 8px;font-weight:700;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--acento-t,var(--mostaza))}
 .entrada p.lead{font-family:var(--display);font-weight:500;font-size:21px;line-height:1.35;letter-spacing:-.01em;color:var(--navy);margin:0 0 12px;max-width:36em}
 .entrada p{font-size:16px;margin:0 0 10px;max-width:42em}
 .entrada p:last-child{margin-bottom:0}
@@ -240,7 +240,7 @@ body.breve .ap-tit{padding-bottom:30px}
   .margen::after{display:none}
   .num{font-size:40px}
   .rotulo{max-width:none;margin-top:0}
-  .cuerpo{padding:6px 20px 24px}
+  .cuerpo,body.breve .cuerpo{padding:6px 20px 24px}
   h2{font-size:26px}
   .dos{grid-template-columns:1fr}
   .escala-btns{grid-template-columns:repeat(6,1fr);gap:6px}
@@ -363,9 +363,48 @@ body.breve .ap-tit{padding-bottom:30px}
   .chip[aria-pressed="true"]::before{content:"● "}
 }
 
+.barra-fija{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;align-items:center;justify-content:flex-end;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));pointer-events:none}
+.barra-fija > *{pointer-events:auto}
+.ayuda-fija{font:700 14px/1.2 var(--body);background:#fff;color:#8E2F22;border:2px solid #B5452F;border-radius:999px;padding:11px 16px;min-height:44px;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.14)}
+.ayuda-fija:focus-visible,.np-btn:focus-visible,.tel:focus-visible{outline:3px solid #8E2F22;outline-offset:2px}
+.nav-pasos{flex:1;display:flex;align-items:center;gap:8px;min-width:0}
+.nav-pasos[hidden]{display:none}
+.np-btn{font:700 15px/1.2 var(--body);min-height:44px;padding:10px 14px;border-radius:10px;border:2px solid var(--navy);background:#fff;color:var(--navy);cursor:pointer}
+.np-btn--sig{background:var(--navy);color:#fff}
+.np-btn[disabled]{opacity:.35;cursor:default}
+.np-cuenta{font:700 13.5px/1.2 var(--body);color:var(--ink);white-space:nowrap}
+body.uno .barra-fija{background:#fff;border-top:1.5px solid var(--line);box-shadow:0 -4px 16px rgba(0,0,0,.07)}
+body.uno .ayuda-fija{box-shadow:none;padding:9px 12px;font-size:13px}
+html .sheet{margin-bottom:84px}
+.dlg-fondo{position:fixed;inset:0;z-index:60;background:rgba(15,20,30,.55);display:flex;align-items:center;justify-content:center;padding:18px}
+.dlg-fondo[hidden]{display:none}
+.dlg{background:#fff;color:#1D2230;max-width:460px;width:100%;border-radius:16px;padding:22px 22px 20px;max-height:92vh;overflow:auto}
+.dlg h2{margin:0 0 8px;font-size:24px}
+.dlg p{margin:0 0 12px;font-size:15.5px;line-height:1.5}
+.dlg-nota{font-size:14.5px!important}
+.tel-lista{display:grid;gap:8px;margin:0 0 14px}
+.tel{display:flex;flex-direction:column;gap:2px;text-decoration:none;border:2px solid #C9B2AC;border-radius:12px;padding:11px 14px;color:#1D2230;background:#fff}
+.tel b{font-size:18px;color:#8E2F22}
+.tel span{font-size:14px;line-height:1.35}
+.tel--911{background:#8E2F22;border-color:#8E2F22;color:#fff}.tel--911 b{color:#fff}
+.pausa{display:none;margin:12px 0;border:2px solid #B5452F;border-radius:14px;background:#fff;padding:16px 18px;color:#1D2230}
+.pausa.on{display:block}
+.pausa{scroll-margin-top:120px}
+.pausa h3{margin:0 0 8px;font-size:19px;line-height:1.25;color:#8E2F22}
+.pausa p{margin:0 0 10px;font-size:15.5px;line-height:1.5;max-width:44em}
+.pausa .tel-lista{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.pausa-msj{border:1.5px dashed #B5452F;border-radius:10px;padding:10px 14px;font-weight:700}
+.pausa-acc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px!important}
+.pausa-acc .btn{text-decoration:none;display:inline-flex;align-items:center}
+.aviso-ios{margin:0 44px 10px;font-size:14px;line-height:1.45;color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:9px 14px;background:#fff}
+@media (max-width:720px){.aviso-ios{margin:0 14px 10px}}
+@media screen{body.uno #hoja > .fuera{display:none!important}}
+@media screen and (max-width:720px){body.en-medio .tb-acciones .tb-btn:not(#btnModo){display:none}}
+@media print{.barra-fija,.dlg-fondo,.pausa,.aviso-ios{display:none!important}html .sheet{margin-bottom:0}}
+
 :root{--navy:#0B4F4A;--navy-2:#13756C;--tint:#E3F1EE;--tint-2:#F1F8F6;--mostaza:#D9532C;--ink:#13201E;--muted:#4F625F;
   --line:#C5D8D4;--line-soft:#DCE9E6;--display:'Sora','Segoe UI',Arial,sans-serif}
-body.no{--mostaza:#D9532C}body.limite{--mostaza:#13857A}body.perdon{--mostaza:#8E4585}body.ayuda{--mostaza:#B87410}
+body.no{--mostaza:#BC4320}body.limite{--mostaza:#0F7268}body.perdon{--mostaza:#8E4585}body.ayuda{--mostaza:#8F5908}body.en-selector{--acento-t:#BC4320}
 body{background:#DDEBE8}
 .sheet{background:transparent;box-shadow:none;max-width:860px}
 .apertura{background:var(--navy);color:#fff;border-radius:24px;overflow:hidden;margin-bottom:14px;grid-template-columns:1.3fr 1fr}
@@ -381,7 +420,7 @@ h1{color:#fff;font-weight:800;letter-spacing:-.04em}
 .ap-datos .linea::placeholder{color:rgba(255,255,255,.55)}
 .entrada,.marco,.refs,.pie,.paso,.elige{background:#fff;border-radius:24px;margin:0 0 14px;border-top:0;box-shadow:0 1px 2px rgba(11,79,74,.08)}
 .entrada{border-left:8px solid var(--mostaza)}
-.entrada-tit{color:var(--mostaza)}
+.entrada-tit{color:var(--acento-t,var(--mostaza))}
 .paso{display:block;padding:24px 30px 22px}
 .margen{padding:0;display:flex;align-items:center;gap:12px;margin-bottom:8px}
 .margen::after{display:none}
@@ -394,7 +433,7 @@ h2{font-size:26px;font-weight:700;letter-spacing:-.03em}
 .chip,.escala-btns button,.btn,.tb-btn,.despl-btn{border-radius:999px}
 .chip[aria-pressed="true"],.escala-btns button[aria-pressed="true"]{background:var(--mostaza);border-color:var(--mostaza)}
 .ejemplo,.caso{border-left:0;border-radius:16px;background:var(--tint-2)}
-.tag,.ejemplo .tag{color:var(--mostaza)}
+.tag,.ejemplo .tag{color:var(--acento-t,var(--mostaza))}
 .nota{border-radius:16px;border-color:var(--mostaza)}
 .dos .col{border-radius:16px}
 .bosq{border:0;background:var(--tint);border-radius:24px 24px 24px 6px;padding:18px 20px 12px}
@@ -402,7 +441,7 @@ h2{font-size:26px;font-weight:700;letter-spacing:-.03em}
 .bosq-ajustes{background:#fff;border-radius:14px}
 .selector .elige h2{font-size:28px}
 .opcion{border-radius:22px;border:0;border-left:10px solid var(--c,var(--mostaza));box-shadow:0 1px 3px rgba(11,79,74,.12)}
-.opcion:nth-child(1){--c:#D9532C}.opcion:nth-child(2){--c:#13857A}.opcion:nth-child(3){--c:#8E4585}.opcion:nth-child(4){--c:#B87410}
+.opcion:nth-child(1){--c:#BC4320}.opcion:nth-child(2){--c:#0F7268}.opcion:nth-child(3){--c:#8E4585}.opcion:nth-child(4){--c:#8F5908}
 .opcion .op-num{color:var(--c)}
 .opcion .op-cta{background:var(--c)}
 .opcion:hover{border-color:var(--c)}
@@ -412,6 +451,15 @@ h2{font-size:26px;font-weight:700;letter-spacing:-.03em}
   .paso{padding:18px 18px}.sheet{padding-bottom:10px}}
 @media print{body{background:#fff}.entrada,.marco,.refs,.pie,.paso,.elige{box-shadow:none;border:1px solid var(--line-soft)}
   .paso{padding:14px 18px 10px}.margen{margin-bottom:4px}.num{width:30px;height:30px;font-size:14px}h2{font-size:20px}}
+
+.ar-q{display:flex;flex-direction:column}
+.ar-q .chips{margin-top:10px}
+.ar-q .chip{font-size:14px}
+.ar-lectura{border-radius:10px;padding:11px 14px;font-weight:700;font-size:15px!important;border:1.5px solid var(--line);background:#fff;color:var(--ink)}
+.ar-lectura--no{border-color:#B5452F;background:#FFF5F2;color:#8E2F22}
+.ar-lectura--duda{border-color:#8F5908;background:#FFF8EA;color:#6B4206}
+.ar-lectura--si{border-color:#0F7268;background:#EFF8F6;color:#0B4F4A}
+@media print{.ar-q .chips{margin-top:3px}.ar-q .chip{font-size:9.5px;padding:2px 6px}.ar-lectura{font-size:10.5px!important;padding:4px 8px}}
 </style>
 </head>
 <body class="en-selector">
@@ -420,13 +468,14 @@ h2{font-size:26px;font-weight:700;letter-spacing:-.03em}
   <span class="tb-estado" id="tbEstado">Lo que escribes se guarda solo en este dispositivo</span>
   <div class="tb-acciones">
     <button type="button" class="tb-btn" id="btnCambiar">Cambiar de guía</button>
+    <button type="button" class="tb-btn" id="btnModo" hidden>Ver paso a paso</button>
     <button type="button" class="tb-btn" id="btnPdf">Guardar PDF</button>
     <button type="button" class="tb-btn" id="btnWord">Descargar Word</button>
     <button type="button" class="tb-btn" id="btnEj">Ocultar ejemplos</button>
     <button type="button" class="tb-btn tb-btn--warn" id="btnLimpiar">Limpiar</button>
   </div>
-  <div class="tb-confirm" id="tbConfirm"><span>¿Borrar todo lo que escribiste en esta versión?</span>
-    <button type="button" class="tb-btn tb-btn--warn" id="tbSi">Sí, borrar</button>
+  <div class="tb-confirm" id="tbConfirm"><span>¿Qué quieres borrar? No se puede deshacer.</span>
+    <button type="button" class="tb-btn tb-btn--warn" id="tbSi">Solo esta guía</button><button type="button" class="tb-btn tb-btn--warn" id="tbTodo">Todo lo de esta herramienta</button>
     <button type="button" class="tb-btn" id="tbNo">Cancelar</button></div>
 </div>
 <div class="sheet selector" id="selector" role="main">
@@ -471,10 +520,33 @@ h2{font-size:26px;font-weight:700;letter-spacing:-.03em}
     <div class="opciones" style="--cols:2"><button type="button" class="opcion" data-elegir="no"><span class="op-top"><span class="op-num">7</span><span class="op-unidad">pasos</span></span><span class="op-nombre">Decir que no</span><span class="op-tiempo">Unos 5 minutos</span><span class="op-desc">Para responder a una petición sin justificarte de más, con una alternativa solo si la quieres ofrecer.</span><span class="op-pie"><span class="op-guardado">Tienes respuestas guardadas</span><span class="op-cta">Empezar</span></span></button><button type="button" class="opcion" data-elegir="limite"><span class="op-top"><span class="op-num">8</span><span class="op-unidad">pasos</span></span><span class="op-nombre">Poner un límite</span><span class="op-tiempo">De 5 a 10 minutos</span><span class="op-desc">Para pedir que algo deje de pasar y decir qué harás tú si se repite, cuidando la relación.</span><span class="op-pie"><span class="op-guardado">Tienes respuestas guardadas</span><span class="op-cta">Empezar</span></span></button><button type="button" class="opcion" data-elegir="perdon"><span class="op-top"><span class="op-num">7</span><span class="op-unidad">pasos</span></span><span class="op-nombre">Pedir perdón</span><span class="op-tiempo">De 5 a 10 minutos</span><span class="op-desc">Para reconocer un error, hacerte responsable y ofrecer reparar, sin excusas y sin hundirte.</span><span class="op-pie"><span class="op-guardado">Tienes respuestas guardadas</span><span class="op-cta">Empezar</span></span></button><button type="button" class="opcion" data-elegir="ayuda"><span class="op-top"><span class="op-num">7</span><span class="op-unidad">pasos</span></span><span class="op-nombre">Pedir ayuda</span><span class="op-tiempo">Unos 5 minutos</span><span class="op-desc">Para convertir «necesito ayuda» en una petición concreta, fácil de aceptar.</span><span class="op-pie"><span class="op-guardado">Tienes respuestas guardadas</span><span class="op-cta">Empezar</span></span></button></div>
     <div class="sel-guia-movil"><h4>¿Cuál elijo?</h4><p>La que se parezca más a lo que tienes que decir hoy. Si dudas entre dos, empieza por la que te cueste menos.</p><h4>Lo que escribes</h4><p>Se guarda solo en este dispositivo y por separado en cada guía.</p><h4>Antes de elegir</h4><p>Si la persona con quien vas a hablar te ha lastimado, amenazado o te da miedo, habla primero con tu terapeuta.</p></div>
   </section>
-  <footer class="pie">Material de trabajo en psicoterapia · Jesús Valenzuela · Tijuana, Baja California</footer>
+  <footer class="pie">Jesús Valenzuela, psicoterapeuta · Tijuana, Baja California · Material de trabajo en psicoterapia; no sustituye las sesiones.</footer>
 </div>
 <div class="sheet" id="hoja" role="main" hidden></div>
 <div id="soloProducto"></div>
+
+<div class="barra-fija" id="barraFija">
+  <div class="nav-pasos" id="navPasos" hidden>
+    <button type="button" class="np-btn" id="npAnt" aria-label="Paso anterior">Atrás</button>
+    <span class="np-cuenta" id="npCuenta" aria-live="polite"></span>
+    <button type="button" class="np-btn np-btn--sig" id="npSig">Siguiente</button>
+  </div>
+  <button type="button" class="ayuda-fija" id="btnAyuda" aria-haspopup="dialog">Ayuda 24 h</button>
+</div>
+<div class="dlg-fondo" id="dlgAyuda" hidden>
+  <div class="dlg" role="dialog" aria-modal="true" aria-labelledby="dlgTit">
+    <h2 id="dlgTit">Ayuda a cualquier hora</h2>
+    <p>Si tú o alguien cercano está en peligro, o si piensas en hacerte daño, no te quedes a solas con eso.</p>
+    <div class="tel-lista">
+      <a class="tel tel--911" href="tel:911"><b>911</b><span>Peligro inmediato</span></a>
+      <a class="tel" href="tel:8009112000"><b>800 911 2000</b><span>Línea de la Vida: apoyo emocional y crisis, gratis</span></a>
+      <a class="tel" href="tel:079"><b>079, opción 1</b><span>Línea de las Mujeres: violencia, gratis</span></a>
+    </div>
+    <p class="dlg-nota">Avísale también a tu terapeuta. Puede tardar en ver un mensaje: si es urgente, llama primero a uno de estos números.</p>
+    <button type="button" class="btn btn--ghost" id="dlgCerrar">Cerrar</button>
+  </div>
+</div>
+
 <template id="tpl-no">
   <section class="apertura">
     <div class="ap-tit">
@@ -513,9 +585,9 @@ h2{font-size:26px;font-weight:700;letter-spacing:-.03em}
   <section class="entrada"><p class="entrada-tit">Antes de empezar</p><p class="lead">Te piden algo y por dentro ya sabes que no quieres o no puedes. Pero decir que no se siente como fallarle a alguien, así que terminas diciendo que sí, o das tantas explicaciones que el no se pierde.</p><p>Decir que no es cuidar tu tiempo, tu energía y lo que te importa, y se puede hacer con respeto. Aquí vas a armar un no claro y amable, con una razón breve si quieres darla y una alternativa solo si de verdad quieres ofrecerla.</p></section>
   <section class="aviso-seg" role="note"><p><b>Si esta persona te ha lastimado, amenazado o controlado, o te da miedo cómo pueda reaccionar, no uses esta guía sola.</b> Decirle que no a alguien violento puede aumentar el riesgo. Habla primero con tu terapeuta para armar un plan que te cuide. Si estás en peligro, llama al 911.</p></section>
   <section class="marco"><details class="despl marco-bloque"><summary><span class="marco-tit">Por qué funciona</span><span class="despl-btn"><span class="ver">Leer</span><span class="ocultar">Ocultar</span></span></summary><div class="marco-txt"><p>Negarse con claridad es una habilidad de efectividad interpersonal: decir lo que quieres o no quieres, cuidando a la vez la relación y el respeto por ti (Linehan, 2015). El entrenamiento en asertividad tiene respaldo en distintos problemas clínicos, aunque hoy suele aparecer como parte de tratamientos más amplios (Speed et al., 2018).</p><p>Cuando cuesta decir que no, suelen mezclarse dos cosas: lo que te piden y lo que temes que piensen de ti si te niegas. Por eso la hoja las separa. Las justificaciones largas debilitan la respuesta y le dan a la otra persona algo que discutir; una razón breve, o ninguna, basta. Si insisten, repetir la misma respuesta con calma, sin argumentos nuevos, ayuda a sostenerla (Linehan, 2015).</p></div></details><div class="caso"><span class="tag">Caso del ejemplo</span><p>Los ejemplos siguen el caso de alguien a quien una compañera de trabajo le pide cubrir su turno del sábado, y ya tiene planes.</p></div></section>
-  <section class="paso" data-num="1" data-rotulo="Lo que me piden" data-titulo="¿Qué me están pidiendo?"><div class="margen"><span class="num">1</span><span class="rotulo">Lo que me piden</span></div><div class="cuerpo"><h2>¿Qué me están pidiendo?</h2><div class="bloque"><p class="preg">¿Quién me lo pide?</p><input type="text" class="linea" data-key="quien" aria-label="¿Quién me lo pide?"><p class="preg">¿Qué me pide?</p><p class="ayuda">Escríbelo empezando con un verbo, como se lo dirías: «cubrir tu turno del sábado», «prestarte el coche».</p><input type="text" class="linea" data-key="que_pide" aria-label="¿Qué me pide?"><div class="ejemplo"><span class="tag">Ejemplo</span><p>Mi compañera de trabajo · cubrir tu turno del sábado</p></div></div></div></section><section class="paso" data-num="2" data-rotulo="Mis razones" data-titulo="¿Por qué quiero decir que no?"><div class="margen"><span class="num">2</span><span class="rotulo">Mis razones</span></div><div class="cuerpo"><h2>¿Por qué quiero decir que no?</h2><div class="bloque"><div class="chips" role="group" aria-label="" data-key="razones" data-multi="1"><button type="button" class="chip" data-v="Ya tengo otro compromiso" aria-pressed="false">Ya tengo otro compromiso</button><button type="button" class="chip" data-v="No tengo tiempo o energía" aria-pressed="false">No tengo tiempo o energía</button><button type="button" class="chip" data-v="No me corresponde" aria-pressed="false">No me corresponde</button><button type="button" class="chip" data-v="Va contra lo que valoro" aria-pressed="false">Va contra lo que valoro</button><button type="button" class="chip" data-v="Me hace daño o me incomoda" aria-pressed="false">Me hace daño o me incomoda</button><button type="button" class="chip" data-v="Simplemente no quiero" aria-pressed="false">Simplemente no quiero</button></div><p class="nota">«Simplemente no quiero» también es una razón válida. No le debes a nadie una explicación detallada.</p><p class="preg">¿Quiero dar una razón en el mensaje?</p><div class="chips" role="group" aria-label="¿Quiero dar una razón en el mensaje?" data-key="dar_razon"><button type="button" class="chip" data-v="Sí, una breve" aria-pressed="false">Sí, una breve</button><button type="button" class="chip" data-v="No, solo el no" aria-pressed="false">No, solo el no</button></div><input type="text" class="linea" data-key="razon" aria-label="Tu razón en una frase" placeholder="Tu razón en una frase"><div class="ejemplo"><span class="tag">Ejemplo</span><p>Ya tengo otro compromiso · Sí, una breve: «ese día tengo un compromiso familiar»</p></div></div></div></section><section class="paso" data-num="3" data-rotulo="Lo que temo" data-titulo="¿Qué me cuesta de decir que no?"><div class="margen"><span class="num">3</span><span class="rotulo">Lo que temo</span></div><div class="cuerpo"><h2>¿Qué me cuesta de decir que no?</h2><div class="bloque"><div class="dos dos--par"><div class="col col--a"><p class="col-tit">Si digo que no, temo que…</p><textarea class="campo" data-key="temor_no" rows="2" style="--rows:2" aria-label="Si digo que no, temo que…"></textarea></div><div class="col col--b"><p class="col-tit">Si digo que sí, me va a costar…</p><textarea class="campo" data-key="costo_si" rows="2" style="--rows:2" aria-label="Si digo que sí, me va a costar…"></textarea></div></div><p class="ayuda">Poner las dos cosas lado a lado ayuda a ver que decir que sí también tiene un precio, aunque se note menos.</p><div class="ejemplo"><span class="tag">Ejemplo</span><p>Temo que piense que no me importa el equipo · Me va a costar cancelar la comida con mi familia y empezar la semana sin descanso.</p></div></div></div></section><section class="paso" data-num="4" data-rotulo="Alternativa" data-titulo="¿Quiero ofrecer algo a cambio?"><div class="margen"><span class="num">4</span><span class="rotulo">Alternativa</span></div><div class="cuerpo"><h2>¿Quiero ofrecer algo a cambio?</h2><div class="bloque"><div class="chips" role="group" aria-label="" data-key="alternativa_si"><button type="button" class="chip" data-v="No, solo decir que no" aria-pressed="false">No, solo decir que no</button><button type="button" class="chip" data-v="Sí, puedo ofrecer algo" aria-pressed="false">Sí, puedo ofrecer algo</button></div><input type="text" class="linea" data-key="alternativa" aria-label="Lo que sí puedo hacer, empezando con un verbo" placeholder="Lo que sí puedo hacer, empezando con un verbo"><p class="ayuda">Ofrece algo solo si de verdad quieres y puedes. Una alternativa que no deseas es otra forma de decir que sí.</p><div class="ejemplo"><span class="tag">Ejemplo</span><p>Sí: «cubrirte una hora el viernes en la tarde»</p></div></div></div></section><section class="paso" data-num="5" data-rotulo="Mi mensaje" data-titulo="Junta las piezas"><div class="margen"><span class="num">5</span><span class="rotulo">Mi mensaje</span></div><div class="cuerpo"><h2>Junta las piezas</h2><p class="intro">Presiona «Armar mi mensaje»: se junta con tus respuestas y se pule para que el no quede claro y amable. Debajo verás qué se ajustó.</p><div class="bloque"><p class="preg">¿Qué tono necesito?</p><div class="chips" role="group" aria-label="¿Qué tono necesito?" data-key="tono"><button type="button" class="chip" data-v="Amable y breve" aria-pressed="false">Amable y breve</button><button type="button" class="chip" data-v="Firme" aria-pressed="false">Firme</button><button type="button" class="chip" data-v="Muy firme: ya me lo pidió antes" aria-pressed="false">Muy firme: ya me lo pidió antes</button></div><p class="preg">¿Cómo lo voy a decir?</p><div class="chips" role="group" aria-label="¿Cómo lo voy a decir?" data-key="medio"><button type="button" class="chip" data-v="Mensaje escrito" aria-pressed="false">Mensaje escrito</button><button type="button" class="chip" data-v="En persona" aria-pressed="false">En persona</button><button type="button" class="chip" data-v="Llamada" aria-pressed="false">Llamada</button><button type="button" class="chip" data-v="Nota de voz" aria-pressed="false">Nota de voz</button></div><p class="preg">¿Cómo le hablas?</p><div class="chips" role="group" aria-label="¿Cómo le hablas?" data-key="trato"><button type="button" class="chip" data-v="Tú" aria-pressed="false">Tú</button><button type="button" class="chip" data-v="Usted" aria-pressed="false">Usted</button></div><p class="preg">¿Agrego una frase para empezar y otra para cerrar?</p><div class="chips" role="group" aria-label="¿Agrego una frase para empezar y otra para cerrar?" data-key="formula"><button type="button" class="chip" data-v="Sí" aria-pressed="false">Sí</button><button type="button" class="chip" data-v="No, solo el mensaje" aria-pressed="false">No, solo el mensaje</button></div><p class="preg">¿Qué tan fuerte es lo que siento ahora?</p><div class="chips" role="group" aria-label="¿Qué tan fuerte es lo que siento ahora?" data-key="intensidad_ahora"><button type="button" class="chip" data-v="Poco" aria-pressed="false">Poco</button><button type="button" class="chip" data-v="Regular" aria-pressed="false">Regular</button><button type="button" class="chip" data-v="Mucho" aria-pressed="false">Mucho</button></div><p class="nota">Si es mucho, puedes armar el mensaje, pero espera a que baje antes de enviarlo o decirlo.</p></div><div class="bloque"><div class="bosq"><div class="bosq-head"><p class="bosq-tit">Mi mensaje</p><button type="button" class="btn" id="btnArmar">Armar mi mensaje</button><button type="button" class="btn btn--ghost" id="btnCopiar">Copiar</button></div><div class="bosq-confirm" id="bosqConfirm"><span>Ya tienes un texto escrito aquí. ¿Lo reemplazo?</span><button type="button" class="btn btn--sm" id="bosqSi">Sí, reemplazar</button><button type="button" class="btn btn--ghost btn--sm" id="bosqNo">No, déjalo</button></div><textarea class="campo" id="bosquejo" data-key="bosquejo" rows="5" style="--rows:5" aria-label="Mi mensaje"></textarea><p class="bosq-msg" id="bosqMsg" aria-live="polite"></p><div class="bosq-ajustes" id="bosqAjustes" aria-live="polite"></div></div><div class="ejemplo"><span class="tag">Ejemplo</span><p>«Gracias por pensar en mí. Esta vez no voy a poder cubrir tu turno del sábado. Ese día tengo un compromiso familiar. Lo que sí puedo es cubrirte una hora el viernes en la tarde. Gracias por entender.»</p></div></div></div></section><section class="paso" data-num="6" data-rotulo="Si insiste" data-titulo="Prepárate para sostenerlo"><div class="margen"><span class="num">6</span><span class="rotulo">Si insiste</span></div><div class="cuerpo"><h2>Prepárate para sostenerlo</h2><div class="bloque"><p class="preg">Si insiste, ¿qué frase voy a repetir?</p><div class="chips chips--frases" role="group" aria-label="Si insiste, ¿qué frase voy a repetir?" data-key="repetir"><button type="button" class="chip" data-v="Entiendo que es importante para ti, y mi respuesta sigue siendo no." aria-pressed="false">Entiendo que es importante para ti, y mi respuesta sigue siendo no.</button><button type="button" class="chip" data-v="Ya lo pensé y no voy a poder." aria-pressed="false">Ya lo pensé y no voy a poder.</button><button type="button" class="chip" data-v="Te lo agradezco, pero no." aria-pressed="false">Te lo agradezco, pero no.</button></div><input type="text" class="linea" data-key="repetir_otra" aria-label="O escribe la tuya" placeholder="O escribe la tuya"><p class="ayuda">Repite la misma frase con calma, sin agregar razones nuevas: cada razón nueva es algo que se puede discutir.</p><p class="preg">¿Cuándo lo voy a decir?</p><input type="text" class="linea" data-key="cuando" aria-label="¿Cuándo lo voy a decir?"><p class="nota">Decir que no puede incomodar un rato. Esa incomodidad no significa que hiciste algo mal.</p></div></div></section><section class="paso" data-num="7" data-rotulo="Después" data-titulo="¿Cómo salió?"><div class="margen"><span class="num">7</span><span class="rotulo">Después</span></div><div class="cuerpo"><h2>¿Cómo salió?</h2><p class="intro">Llénalo cuando ya lo hayas dicho o enviado. Comparar lo que temías con lo que de verdad pasó le quita fuerza a la voz crítica.</p><div class="bloque"><p class="preg">¿Cómo salió?</p><div class="chips" role="group" aria-label="¿Cómo salió?" data-key="resultado"><button type="button" class="chip" data-v="Mejor de lo que temía" aria-pressed="false">Mejor de lo que temía</button><button type="button" class="chip" data-v="Más o menos como esperaba" aria-pressed="false">Más o menos como esperaba</button><button type="button" class="chip" data-v="Peor de lo que temía" aria-pressed="false">Peor de lo que temía</button><button type="button" class="chip" data-v="Todavía no lo digo" aria-pressed="false">Todavía no lo digo</button></div><p class="preg">¿Qué aprendí para la próxima vez?</p><input type="text" class="linea" data-key="aprendi" aria-label="¿Qué aprendí para la próxima vez?"><div class="retiro"><p class="retiro-tit">Esta hoja es un apoyo, no un requisito</p><p>Úsala para los mensajes que más te cuestan. Cuando notes que ya te sale, prueba hacerte las preguntas en la cabeza, sin la hoja. Si te das cuenta de que no envías nada sin pasar antes por aquí, coméntalo en consulta: la idea es que cada vez la necesites menos.</p></div></div></div></section>
+  <section class="paso" data-num="1" data-rotulo="Lo que me piden" data-titulo="¿Qué me están pidiendo?"><div class="margen"><span class="num">1</span><span class="rotulo">Lo que me piden</span></div><div class="cuerpo"><h2>¿Qué me están pidiendo?</h2><div class="bloque"><p class="preg">¿Quién me lo pide?</p><input type="text" class="linea" data-key="quien" aria-label="¿Quién me lo pide?"><p class="preg">¿Qué me pide?</p><p class="ayuda">Escríbelo empezando con un verbo, como se lo dirías: «cubrir tu turno del sábado», «prestarte el coche».</p><input type="text" class="linea" data-key="que_pide" aria-label="¿Qué me pide?"><div class="ejemplo"><span class="tag">Ejemplo</span><p>Mi compañera de trabajo · cubrir tu turno del sábado</p></div></div></div></section><section class="paso" data-num="2" data-rotulo="Mis razones" data-titulo="¿Por qué quiero decir que no?"><div class="margen"><span class="num">2</span><span class="rotulo">Mis razones</span></div><div class="cuerpo"><h2>¿Por qué quiero decir que no?</h2><div class="bloque"><div class="chips" role="group" aria-label="" data-key="razones" data-multi="1"><button type="button" class="chip" data-v="Ya tengo otro compromiso" aria-pressed="false">Ya tengo otro compromiso</button><button type="button" class="chip" data-v="No tengo tiempo o energía" aria-pressed="false">No tengo tiempo o energía</button><button type="button" class="chip" data-v="No me corresponde" aria-pressed="false">No me corresponde</button><button type="button" class="chip" data-v="Va contra lo que valoro" aria-pressed="false">Va contra lo que valoro</button><button type="button" class="chip" data-v="Me hace daño o me incomoda" aria-pressed="false">Me hace daño o me incomoda</button><button type="button" class="chip" data-v="Simplemente no quiero" aria-pressed="false">Simplemente no quiero</button></div><p class="nota">«Simplemente no quiero» también es una razón válida. No le debes a nadie una explicación detallada.</p><p class="preg">¿Quiero dar una razón en el mensaje?</p><div class="chips" role="group" aria-label="¿Quiero dar una razón en el mensaje?" data-key="dar_razon"><button type="button" class="chip" data-v="Sí, una breve" aria-pressed="false">Sí, una breve</button><button type="button" class="chip" data-v="No, solo el no" aria-pressed="false">No, solo el no</button></div><input type="text" class="linea" data-key="razon" aria-label="Tu razón en una frase" placeholder="Tu razón en una frase"><div class="ejemplo"><span class="tag">Ejemplo</span><p>Ya tengo otro compromiso · Sí, una breve: «ese día tengo un compromiso familiar»</p></div></div></div></section><section class="paso" data-num="3" data-rotulo="Lo que temo" data-titulo="¿Qué me cuesta de decir que no?"><div class="margen"><span class="num">3</span><span class="rotulo">Lo que temo</span></div><div class="cuerpo"><h2>¿Qué me cuesta de decir que no?</h2><div class="bloque"><div class="dos dos--par"><div class="col col--a"><p class="col-tit">Si digo que no, temo que…</p><textarea class="campo" data-key="temor_no" rows="2" style="--rows:2" aria-label="Si digo que no, temo que…"></textarea></div><div class="col col--b"><p class="col-tit">Si digo que sí, me va a costar…</p><textarea class="campo" data-key="costo_si" rows="2" style="--rows:2" aria-label="Si digo que sí, me va a costar…"></textarea></div></div><p class="ayuda">Poner las dos cosas lado a lado ayuda a ver que decir que sí también tiene un precio, aunque se note menos.</p><div class="ejemplo"><span class="tag">Ejemplo</span><p>Temo que piense que no me importa el equipo · Me va a costar cancelar la comida con mi familia y empezar la semana sin descanso.</p></div></div></div></section><section class="paso" data-num="4" data-rotulo="Alternativa" data-titulo="¿Quiero ofrecer algo a cambio?"><div class="margen"><span class="num">4</span><span class="rotulo">Alternativa</span></div><div class="cuerpo"><h2>¿Quiero ofrecer algo a cambio?</h2><div class="bloque"><div class="chips" role="group" aria-label="" data-key="alternativa_si"><button type="button" class="chip" data-v="No, solo decir que no" aria-pressed="false">No, solo decir que no</button><button type="button" class="chip" data-v="Sí, puedo ofrecer algo" aria-pressed="false">Sí, puedo ofrecer algo</button></div><input type="text" class="linea" data-key="alternativa" aria-label="Lo que sí puedo hacer, empezando con un verbo" placeholder="Lo que sí puedo hacer, empezando con un verbo"><p class="ayuda">Ofrece algo solo si de verdad quieres y puedes. Una alternativa que no deseas es otra forma de decir que sí.</p><div class="ejemplo"><span class="tag">Ejemplo</span><p>Sí: «cubrirte una hora el viernes en la tarde»</p></div></div></div></section><section class="paso" data-num="5" data-rotulo="Mi mensaje" data-titulo="Junta las piezas"><div class="margen"><span class="num">5</span><span class="rotulo">Mi mensaje</span></div><div class="cuerpo"><h2>Junta las piezas</h2><p class="intro">Presiona «Armar mi mensaje»: se junta con tus respuestas y se pule para que el no quede claro y amable. Debajo verás qué se ajustó.</p><div class="bloque"><p class="preg">¿Qué tono necesito?</p><div class="chips" role="group" aria-label="¿Qué tono necesito?" data-key="tono"><button type="button" class="chip" data-v="Amable y breve" aria-pressed="false">Amable y breve</button><button type="button" class="chip" data-v="Firme" aria-pressed="false">Firme</button><button type="button" class="chip" data-v="Muy firme: ya me lo pidió antes" aria-pressed="false">Muy firme: ya me lo pidió antes</button></div><p class="preg">¿Cómo lo voy a decir?</p><div class="chips" role="group" aria-label="¿Cómo lo voy a decir?" data-key="medio"><button type="button" class="chip" data-v="Mensaje escrito" aria-pressed="false">Mensaje escrito</button><button type="button" class="chip" data-v="En persona" aria-pressed="false">En persona</button><button type="button" class="chip" data-v="Llamada" aria-pressed="false">Llamada</button><button type="button" class="chip" data-v="Nota de voz" aria-pressed="false">Nota de voz</button></div><p class="preg">¿Te da miedo cómo pueda reaccionar esa persona?</p><div class="chips" role="group" aria-label="¿Te da miedo cómo pueda reaccionar esa persona?" data-key="miedo"><button type="button" class="chip" data-v="No" aria-pressed="false">No</button><button type="button" class="chip" data-v="Sí" aria-pressed="false">Sí</button></div><p class="preg">¿Cómo le hablas?</p><div class="chips" role="group" aria-label="¿Cómo le hablas?" data-key="trato"><button type="button" class="chip" data-v="Tú" aria-pressed="false">Tú</button><button type="button" class="chip" data-v="Usted" aria-pressed="false">Usted</button></div><p class="preg">¿Agrego una frase para empezar y otra para cerrar?</p><div class="chips" role="group" aria-label="¿Agrego una frase para empezar y otra para cerrar?" data-key="formula"><button type="button" class="chip" data-v="Sí" aria-pressed="false">Sí</button><button type="button" class="chip" data-v="No, solo el mensaje" aria-pressed="false">No, solo el mensaje</button></div><p class="preg">¿Qué tan fuerte es lo que siento ahora?</p><div class="chips" role="group" aria-label="¿Qué tan fuerte es lo que siento ahora?" data-key="intensidad_ahora"><button type="button" class="chip" data-v="Poco" aria-pressed="false">Poco</button><button type="button" class="chip" data-v="Regular" aria-pressed="false">Regular</button><button type="button" class="chip" data-v="Mucho" aria-pressed="false">Mucho</button><button type="button" class="chip" data-v="Tanto que pienso en hacerme daño" aria-pressed="false">Tanto que pienso en hacerme daño</button></div><p class="nota">Si es mucho, puedes armar el mensaje, pero espera a que baje antes de enviarlo o decirlo.</p></div><div class="bloque"><div class="bosq"><div class="bosq-head"><p class="bosq-tit">Mi mensaje</p><button type="button" class="btn" id="btnArmar">Armar mi mensaje</button><button type="button" class="btn btn--ghost" id="btnCopiar">Copiar</button></div><div class="bosq-confirm" id="bosqConfirm"><span>Ya tienes un texto escrito aquí. ¿Lo reemplazo?</span><button type="button" class="btn btn--sm" id="bosqSi">Sí, reemplazar</button><button type="button" class="btn btn--ghost btn--sm" id="bosqNo">No, déjalo</button></div><textarea class="campo" id="bosquejo" data-key="bosquejo" rows="5" style="--rows:5" aria-label="Mi mensaje"></textarea><p class="bosq-msg" id="bosqMsg" aria-live="polite"></p><div class="bosq-ajustes" id="bosqAjustes" aria-live="polite"></div></div><div class="ejemplo"><span class="tag">Ejemplo</span><p>«Gracias por pensar en mí. Esta vez no voy a poder cubrir tu turno del sábado. Ese día tengo un compromiso familiar. Lo que sí puedo es cubrirte una hora el viernes en la tarde. Gracias por entender.»</p></div></div></div></section><section class="paso" data-num="6" data-rotulo="Si insiste" data-titulo="Prepárate para sostenerlo"><div class="margen"><span class="num">6</span><span class="rotulo">Si insiste</span></div><div class="cuerpo"><h2>Prepárate para sostenerlo</h2><div class="bloque"><p class="preg">Si insiste, ¿qué frase voy a repetir?</p><div class="chips chips--frases" role="group" aria-label="Si insiste, ¿qué frase voy a repetir?" data-key="repetir"><button type="button" class="chip" data-v="Entiendo que es importante para ti, y mi respuesta sigue siendo no." aria-pressed="false">Entiendo que es importante para ti, y mi respuesta sigue siendo no.</button><button type="button" class="chip" data-v="Ya lo pensé y no voy a poder." aria-pressed="false">Ya lo pensé y no voy a poder.</button><button type="button" class="chip" data-v="Te lo agradezco, pero no." aria-pressed="false">Te lo agradezco, pero no.</button></div><input type="text" class="linea" data-key="repetir_otra" aria-label="O escribe la tuya" placeholder="O escribe la tuya"><p class="ayuda">Repite la misma frase con calma, sin agregar razones nuevas: cada razón nueva es algo que se puede discutir.</p><p class="preg">¿Cuándo lo voy a decir?</p><input type="text" class="linea" data-key="cuando" aria-label="¿Cuándo lo voy a decir?"><p class="nota">Decir que no puede incomodar un rato. Esa incomodidad no significa que hiciste algo mal.</p></div></div></section><section class="paso" data-num="7" data-rotulo="Después" data-titulo="¿Cómo salió?"><div class="margen"><span class="num">7</span><span class="rotulo">Después</span></div><div class="cuerpo"><h2>¿Cómo salió?</h2><p class="intro">Llénalo cuando ya lo hayas dicho o enviado. Comparar lo que temías con lo que de verdad pasó le quita fuerza a la voz crítica.</p><div class="bloque"><p class="preg">¿Cómo salió?</p><div class="chips" role="group" aria-label="¿Cómo salió?" data-key="resultado"><button type="button" class="chip" data-v="Mejor de lo que temía" aria-pressed="false">Mejor de lo que temía</button><button type="button" class="chip" data-v="Más o menos como esperaba" aria-pressed="false">Más o menos como esperaba</button><button type="button" class="chip" data-v="Peor de lo que temía" aria-pressed="false">Peor de lo que temía</button><button type="button" class="chip" data-v="Todavía no lo digo" aria-pressed="false">Todavía no lo digo</button></div><p class="preg">¿Qué aprendí para la próxima vez?</p><input type="text" class="linea" data-key="aprendi" aria-label="¿Qué aprendí para la próxima vez?"><div class="retiro"><p class="retiro-tit">Esta hoja es un apoyo, no un requisito</p><p>Úsala para los mensajes que más te cuestan. Cuando notes que ya te sale, prueba hacerte las preguntas en la cabeza, sin la hoja. Si te das cuenta de que no envías nada sin pasar antes por aquí, coméntalo en consulta: la idea es que cada vez la necesites menos.</p></div></div></div></section>
   <details class="despl refs" id="refs"><summary><span class="refs-tit">Referencias</span><span class="despl-btn"><span class="ver">Ver referencias (2)</span><span class="ocultar">Ocultar referencias</span></span></summary><ul><li>Linehan, M. M. (2015). <i>DBT skills training manual</i> (2.ª ed.). Guilford Press.</li><li>Speed, B. C., Goldstein, B. L. y Goldfried, M. R. (2018). Assertiveness training: A forgotten evidence-based treatment. <i>Clinical Psychology: Science and Practice, 25</i>(1), e12216. https://doi.org/10.1111/cpsp.12216</li></ul></details>
-  <footer class="pie">Material de trabajo en psicoterapia · Jesús Valenzuela · Tijuana, Baja California</footer>
+  <footer class="pie">Jesús Valenzuela, psicoterapeuta · Tijuana, Baja California · Material de trabajo en psicoterapia; no sustituye las sesiones.</footer>
 </template>
 <template id="tpl-limite">
   <section class="apertura">
@@ -555,9 +627,9 @@ h2{font-size:26px;font-weight:700;letter-spacing:-.03em}
   <section class="entrada"><p class="entrada-tit">Antes de empezar</p><p class="lead">Hay algo que se repite y te molesta, te cansa o te lastima. Lo has dejado pasar varias veces esperando que la otra persona lo note, pero no cambia, y cada vez cuesta más callarlo.</p><p>Un límite no es un castigo, ni una amenaza, ni una agresión. Es decir con claridad qué necesitas y qué vas a hacer tú si la situación se repite. Aquí lo vas a ordenar para decirlo con calma, cuidando también la relación.</p></section>
   <section class="aviso-seg" role="note"><p><b>Si esta persona te ha lastimado, amenazado o controlado, o te da miedo cómo pueda reaccionar, no uses esta guía sola.</b> Poner un límite a alguien violento puede aumentar el riesgo. Habla primero con tu terapeuta para armar un plan que te cuide. Si estás en peligro, llama al 911.</p><p><b>La violencia, la agresión y el castigo no son límites.</b> Gritar, insultar, golpear, amenazar, humillar, castigar con el silencio o quitarle algo a alguien para que sufra son formas de violencia, aunque se presenten como límites. Un límite dice cómo te vas a cuidar tú, no cómo hacer sufrir a la otra persona.</p></section>
   <section class="marco"><details class="despl marco-bloque"><summary><span class="marco-tit">Por qué funciona</span><span class="despl-btn"><span class="ver">Leer</span><span class="ocultar">Ocultar</span></span></summary><div class="marco-txt"><p>Poner un límite junta dos objetivos de la efectividad interpersonal: conseguir un cambio y cuidar el respeto por ti, sin descuidar la relación (Linehan, 2015). Por eso la hoja te pide describir la conducta concreta, decir cómo te afecta y pedir algo que la otra persona pueda hacer. Calificarla («eres un desconsiderado») suele provocar defensa en lugar de escucha (Rosenberg, 2015).</p><p>La parte que más se olvida es la última: un límite habla de lo que tú vas a hacer, no de lo que obligas a hacer al otro. «Si llegas sin avisar, no voy a poder recibirte» depende de ti; «no vas a volver a venir» no. Por eso conviene elegir solo consecuencias que de verdad puedas sostener.</p><p>Por la misma razón, la violencia, la agresión y el castigo no son límites: buscan que la otra persona sufra o tenga miedo, y suelen aumentar el conflicto en lugar de resolverlo. Con alguien que ha sido violento, poner un límite requiere un plan de seguridad, y conviene armarlo en terapia antes de decir nada.</p></div></details><div class="caso"><span class="tag">Caso del ejemplo</span><p>Los ejemplos siguen el caso de alguien cuyo hermano llega a su casa sin avisar, varias veces al mes.</p></div></section>
-  <section class="paso" data-num="1" data-rotulo="Lo que pasa" data-titulo="¿Qué está pasando que no quiero que siga?"><div class="margen"><span class="num">1</span><span class="rotulo">Lo que pasa</span></div><div class="cuerpo"><h2>¿Qué está pasando que no quiero que siga?</h2><div class="bloque"><p class="preg">¿Con quién es?</p><input type="text" class="linea" data-key="quien" aria-label="¿Con quién es?"><p class="preg">¿Qué hace, cuándo y cada cuánto?</p><p class="ayuda">Describe la conducta, no a la persona: lo que haría una cámara.</p><textarea class="campo" data-key="hechos" rows="2" style="--rows:2" aria-label="¿Qué hace, cuándo y cada cuánto?"></textarea><div class="ejemplo"><span class="tag">Ejemplo</span><p>Mi hermano · Llega a mi casa sin avisar, unas tres veces al mes.</p></div></div></div></section><section class="paso" data-num="2" data-rotulo="Cómo me afecta" data-titulo="¿Qué me provoca?"><div class="margen"><span class="num">2</span><span class="rotulo">Cómo me afecta</span></div><div class="cuerpo"><h2>¿Qué me provoca?</h2><div class="bloque"><p class="preg">¿Cómo me afecta, en concreto?</p><p class="ayuda">Tiempo, descanso, planes, dinero, privacidad.</p><textarea class="campo" data-key="efecto" rows="2" style="--rows:2" aria-label="¿Cómo me afecta, en concreto?"></textarea><p class="preg">¿Qué siento?</p><div class="chips" role="group" aria-label="¿Qué siento?" data-key="emociones" data-multi="1"><button type="button" class="chip" data-v="Enojo" aria-pressed="false">Enojo</button><button type="button" class="chip" data-v="Tristeza" aria-pressed="false">Tristeza</button><button type="button" class="chip" data-v="Miedo" aria-pressed="false">Miedo</button><button type="button" class="chip" data-v="Preocupación" aria-pressed="false">Preocupación</button><button type="button" class="chip" data-v="Vergüenza" aria-pressed="false">Vergüenza</button><button type="button" class="chip" data-v="Culpa" aria-pressed="false">Culpa</button><button type="button" class="chip" data-v="Frustración" aria-pressed="false">Frustración</button><button type="button" class="chip" data-v="Confusión" aria-pressed="false">Confusión</button><button type="button" class="chip" data-v="Decepción" aria-pressed="false">Decepción</button><button type="button" class="chip" data-v="Cansancio" aria-pressed="false">Cansancio</button></div><div class="otra"><span>Otra:</span><input type="text" class="linea" data-key="emociones_otra" aria-label="Otra"></div><div class="ejemplo"><span class="tag">Ejemplo</span><p>Tengo que dejar lo que estoy haciendo y pierdo el poco tiempo de descanso que tengo · Frustración y enojo</p></div></div></div></section><section class="paso" data-num="3" data-rotulo="Lo que necesito" data-titulo="¿Qué necesito en lugar de eso?"><div class="margen"><span class="num">3</span><span class="rotulo">Lo que necesito</span></div><div class="cuerpo"><h2>¿Qué necesito en lugar de eso?</h2><div class="bloque"><p class="ayuda">Pide algo que sí pueda hacer, dicho en positivo: «que me avises un día antes» en vez de «que ya no llegues así».</p><textarea class="campo" data-key="peticion" rows="2" style="--rows:2" aria-label="Respuesta"></textarea><div class="ejemplo"><span class="tag">Ejemplo</span><p>Que me avises un día antes para ver si puedo recibirte.</p></div></div></div></section><section class="paso" data-num="4" data-rotulo="Lo que haré" data-titulo="Si vuelve a pasar, ¿qué voy a hacer yo?"><div class="margen"><span class="num">4</span><span class="rotulo">Lo que haré</span></div><div class="cuerpo"><h2>Si vuelve a pasar, ¿qué voy a hacer yo?</h2><div class="bloque"><p class="ayuda">Algo que dependa de ti y que de verdad estés dispuesto o dispuesta a hacer. Nunca algo que lastime: gritar, insultar, golpear, amenazar o castigar no son límites.</p><textarea class="campo" data-key="consecuencia" rows="2" style="--rows:2" aria-label="Respuesta"></textarea><div class="checks" data-key="revisa_consec"><label class="check"><input type="checkbox"><span>Depende de mí, no de que la otra persona cambie.</span></label><label class="check"><input type="checkbox"><span>De verdad lo voy a hacer si hace falta.</span></label><label class="check"><input type="checkbox"><span>No es un castigo ni una amenaza: es cuidarme.</span></label><label class="check"><input type="checkbox"><span>No lastima, no humilla y no amenaza.</span></label></div><div class="ejemplo"><span class="tag">Ejemplo</span><p>Te voy a pedir que lo dejemos para otro día.</p></div></div></div></section><section class="paso" data-num="5" data-rotulo="La relación" data-titulo="¿Qué valoro de esta relación?"><div class="margen"><span class="num">5</span><span class="rotulo">La relación</span></div><div class="cuerpo"><h2>¿Qué valoro de esta relación?</h2><div class="bloque"><p class="ayuda">Decirlo ayuda a que el límite se escuche como un cuidado de la relación y no como un rechazo.</p><input type="text" class="linea" data-key="valoro" aria-label="Respuesta"><div class="ejemplo"><span class="tag">Ejemplo</span><p>Me gusta que nos veamos y quiero que siga siendo así.</p></div></div></div></section><section class="paso" data-num="6" data-rotulo="Mi mensaje" data-titulo="Junta las piezas"><div class="margen"><span class="num">6</span><span class="rotulo">Mi mensaje</span></div><div class="cuerpo"><h2>Junta las piezas</h2><p class="intro">Presiona «Armar mi mensaje»: se ordena así: lo que valoras, lo que pasa, cómo te afecta, lo que pides y lo que harás. Debajo verás qué se ajustó.</p><div class="bloque"><p class="preg">¿Cómo lo voy a decir?</p><div class="chips" role="group" aria-label="¿Cómo lo voy a decir?" data-key="medio"><button type="button" class="chip" data-v="Mensaje escrito" aria-pressed="false">Mensaje escrito</button><button type="button" class="chip" data-v="En persona" aria-pressed="false">En persona</button><button type="button" class="chip" data-v="Llamada" aria-pressed="false">Llamada</button><button type="button" class="chip" data-v="Nota de voz" aria-pressed="false">Nota de voz</button></div><p class="preg">¿Cómo le hablas?</p><div class="chips" role="group" aria-label="¿Cómo le hablas?" data-key="trato"><button type="button" class="chip" data-v="Tú" aria-pressed="false">Tú</button><button type="button" class="chip" data-v="Usted" aria-pressed="false">Usted</button></div><p class="preg">¿Agrego una frase para empezar y otra para cerrar?</p><div class="chips" role="group" aria-label="¿Agrego una frase para empezar y otra para cerrar?" data-key="formula"><button type="button" class="chip" data-v="Sí" aria-pressed="false">Sí</button><button type="button" class="chip" data-v="No, solo el mensaje" aria-pressed="false">No, solo el mensaje</button></div><p class="preg">¿Qué tan fuerte es lo que siento ahora?</p><div class="chips" role="group" aria-label="¿Qué tan fuerte es lo que siento ahora?" data-key="intensidad_ahora"><button type="button" class="chip" data-v="Poco" aria-pressed="false">Poco</button><button type="button" class="chip" data-v="Regular" aria-pressed="false">Regular</button><button type="button" class="chip" data-v="Mucho" aria-pressed="false">Mucho</button></div><p class="nota">Si es mucho, puedes armar el mensaje, pero espera a que baje antes de enviarlo o decirlo.</p></div><div class="bloque"><div class="bosq"><div class="bosq-head"><p class="bosq-tit">Mi mensaje</p><button type="button" class="btn" id="btnArmar">Armar mi mensaje</button><button type="button" class="btn btn--ghost" id="btnCopiar">Copiar</button></div><div class="bosq-confirm" id="bosqConfirm"><span>Ya tienes un texto escrito aquí. ¿Lo reemplazo?</span><button type="button" class="btn btn--sm" id="bosqSi">Sí, reemplazar</button><button type="button" class="btn btn--ghost btn--sm" id="bosqNo">No, déjalo</button></div><textarea class="campo" id="bosquejo" data-key="bosquejo" rows="6" style="--rows:6" aria-label="Mi mensaje"></textarea><p class="bosq-msg" id="bosqMsg" aria-live="polite"></p><div class="bosq-ajustes" id="bosqAjustes" aria-live="polite"></div></div><div class="ejemplo"><span class="tag">Ejemplo</span><p>«¿Tienes un momento? Quiero hablar contigo de algo importante para mí. Me gusta que nos veamos y quiero que siga siendo así. Varias veces has llegado a mi casa sin avisar. Cuando pasa, tengo que dejar lo que estoy haciendo y pierdo mi descanso. Te pido que me avises un día antes. Si llegas sin avisar, te voy a pedir que lo dejemos para otro día. Gracias por escucharme.»</p></div></div></div></section><section class="paso" data-num="7" data-rotulo="Antes de decirlo" data-titulo="Revisa y prepárate"><div class="margen"><span class="num">7</span><span class="rotulo">Antes de decirlo</span></div><div class="cuerpo"><h2>Revisa y prepárate</h2><div class="bloque"><div class="checks" data-key="revision"><label class="check"><input type="checkbox"><span>Describe lo que hace, no cómo es.</span></label><label class="check"><input type="checkbox"><span>Pide algo concreto que pueda hacer.</span></label><label class="check"><input type="checkbox"><span>Lo que haré depende de mí.</span></label><label class="check"><input type="checkbox"><span>Lo puedo decir con calma.</span></label></div><p class="preg">¿Cuándo lo voy a decir?</p><input type="text" class="linea" data-key="cuando" aria-label="¿Cuándo lo voy a decir?"><p class="nota">Es posible que la otra persona se moleste al principio. Un límite no necesita su aprobación para ser válido.</p></div></div></section><section class="paso" data-num="8" data-rotulo="Después" data-titulo="¿Cómo salió?"><div class="margen"><span class="num">8</span><span class="rotulo">Después</span></div><div class="cuerpo"><h2>¿Cómo salió?</h2><p class="intro">Llénalo cuando ya lo hayas dicho o enviado. Comparar lo que temías con lo que de verdad pasó le quita fuerza a la voz crítica.</p><div class="bloque"><p class="preg">¿Cómo salió?</p><div class="chips" role="group" aria-label="¿Cómo salió?" data-key="resultado"><button type="button" class="chip" data-v="Mejor de lo que temía" aria-pressed="false">Mejor de lo que temía</button><button type="button" class="chip" data-v="Más o menos como esperaba" aria-pressed="false">Más o menos como esperaba</button><button type="button" class="chip" data-v="Peor de lo que temía" aria-pressed="false">Peor de lo que temía</button><button type="button" class="chip" data-v="Todavía no lo digo" aria-pressed="false">Todavía no lo digo</button></div><p class="preg">¿Qué aprendí para la próxima vez?</p><input type="text" class="linea" data-key="aprendi" aria-label="¿Qué aprendí para la próxima vez?"><div class="retiro"><p class="retiro-tit">Esta hoja es un apoyo, no un requisito</p><p>Úsala para los mensajes que más te cuestan. Cuando notes que ya te sale, prueba hacerte las preguntas en la cabeza, sin la hoja. Si te das cuenta de que no envías nada sin pasar antes por aquí, coméntalo en consulta: la idea es que cada vez la necesites menos.</p></div></div></div></section>
+  <section class="paso" data-num="1" data-rotulo="Lo que pasa" data-titulo="¿Qué está pasando que no quiero que siga?"><div class="margen"><span class="num">1</span><span class="rotulo">Lo que pasa</span></div><div class="cuerpo"><h2>¿Qué está pasando que no quiero que siga?</h2><div class="bloque"><p class="preg">¿Con quién es?</p><input type="text" class="linea" data-key="quien" aria-label="¿Con quién es?"><p class="preg">¿Qué hace, cuándo y cada cuánto?</p><p class="ayuda">Describe la conducta, no a la persona: lo que haría una cámara.</p><textarea class="campo" data-key="hechos" rows="2" style="--rows:2" aria-label="¿Qué hace, cuándo y cada cuánto?"></textarea><div class="ejemplo"><span class="tag">Ejemplo</span><p>Mi hermano · Llega a mi casa sin avisar, unas tres veces al mes.</p></div></div></div></section><section class="paso" data-num="2" data-rotulo="Cómo me afecta" data-titulo="¿Qué me provoca?"><div class="margen"><span class="num">2</span><span class="rotulo">Cómo me afecta</span></div><div class="cuerpo"><h2>¿Qué me provoca?</h2><div class="bloque"><p class="preg">¿Cómo me afecta, en concreto?</p><p class="ayuda">Tiempo, descanso, planes, dinero, privacidad.</p><textarea class="campo" data-key="efecto" rows="2" style="--rows:2" aria-label="¿Cómo me afecta, en concreto?"></textarea><p class="preg">¿Qué siento?</p><div class="chips" role="group" aria-label="¿Qué siento?" data-key="emociones" data-multi="1"><button type="button" class="chip" data-v="Enojo" aria-pressed="false">Enojo</button><button type="button" class="chip" data-v="Tristeza" aria-pressed="false">Tristeza</button><button type="button" class="chip" data-v="Miedo" aria-pressed="false">Miedo</button><button type="button" class="chip" data-v="Preocupación" aria-pressed="false">Preocupación</button><button type="button" class="chip" data-v="Vergüenza" aria-pressed="false">Vergüenza</button><button type="button" class="chip" data-v="Culpa" aria-pressed="false">Culpa</button><button type="button" class="chip" data-v="Frustración" aria-pressed="false">Frustración</button><button type="button" class="chip" data-v="Confusión" aria-pressed="false">Confusión</button><button type="button" class="chip" data-v="Decepción" aria-pressed="false">Decepción</button><button type="button" class="chip" data-v="Cansancio" aria-pressed="false">Cansancio</button></div><div class="otra"><span>Otra:</span><input type="text" class="linea" data-key="emociones_otra" aria-label="Otra"></div><div class="ejemplo"><span class="tag">Ejemplo</span><p>Tengo que dejar lo que estoy haciendo y pierdo el poco tiempo de descanso que tengo · Frustración y enojo</p></div></div></div></section><section class="paso" data-num="3" data-rotulo="Lo que necesito" data-titulo="¿Qué necesito en lugar de eso?"><div class="margen"><span class="num">3</span><span class="rotulo">Lo que necesito</span></div><div class="cuerpo"><h2>¿Qué necesito en lugar de eso?</h2><div class="bloque"><p class="ayuda">Pide algo que sí pueda hacer, dicho en positivo: «que me avises un día antes» en vez de «que ya no llegues así».</p><textarea class="campo" data-key="peticion" rows="2" style="--rows:2" aria-label="Respuesta"></textarea><div class="ejemplo"><span class="tag">Ejemplo</span><p>Que me avises un día antes para ver si puedo recibirte.</p></div></div></div></section><section class="paso" data-num="4" data-rotulo="Lo que haré" data-titulo="Si vuelve a pasar, ¿qué voy a hacer yo?"><div class="margen"><span class="num">4</span><span class="rotulo">Lo que haré</span></div><div class="cuerpo"><h2>Si vuelve a pasar, ¿qué voy a hacer yo?</h2><div class="bloque"><p class="ayuda">Algo que dependa de ti y que de verdad estés dispuesto o dispuesta a hacer. Nunca algo que lastime: gritar, insultar, golpear, amenazar o castigar no son límites.</p><textarea class="campo" data-key="consecuencia" rows="2" style="--rows:2" aria-label="Respuesta"></textarea><p class="preg">Lo que harás, ¿para qué es?</p><div class="chips" role="group" aria-label="Lo que harás, ¿para qué es?" data-key="consec_para"><button type="button" class="chip" data-v="Para cuidarme" aria-pressed="false">Para cuidarme</button><button type="button" class="chip" data-v="Para que la otra persona lo sienta o aprenda" aria-pressed="false">Para que la otra persona lo sienta o aprenda</button></div><div class="checks" data-key="revisa_consec"><label class="check"><input type="checkbox"><span>Depende de mí, no de que la otra persona cambie.</span></label><label class="check"><input type="checkbox"><span>De verdad lo voy a hacer si hace falta.</span></label><label class="check"><input type="checkbox"><span>No es un castigo ni una amenaza: es cuidarme.</span></label><label class="check"><input type="checkbox"><span>No lastima, no humilla y no amenaza.</span></label></div><div class="ejemplo"><span class="tag">Ejemplo</span><p>Te voy a pedir que lo dejemos para otro día.</p></div></div></div></section><section class="paso" data-num="5" data-rotulo="La relación" data-titulo="¿Qué valoro de esta relación?"><div class="margen"><span class="num">5</span><span class="rotulo">La relación</span></div><div class="cuerpo"><h2>¿Qué valoro de esta relación?</h2><div class="bloque"><p class="ayuda">Decirlo ayuda a que el límite se escuche como un cuidado de la relación y no como un rechazo.</p><input type="text" class="linea" data-key="valoro" aria-label="Respuesta"><div class="ejemplo"><span class="tag">Ejemplo</span><p>Me gusta que nos veamos y quiero que siga siendo así.</p></div></div></div></section><section class="paso" data-num="6" data-rotulo="Mi mensaje" data-titulo="Junta las piezas"><div class="margen"><span class="num">6</span><span class="rotulo">Mi mensaje</span></div><div class="cuerpo"><h2>Junta las piezas</h2><p class="intro">Presiona «Armar mi mensaje»: se ordena así: lo que valoras, lo que pasa, cómo te afecta, lo que pides y lo que harás. Debajo verás qué se ajustó.</p><div class="bloque"><p class="preg">¿Cómo lo voy a decir?</p><div class="chips" role="group" aria-label="¿Cómo lo voy a decir?" data-key="medio"><button type="button" class="chip" data-v="Mensaje escrito" aria-pressed="false">Mensaje escrito</button><button type="button" class="chip" data-v="En persona" aria-pressed="false">En persona</button><button type="button" class="chip" data-v="Llamada" aria-pressed="false">Llamada</button><button type="button" class="chip" data-v="Nota de voz" aria-pressed="false">Nota de voz</button></div><p class="preg">¿Te da miedo cómo pueda reaccionar esa persona?</p><div class="chips" role="group" aria-label="¿Te da miedo cómo pueda reaccionar esa persona?" data-key="miedo"><button type="button" class="chip" data-v="No" aria-pressed="false">No</button><button type="button" class="chip" data-v="Sí" aria-pressed="false">Sí</button></div><p class="preg">¿Cómo le hablas?</p><div class="chips" role="group" aria-label="¿Cómo le hablas?" data-key="trato"><button type="button" class="chip" data-v="Tú" aria-pressed="false">Tú</button><button type="button" class="chip" data-v="Usted" aria-pressed="false">Usted</button></div><p class="preg">¿Agrego una frase para empezar y otra para cerrar?</p><div class="chips" role="group" aria-label="¿Agrego una frase para empezar y otra para cerrar?" data-key="formula"><button type="button" class="chip" data-v="Sí" aria-pressed="false">Sí</button><button type="button" class="chip" data-v="No, solo el mensaje" aria-pressed="false">No, solo el mensaje</button></div><p class="preg">¿Qué tan fuerte es lo que siento ahora?</p><div class="chips" role="group" aria-label="¿Qué tan fuerte es lo que siento ahora?" data-key="intensidad_ahora"><button type="button" class="chip" data-v="Poco" aria-pressed="false">Poco</button><button type="button" class="chip" data-v="Regular" aria-pressed="false">Regular</button><button type="button" class="chip" data-v="Mucho" aria-pressed="false">Mucho</button><button type="button" class="chip" data-v="Tanto que pienso en hacerme daño" aria-pressed="false">Tanto que pienso en hacerme daño</button></div><p class="nota">Si es mucho, puedes armar el mensaje, pero espera a que baje antes de enviarlo o decirlo.</p></div><div class="bloque"><div class="bosq"><div class="bosq-head"><p class="bosq-tit">Mi mensaje</p><button type="button" class="btn" id="btnArmar">Armar mi mensaje</button><button type="button" class="btn btn--ghost" id="btnCopiar">Copiar</button></div><div class="bosq-confirm" id="bosqConfirm"><span>Ya tienes un texto escrito aquí. ¿Lo reemplazo?</span><button type="button" class="btn btn--sm" id="bosqSi">Sí, reemplazar</button><button type="button" class="btn btn--ghost btn--sm" id="bosqNo">No, déjalo</button></div><textarea class="campo" id="bosquejo" data-key="bosquejo" rows="6" style="--rows:6" aria-label="Mi mensaje"></textarea><p class="bosq-msg" id="bosqMsg" aria-live="polite"></p><div class="bosq-ajustes" id="bosqAjustes" aria-live="polite"></div></div><div class="ejemplo"><span class="tag">Ejemplo</span><p>«¿Tienes un momento? Quiero hablar contigo de algo importante para mí. Me gusta que nos veamos y quiero que siga siendo así. Varias veces has llegado a mi casa sin avisar. Cuando pasa, tengo que dejar lo que estoy haciendo y pierdo mi descanso. Te pido que me avises un día antes. Si llegas sin avisar, te voy a pedir que lo dejemos para otro día. Gracias por escucharme.»</p></div></div></div></section><section class="paso" data-num="7" data-rotulo="Antes de decirlo" data-titulo="Revisa y prepárate"><div class="margen"><span class="num">7</span><span class="rotulo">Antes de decirlo</span></div><div class="cuerpo"><h2>Revisa y prepárate</h2><div class="bloque"><div class="checks" data-key="revision"><label class="check"><input type="checkbox"><span>Describe lo que hace, no cómo es.</span></label><label class="check"><input type="checkbox"><span>Pide algo concreto que pueda hacer.</span></label><label class="check"><input type="checkbox"><span>Lo que haré depende de mí.</span></label><label class="check"><input type="checkbox"><span>Lo puedo decir con calma.</span></label></div><p class="preg">¿Cuándo lo voy a decir?</p><input type="text" class="linea" data-key="cuando" aria-label="¿Cuándo lo voy a decir?"><p class="nota">Es posible que la otra persona se moleste al principio. Un límite no necesita su aprobación para ser válido.</p></div></div></section><section class="paso" data-num="8" data-rotulo="Después" data-titulo="¿Cómo salió?"><div class="margen"><span class="num">8</span><span class="rotulo">Después</span></div><div class="cuerpo"><h2>¿Cómo salió?</h2><p class="intro">Llénalo cuando ya lo hayas dicho o enviado. Comparar lo que temías con lo que de verdad pasó le quita fuerza a la voz crítica.</p><div class="bloque"><p class="preg">¿Cómo salió?</p><div class="chips" role="group" aria-label="¿Cómo salió?" data-key="resultado"><button type="button" class="chip" data-v="Mejor de lo que temía" aria-pressed="false">Mejor de lo que temía</button><button type="button" class="chip" data-v="Más o menos como esperaba" aria-pressed="false">Más o menos como esperaba</button><button type="button" class="chip" data-v="Peor de lo que temía" aria-pressed="false">Peor de lo que temía</button><button type="button" class="chip" data-v="Todavía no lo digo" aria-pressed="false">Todavía no lo digo</button></div><p class="preg">¿Qué aprendí para la próxima vez?</p><input type="text" class="linea" data-key="aprendi" aria-label="¿Qué aprendí para la próxima vez?"><div class="retiro"><p class="retiro-tit">Esta hoja es un apoyo, no un requisito</p><p>Úsala para los mensajes que más te cuestan. Cuando notes que ya te sale, prueba hacerte las preguntas en la cabeza, sin la hoja. Si te das cuenta de que no envías nada sin pasar antes por aquí, coméntalo en consulta: la idea es que cada vez la necesites menos.</p></div></div></div></section>
   <details class="despl refs" id="refs"><summary><span class="refs-tit">Referencias</span><span class="despl-btn"><span class="ver">Ver referencias (2)</span><span class="ocultar">Ocultar referencias</span></span></summary><ul><li>Linehan, M. M. (2015). <i>DBT skills training manual</i> (2.ª ed.). Guilford Press.</li><li>Rosenberg, M. B. (2015). <i>Nonviolent communication: A language of life</i> (3.ª ed.). PuddleDancer Press.</li></ul></details>
-  <footer class="pie">Material de trabajo en psicoterapia · Jesús Valenzuela · Tijuana, Baja California</footer>
+  <footer class="pie">Jesús Valenzuela, psicoterapeuta · Tijuana, Baja California · Material de trabajo en psicoterapia; no sustituye las sesiones.</footer>
 </template>
 <template id="tpl-perdon">
   <section class="apertura">
@@ -595,11 +667,11 @@ h2{font-size:26px;font-weight:700;letter-spacing:-.03em}
     <aside class="ap-lat"><h4>Para qué sirve</h4><p>Para reconocer un error y reparar el daño con una disculpa clara.</p><h4>Cuánto tiempo</h4><p>De cinco a diez minutos.</p><div class="ap-datos"><div><label for="f_fecha">Fecha</label><input type="text" class="linea" id="f_fecha" data-key="fecha"></div><div><label for="f_situacion">Situación</label><input type="text" class="linea" id="f_situacion" data-key="situacion" placeholder="En pocas palabras"></div></div></aside>
   </section>
   <section class="entrada"><p class="entrada-tit">Antes de empezar</p><p class="lead">Hiciste o dijiste algo que lastimó a alguien, y te pesa. Quieres repararlo, pero no sabes cómo empezar, o cada vez que lo intentas terminas explicando por qué lo hiciste, o castigándote tanto que la conversación gira alrededor de tu culpa.</p><p>Una buena disculpa reconoce lo que hiciste, se hace responsable y ofrece reparar. Aquí la vas a ordenar para decirla con honestidad, sin justificarte y sin hundirte.</p></section>
-  <section class="aviso-ref" role="note"><p class="ar-tit">Antes de empezar: ¿para quién es esta disculpa?</p><p class="ar-lead">Pedir perdón puede reparar mucho, pero no siempre es lo que más cuida a la otra persona. Date un minuto con estas preguntas antes de escribir.</p><div class="ar-grid"><div class="ar-q"><b>¿Es para reparar o para dejar de sentir culpa?</b><span>Las dos cosas son humanas, pero no son lo mismo. La culpa merece atención, y se trabaja en terapia.</span></div><div class="ar-q"><b>¿Qué tanto pasó y hace cuánto?</b><span>Dimensiona el daño que hubo y el tiempo que ha corrido desde entonces.</span></div><div class="ar-q"><b>¿Cómo está hoy esa persona?</b><span>Si ya rehízo su vida, una disculpa que no pidió puede hacerla revivir lo que pasó. Creer que le va a aliviar es una suposición.</span></div><div class="ar-q"><b>¿Te pidió distancia?</b><span>Si te pidió no buscarla, o hay una orden de alejamiento, reparar es respetarlo.</span></div></div><p class="ar-cierre">Tu disculpa llega a una vida que hoy tiene otras relaciones y su propia manera de haber acomodado lo que pasó. A veces reparar es hablar; otras, respetar la distancia que eligió y cambiar lo que te llevó a lastimar. Si notas que es sobre todo para ti, escríbela aquí sin enviarla y decide con tu terapeuta si conviene hacerla llegar.</p></section><section class="aviso-seg" role="note"><p><b>Si la otra persona te lastimó, te amenazó o te controla, no le debes una disculpa por lo que te hizo.</b> Pedir perdón por algo tuyo tampoco significa aceptar maltrato a cambio. Si estás en esa situación, habla primero con tu terapeuta; si estás en peligro, llama al 911.</p></section>
+  <section class="aviso-ref" role="note"><p class="ar-tit">Antes de empezar: ¿para quién es esta disculpa?</p><p class="ar-lead">Pedir perdón puede reparar mucho, pero no siempre es lo que más cuida a la otra persona. Responde estas cuatro preguntas; según lo que contestes, la hoja arma un mensaje o una carta que no se envía.</p><div class="ar-grid"><div class="ar-q"><b>¿Es para reparar o para dejar de sentir culpa?</b><span>Las dos cosas son humanas, pero no son lo mismo.</span><div class="chips" role="group" aria-label="¿Es para reparar o para dejar de sentir culpa?" data-key="pq_motivo"><button type="button" class="chip" data-v="Para reparar" aria-pressed="false">Para reparar</button><button type="button" class="chip" data-v="Más para dejar de sentir culpa" aria-pressed="false">Más para dejar de sentir culpa</button><button type="button" class="chip" data-v="Las dos cosas" aria-pressed="false">Las dos cosas</button><button type="button" class="chip" data-v="No lo sé" aria-pressed="false">No lo sé</button></div></div><div class="ar-q"><b>¿Hace cuánto pasó?</b><span>Piensa también en qué tanto daño hubo y en lo que ha corrido desde entonces.</span><div class="chips" role="group" aria-label="¿Hace cuánto pasó?" data-key="pq_tiempo"><button type="button" class="chip" data-v="Hace poco" aria-pressed="false">Hace poco</button><button type="button" class="chip" data-v="Hace meses" aria-pressed="false">Hace meses</button><button type="button" class="chip" data-v="Hace años" aria-pressed="false">Hace años</button></div></div><div class="ar-q"><b>¿Cómo está hoy esa persona?</b><span>Creer que tu disculpa le va a aliviar es una suposición.</span><div class="chips" role="group" aria-label="¿Cómo está hoy esa persona?" data-key="pq_hoy"><button type="button" class="chip" data-v="Seguimos en contacto" aria-pressed="false">Seguimos en contacto</button><button type="button" class="chip" data-v="Ya rehízo su vida" aria-pressed="false">Ya rehízo su vida</button><button type="button" class="chip" data-v="No lo sé" aria-pressed="false">No lo sé</button></div></div><div class="ar-q"><b>¿Te pidió distancia?</b><span>Si te pidió no buscarla, reparar es respetarlo.</span><div class="chips" role="group" aria-label="¿Te pidió distancia?" data-key="pq_distancia"><button type="button" class="chip" data-v="No" aria-pressed="false">No</button><button type="button" class="chip" data-v="Sí" aria-pressed="false">Sí</button><button type="button" class="chip" data-v="Hay una orden de alejamiento" aria-pressed="false">Hay una orden de alejamiento</button><button type="button" class="chip" data-v="No lo sé" aria-pressed="false">No lo sé</button></div></div></div><p class="ar-lectura" id="refLectura" aria-live="polite">Responde las cuatro para seguir.</p><p class="ar-cierre">Tu disculpa llega a una vida que hoy tiene otras relaciones y su propia manera de haber acomodado lo que pasó. A veces reparar es hablar; otras, respetar la distancia que eligió y cambiar lo que te llevó a lastimar.</p></section><section class="aviso-seg" role="note"><p><b>Si la otra persona te lastimó, te amenazó o te controla, no le debes una disculpa por lo que te hizo.</b> Pedir perdón por algo tuyo tampoco significa aceptar maltrato a cambio. Si estás en esa situación, habla primero con tu terapeuta; si estás en peligro, llama al 911.</p></section>
   <section class="marco"><details class="despl marco-bloque"><summary><span class="marco-tit">Por qué funciona</span><span class="despl-btn"><span class="ver">Leer</span><span class="ocultar">Ocultar</span></span></summary><div class="marco-txt"><p>Un estudio con más de 700 participantes encontró que las disculpas con más componentes funcionan mejor, y que dos pesan más que los demás: reconocer la responsabilidad y ofrecer reparar. Explicar por qué pasó fue de lo menos valorado, porque cuando se alarga suena a excusa (Lewicki et al., 2016).</p><p>También ayuda distinguir la culpa de la vergüenza. La culpa se enfoca en lo que hiciste y suele llevar a reparar; la vergüenza se enfoca en lo que eres y suele llevar a esconderse o a atacarse (Tangney et al., 2007). Por eso la hoja te pide hablar de la acción, no de lo mala persona que crees ser.</p></div></details><div class="caso"><span class="tag">Caso del ejemplo</span><p>Los ejemplos siguen el caso de alguien que le contestó mal a su mamá frente a toda la familia.</p></div></section>
-  <section class="paso" data-num="1" data-rotulo="Lo que hice" data-titulo="¿Qué hice?"><div class="margen"><span class="num">1</span><span class="rotulo">Lo que hice</span></div><div class="cuerpo"><h2>¿Qué hice?</h2><div class="bloque"><p class="preg">¿A quién le pido perdón?</p><input type="text" class="linea" data-key="quien" aria-label="¿A quién le pido perdón?"><p class="preg">¿Qué hice o dije, exactamente?</p><p class="ayuda">La acción concreta, sin suavizarla y sin hablar todavía de tus intenciones.</p><textarea class="campo" data-key="hice" rows="2" style="--rows:2" aria-label="¿Qué hice o dije, exactamente?"></textarea><div class="ejemplo"><span class="tag">Ejemplo</span><p>Mi mamá · Le contesté mal frente a toda la familia cuando me corrigió.</p></div></div></div></section><section class="paso" data-num="2" data-rotulo="Cómo le afectó" data-titulo="¿Cómo pudo afectarle?"><div class="margen"><span class="num">2</span><span class="rotulo">Cómo le afectó</span></div><div class="cuerpo"><h2>¿Cómo pudo afectarle?</h2><div class="bloque"><p class="ayuda">Ponte en su lugar. Si no lo sabes, puedes preguntárselo en la conversación.</p><textarea class="campo" data-key="afecto" rows="2" style="--rows:2" aria-label="Respuesta"></textarea><div class="ejemplo"><span class="tag">Ejemplo</span><p>Se sintió humillada delante de todos.</p></div></div></div></section><section class="paso" data-num="3" data-rotulo="Mi parte" data-titulo="¿De qué me hago responsable?"><div class="margen"><span class="num">3</span><span class="rotulo">Mi parte</span></div><div class="cuerpo"><h2>¿De qué me hago responsable?</h2><div class="bloque"><p class="ayuda">Sin «pero» ni «es que»: lo que va después de un «pero» borra lo anterior.</p><textarea class="campo" data-key="resp" rows="2" style="--rows:2" aria-label="Respuesta"></textarea><p class="preg">¿Quiero explicar por qué pasó?</p><div class="chips" role="group" aria-label="¿Quiero explicar por qué pasó?" data-key="explicar"><button type="button" class="chip" data-v="No" aria-pressed="false">No</button><button type="button" class="chip" data-v="Sí, en una frase" aria-pressed="false">Sí, en una frase</button></div><input type="text" class="linea" data-key="explicacion" aria-label="Solo si ayuda a entender, no a justificar" placeholder="Solo si ayuda a entender, no a justificar"><div class="ejemplo"><span class="tag">Ejemplo</span><p>De cómo le hablé y del tono que usé · No</p></div></div></div></section><section class="paso" data-num="4" data-rotulo="Reparar" data-titulo="¿Cómo puedo reparar?"><div class="margen"><span class="num">4</span><span class="rotulo">Reparar</span></div><div class="cuerpo"><h2>¿Cómo puedo reparar?</h2><div class="bloque"><p class="preg">¿Qué puedo hacer ahora para reparar?</p><textarea class="campo" data-key="reparar" rows="2" style="--rows:2" aria-label="¿Qué puedo hacer ahora para reparar?"></textarea><p class="preg">¿Qué voy a hacer distinto la próxima vez?</p><textarea class="campo" data-key="distinto" rows="2" style="--rows:2" aria-label="¿Qué voy a hacer distinto la próxima vez?"></textarea><div class="ejemplo"><span class="tag">Ejemplo</span><p>Decirle a la familia que me equivoqué · Si algo me molesta, te lo diré en privado y con calma.</p></div></div></div></section><section class="paso" data-num="5" data-rotulo="Mi disculpa" data-titulo="Junta las piezas"><div class="margen"><span class="num">5</span><span class="rotulo">Mi disculpa</span></div><div class="cuerpo"><h2>Junta las piezas</h2><p class="intro">Presiona «Armar mi disculpa»: empieza por lo que hiciste, se hace responsable y ofrece reparar. Debajo verás qué se ajustó.</p><div class="bloque"><p class="preg">¿Cómo lo voy a decir?</p><div class="chips" role="group" aria-label="¿Cómo lo voy a decir?" data-key="medio"><button type="button" class="chip" data-v="Mensaje escrito" aria-pressed="false">Mensaje escrito</button><button type="button" class="chip" data-v="En persona" aria-pressed="false">En persona</button><button type="button" class="chip" data-v="Llamada" aria-pressed="false">Llamada</button><button type="button" class="chip" data-v="Nota de voz" aria-pressed="false">Nota de voz</button></div><p class="preg">¿Cómo le hablas?</p><div class="chips" role="group" aria-label="¿Cómo le hablas?" data-key="trato"><button type="button" class="chip" data-v="Tú" aria-pressed="false">Tú</button><button type="button" class="chip" data-v="Usted" aria-pressed="false">Usted</button></div><p class="preg">¿Agrego una frase para empezar y otra para cerrar?</p><div class="chips" role="group" aria-label="¿Agrego una frase para empezar y otra para cerrar?" data-key="formula"><button type="button" class="chip" data-v="Sí" aria-pressed="false">Sí</button><button type="button" class="chip" data-v="No, solo el mensaje" aria-pressed="false">No, solo el mensaje</button></div><p class="preg">¿Qué tan fuerte es lo que siento ahora?</p><div class="chips" role="group" aria-label="¿Qué tan fuerte es lo que siento ahora?" data-key="intensidad_ahora"><button type="button" class="chip" data-v="Poco" aria-pressed="false">Poco</button><button type="button" class="chip" data-v="Regular" aria-pressed="false">Regular</button><button type="button" class="chip" data-v="Mucho" aria-pressed="false">Mucho</button></div><p class="nota">Si es mucho, puedes armar el mensaje, pero espera a que baje antes de enviarlo o decirlo.</p></div><div class="bloque"><div class="bosq"><div class="bosq-head"><p class="bosq-tit">Mi disculpa</p><button type="button" class="btn" id="btnArmar">Armar mi disculpa</button><button type="button" class="btn btn--ghost" id="btnCopiar">Copiar</button></div><div class="bosq-confirm" id="bosqConfirm"><span>Ya tienes un texto escrito aquí. ¿Lo reemplazo?</span><button type="button" class="btn btn--sm" id="bosqSi">Sí, reemplazar</button><button type="button" class="btn btn--ghost btn--sm" id="bosqNo">No, déjalo</button></div><textarea class="campo" id="bosquejo" data-key="bosquejo" rows="6" style="--rows:6" aria-label="Mi disculpa"></textarea><p class="bosq-msg" id="bosqMsg" aria-live="polite"></p><div class="bosq-ajustes" id="bosqAjustes" aria-live="polite"></div></div><div class="ejemplo"><span class="tag">Ejemplo</span><p>«Quiero pedirte perdón por algo. Te contesté mal frente a toda la familia cuando me corregiste. Me imagino que te sentiste humillada delante de todos. Me hago responsable de cómo te hablé y del tono que usé. Para reparar, quiero decirle a la familia que me equivoqué. De aquí en adelante, si algo me molesta, te lo diré en privado y con calma. ¿Hay algo más que necesites de mí?»</p></div></div></div></section><section class="paso" data-num="6" data-rotulo="Antes de decirlo" data-titulo="Revisa y prepárate"><div class="margen"><span class="num">6</span><span class="rotulo">Antes de decirlo</span></div><div class="cuerpo"><h2>Revisa y prepárate</h2><div class="bloque"><div class="checks" data-key="revision"><label class="check"><input type="checkbox"><span>Habla de lo que hice, no de mis intenciones.</span></label><label class="check"><input type="checkbox"><span>No tiene «pero» ni excusas.</span></label><label class="check"><input type="checkbox"><span>Ofrece reparar.</span></label><label class="check"><input type="checkbox"><span>No me estoy castigando de más.</span></label></div><p class="preg">¿Cuándo lo voy a decir?</p><input type="text" class="linea" data-key="cuando" aria-label="¿Cuándo lo voy a decir?"><p class="nota">Pedir perdón no obliga a la otra persona a perdonarte, ni a hacerlo en ese momento. Dale tiempo. Si la voz crítica te dice «soy lo peor», recuerda que te estás haciendo responsable de una acción, no de todo lo que eres.</p></div></div></section><section class="paso" data-num="7" data-rotulo="Después" data-titulo="¿Cómo salió?"><div class="margen"><span class="num">7</span><span class="rotulo">Después</span></div><div class="cuerpo"><h2>¿Cómo salió?</h2><p class="intro">Llénalo cuando ya lo hayas dicho o enviado. Comparar lo que temías con lo que de verdad pasó le quita fuerza a la voz crítica.</p><div class="bloque"><p class="preg">¿Cómo salió?</p><div class="chips" role="group" aria-label="¿Cómo salió?" data-key="resultado"><button type="button" class="chip" data-v="Mejor de lo que temía" aria-pressed="false">Mejor de lo que temía</button><button type="button" class="chip" data-v="Más o menos como esperaba" aria-pressed="false">Más o menos como esperaba</button><button type="button" class="chip" data-v="Peor de lo que temía" aria-pressed="false">Peor de lo que temía</button><button type="button" class="chip" data-v="Todavía no lo digo" aria-pressed="false">Todavía no lo digo</button></div><p class="preg">¿Qué aprendí para la próxima vez?</p><input type="text" class="linea" data-key="aprendi" aria-label="¿Qué aprendí para la próxima vez?"><div class="retiro"><p class="retiro-tit">Esta hoja es un apoyo, no un requisito</p><p>Úsala para los mensajes que más te cuestan. Cuando notes que ya te sale, prueba hacerte las preguntas en la cabeza, sin la hoja. Si te das cuenta de que no envías nada sin pasar antes por aquí, coméntalo en consulta: la idea es que cada vez la necesites menos.</p></div></div></div></section>
+  <section class="paso" data-num="1" data-rotulo="Lo que hice" data-titulo="¿Qué hice?"><div class="margen"><span class="num">1</span><span class="rotulo">Lo que hice</span></div><div class="cuerpo"><h2>¿Qué hice?</h2><div class="bloque"><p class="preg">¿A quién le pido perdón?</p><input type="text" class="linea" data-key="quien" aria-label="¿A quién le pido perdón?"><p class="preg">¿Qué hice o dije, exactamente?</p><p class="ayuda">La acción concreta, sin suavizarla y sin hablar todavía de tus intenciones.</p><textarea class="campo" data-key="hice" rows="2" style="--rows:2" aria-label="¿Qué hice o dije, exactamente?"></textarea><div class="ejemplo"><span class="tag">Ejemplo</span><p>Mi mamá · Le contesté mal frente a toda la familia cuando me corrigió.</p></div></div></div></section><section class="paso" data-num="2" data-rotulo="Cómo le afectó" data-titulo="¿Cómo pudo afectarle?"><div class="margen"><span class="num">2</span><span class="rotulo">Cómo le afectó</span></div><div class="cuerpo"><h2>¿Cómo pudo afectarle?</h2><div class="bloque"><p class="ayuda">Ponte en su lugar. Si no lo sabes, puedes preguntárselo en la conversación.</p><textarea class="campo" data-key="afecto" rows="2" style="--rows:2" aria-label="Respuesta"></textarea><div class="ejemplo"><span class="tag">Ejemplo</span><p>Se sintió humillada delante de todos.</p></div></div></div></section><section class="paso" data-num="3" data-rotulo="Mi parte" data-titulo="¿De qué me hago responsable?"><div class="margen"><span class="num">3</span><span class="rotulo">Mi parte</span></div><div class="cuerpo"><h2>¿De qué me hago responsable?</h2><div class="bloque"><p class="ayuda">Sin «pero» ni «es que»: lo que va después de un «pero» borra lo anterior.</p><textarea class="campo" data-key="resp" rows="2" style="--rows:2" aria-label="Respuesta"></textarea><p class="preg">¿Quiero explicar por qué pasó?</p><div class="chips" role="group" aria-label="¿Quiero explicar por qué pasó?" data-key="explicar"><button type="button" class="chip" data-v="No" aria-pressed="false">No</button><button type="button" class="chip" data-v="Sí, en una frase" aria-pressed="false">Sí, en una frase</button></div><input type="text" class="linea" data-key="explicacion" aria-label="Solo si ayuda a entender, no a justificar" placeholder="Solo si ayuda a entender, no a justificar"><div class="ejemplo"><span class="tag">Ejemplo</span><p>De cómo le hablé y del tono que usé · No</p></div></div></div></section><section class="paso" data-num="4" data-rotulo="Reparar" data-titulo="¿Cómo puedo reparar?"><div class="margen"><span class="num">4</span><span class="rotulo">Reparar</span></div><div class="cuerpo"><h2>¿Cómo puedo reparar?</h2><div class="bloque"><p class="preg">¿Qué puedo hacer ahora para reparar?</p><textarea class="campo" data-key="reparar" rows="2" style="--rows:2" aria-label="¿Qué puedo hacer ahora para reparar?"></textarea><p class="preg">¿Qué voy a hacer distinto la próxima vez?</p><textarea class="campo" data-key="distinto" rows="2" style="--rows:2" aria-label="¿Qué voy a hacer distinto la próxima vez?"></textarea><div class="ejemplo"><span class="tag">Ejemplo</span><p>Decirle a la familia que me equivoqué · Si algo me molesta, te lo diré en privado y con calma.</p></div></div></div></section><section class="paso" data-num="5" data-rotulo="Mi disculpa" data-titulo="Junta las piezas"><div class="margen"><span class="num">5</span><span class="rotulo">Mi disculpa</span></div><div class="cuerpo"><h2>Junta las piezas</h2><p class="intro">Presiona «Armar mi disculpa»: empieza por lo que hiciste, se hace responsable y ofrece reparar. Debajo verás qué se ajustó.</p><div class="bloque"><p class="preg">¿Cómo lo voy a decir?</p><div class="chips" role="group" aria-label="¿Cómo lo voy a decir?" data-key="medio"><button type="button" class="chip" data-v="Mensaje escrito" aria-pressed="false">Mensaje escrito</button><button type="button" class="chip" data-v="En persona" aria-pressed="false">En persona</button><button type="button" class="chip" data-v="Llamada" aria-pressed="false">Llamada</button><button type="button" class="chip" data-v="Nota de voz" aria-pressed="false">Nota de voz</button></div><p class="preg">¿Te da miedo cómo pueda reaccionar esa persona?</p><div class="chips" role="group" aria-label="¿Te da miedo cómo pueda reaccionar esa persona?" data-key="miedo"><button type="button" class="chip" data-v="No" aria-pressed="false">No</button><button type="button" class="chip" data-v="Sí" aria-pressed="false">Sí</button></div><p class="preg">¿Cómo le hablas?</p><div class="chips" role="group" aria-label="¿Cómo le hablas?" data-key="trato"><button type="button" class="chip" data-v="Tú" aria-pressed="false">Tú</button><button type="button" class="chip" data-v="Usted" aria-pressed="false">Usted</button></div><p class="preg">¿Agrego una frase para empezar y otra para cerrar?</p><div class="chips" role="group" aria-label="¿Agrego una frase para empezar y otra para cerrar?" data-key="formula"><button type="button" class="chip" data-v="Sí" aria-pressed="false">Sí</button><button type="button" class="chip" data-v="No, solo el mensaje" aria-pressed="false">No, solo el mensaje</button></div><p class="preg">¿Qué tan fuerte es lo que siento ahora?</p><div class="chips" role="group" aria-label="¿Qué tan fuerte es lo que siento ahora?" data-key="intensidad_ahora"><button type="button" class="chip" data-v="Poco" aria-pressed="false">Poco</button><button type="button" class="chip" data-v="Regular" aria-pressed="false">Regular</button><button type="button" class="chip" data-v="Mucho" aria-pressed="false">Mucho</button><button type="button" class="chip" data-v="Tanto que pienso en hacerme daño" aria-pressed="false">Tanto que pienso en hacerme daño</button></div><p class="nota">Si es mucho, puedes armar el mensaje, pero espera a que baje antes de enviarlo o decirlo.</p></div><div class="bloque"><div class="bosq"><div class="bosq-head"><p class="bosq-tit">Mi disculpa</p><button type="button" class="btn" id="btnArmar">Armar mi disculpa</button><button type="button" class="btn btn--ghost" id="btnCopiar">Copiar</button></div><div class="bosq-confirm" id="bosqConfirm"><span>Ya tienes un texto escrito aquí. ¿Lo reemplazo?</span><button type="button" class="btn btn--sm" id="bosqSi">Sí, reemplazar</button><button type="button" class="btn btn--ghost btn--sm" id="bosqNo">No, déjalo</button></div><textarea class="campo" id="bosquejo" data-key="bosquejo" rows="6" style="--rows:6" aria-label="Mi disculpa"></textarea><p class="bosq-msg" id="bosqMsg" aria-live="polite"></p><div class="bosq-ajustes" id="bosqAjustes" aria-live="polite"></div></div><div class="ejemplo"><span class="tag">Ejemplo</span><p>«Quiero pedirte perdón por algo. Te contesté mal frente a toda la familia cuando me corregiste. Me imagino que te sentiste humillada delante de todos. Me hago responsable de cómo te hablé y del tono que usé. Para reparar, quiero decirle a la familia que me equivoqué. De aquí en adelante, si algo me molesta, te lo diré en privado y con calma. ¿Hay algo más que necesites de mí?»</p></div></div></div></section><section class="paso" data-num="6" data-rotulo="Antes de decirlo" data-titulo="Revisa y prepárate"><div class="margen"><span class="num">6</span><span class="rotulo">Antes de decirlo</span></div><div class="cuerpo"><h2>Revisa y prepárate</h2><div class="bloque"><div class="checks" data-key="revision"><label class="check"><input type="checkbox"><span>Habla de lo que hice, no de mis intenciones.</span></label><label class="check"><input type="checkbox"><span>No tiene «pero» ni excusas.</span></label><label class="check"><input type="checkbox"><span>Ofrece reparar.</span></label><label class="check"><input type="checkbox"><span>No me estoy castigando de más.</span></label></div><p class="preg">¿Cuándo lo voy a decir?</p><input type="text" class="linea" data-key="cuando" aria-label="¿Cuándo lo voy a decir?"><p class="nota">Pedir perdón no obliga a la otra persona a perdonarte, ni a hacerlo en ese momento. Dale tiempo. Si la voz crítica te dice «soy lo peor», recuerda que te estás haciendo responsable de una acción, no de todo lo que eres.</p></div></div></section><section class="paso" data-num="7" data-rotulo="Después" data-titulo="¿Cómo salió?"><div class="margen"><span class="num">7</span><span class="rotulo">Después</span></div><div class="cuerpo"><h2>¿Cómo salió?</h2><p class="intro">Llénalo cuando ya lo hayas dicho o enviado. Comparar lo que temías con lo que de verdad pasó le quita fuerza a la voz crítica.</p><div class="bloque"><p class="preg">¿Cómo salió?</p><div class="chips" role="group" aria-label="¿Cómo salió?" data-key="resultado"><button type="button" class="chip" data-v="Mejor de lo que temía" aria-pressed="false">Mejor de lo que temía</button><button type="button" class="chip" data-v="Más o menos como esperaba" aria-pressed="false">Más o menos como esperaba</button><button type="button" class="chip" data-v="Peor de lo que temía" aria-pressed="false">Peor de lo que temía</button><button type="button" class="chip" data-v="Todavía no lo digo" aria-pressed="false">Todavía no lo digo</button></div><p class="preg">¿Qué aprendí para la próxima vez?</p><input type="text" class="linea" data-key="aprendi" aria-label="¿Qué aprendí para la próxima vez?"><div class="retiro"><p class="retiro-tit">Esta hoja es un apoyo, no un requisito</p><p>Úsala para los mensajes que más te cuestan. Cuando notes que ya te sale, prueba hacerte las preguntas en la cabeza, sin la hoja. Si te das cuenta de que no envías nada sin pasar antes por aquí, coméntalo en consulta: la idea es que cada vez la necesites menos.</p></div></div></div></section>
   <details class="despl refs" id="refs"><summary><span class="refs-tit">Referencias</span><span class="despl-btn"><span class="ver">Ver referencias (2)</span><span class="ocultar">Ocultar referencias</span></span></summary><ul><li>Lewicki, R. J., Polin, B. y Lount, R. B., Jr. (2016). An exploration of the structure of effective apologies. <i>Negotiation and Conflict Management Research, 9</i>(2), 177–196. https://doi.org/10.1111/ncmr.12073</li><li>Tangney, J. P., Stuewig, J. y Mashek, D. J. (2007). Moral emotions and moral behavior. <i>Annual Review of Psychology, 58</i>, 345–372. https://doi.org/10.1146/annurev.psych.56.091103.070145</li></ul></details>
-  <footer class="pie">Material de trabajo en psicoterapia · Jesús Valenzuela · Tijuana, Baja California</footer>
+  <footer class="pie">Jesús Valenzuela, psicoterapeuta · Tijuana, Baja California · Material de trabajo en psicoterapia; no sustituye las sesiones.</footer>
 </template>
 <template id="tpl-ayuda">
   <section class="apertura">
@@ -639,9 +711,9 @@ h2{font-size:26px;font-weight:700;letter-spacing:-.03em}
   <section class="entrada"><p class="entrada-tit">Antes de empezar</p><p class="lead">Tienes algo que te está costando: una tarea, un pendiente, un momento difícil. Sabes que alguien podría ayudarte, pero pedirlo se siente como molestar o como admitir que no puedes, así que lo sigues cargando por tu cuenta.</p><p>Pedir ayuda es una habilidad, no una falla. Aquí vas a ordenar qué necesitas exactamente y a quién pedírselo, para que sea fácil decirte que sí.</p></section>
   
   <section class="marco"><details class="despl marco-bloque"><summary><span class="marco-tit">Por qué funciona</span><span class="despl-btn"><span class="ver">Leer</span><span class="ocultar">Ocultar</span></span></summary><div class="marco-txt"><p>Solemos calcular mal cuánta gente está dispuesta a ayudar. En una serie de estudios, las personas subestimaron hasta en un 50 % la probabilidad de que otros aceptaran una petición directa de ayuda (Flynn y Lake, 2008). La idea de que vas a molestar suele ser más grande que la molestia real.</p><p>Una petición clara facilita el sí: qué necesitas, cuánto tiempo tomaría, cuándo, y la libertad de decir que no (Linehan, 2015). Por eso la hoja te ayuda a convertir «necesito ayuda» en una petición concreta.</p></div></details><div class="caso"><span class="tag">Caso del ejemplo</span><p>Los ejemplos siguen el caso de alguien que se está atrasando con un trámite y quiere pedirle a un amigo que ya lo hizo que le ayude a llenarlo.</p></div></section>
-  <section class="paso" data-num="1" data-rotulo="Lo que necesito" data-titulo="¿Con qué necesito ayuda?"><div class="margen"><span class="num">1</span><span class="rotulo">Lo que necesito</span></div><div class="cuerpo"><h2>¿Con qué necesito ayuda?</h2><div class="bloque"><p class="ayuda">Lo más concreto posible: qué tarea, qué parte.</p><textarea class="campo" data-key="necesidad" rows="2" style="--rows:2" aria-label="Respuesta"></textarea><div class="ejemplo"><span class="tag">Ejemplo</span><p>Llenar el formulario del trámite; no entiendo la parte de los comprobantes.</p></div></div></div></section><section class="paso" data-num="2" data-rotulo="Lo que me frena" data-titulo="¿Qué me cuesta de pedirla?"><div class="margen"><span class="num">2</span><span class="rotulo">Lo que me frena</span></div><div class="cuerpo"><h2>¿Qué me cuesta de pedirla?</h2><div class="bloque"><div class="chips" role="group" aria-label="" data-key="frenos" data-multi="1"><button type="button" class="chip" data-v="No quiero molestar" aria-pressed="false">No quiero molestar</button><button type="button" class="chip" data-v="Siento que debería poder por mi cuenta" aria-pressed="false">Siento que debería poder por mi cuenta</button><button type="button" class="chip" data-v="Me da vergüenza" aria-pressed="false">Me da vergüenza</button><button type="button" class="chip" data-v="Temo que me diga que no" aria-pressed="false">Temo que me diga que no</button><button type="button" class="chip" data-v="No sé a quién pedírsela" aria-pressed="false">No sé a quién pedírsela</button></div><p class="nota">Casi todas estas ideas exageran el costo para la otra persona. Mucha gente se siente bien al poder ayudar, y siempre conserva la libertad de decir que no.</p></div></div></section><section class="paso" data-num="3" data-rotulo="A quién" data-titulo="¿A quién se la puedo pedir?"><div class="margen"><span class="num">3</span><span class="rotulo">A quién</span></div><div class="cuerpo"><h2>¿A quién se la puedo pedir?</h2><div class="bloque"><input type="text" class="linea" data-key="quien" aria-label="Respuesta"><p class="preg">¿Por qué esa persona?</p><div class="chips" role="group" aria-label="¿Por qué esa persona?" data-key="por_que" data-multi="1"><button type="button" class="chip" data-v="Sabe del tema" aria-pressed="false">Sabe del tema</button><button type="button" class="chip" data-v="Tiene tiempo" aria-pressed="false">Tiene tiempo</button><button type="button" class="chip" data-v="Me ha ayudado antes" aria-pressed="false">Me ha ayudado antes</button><button type="button" class="chip" data-v="Me tiene confianza" aria-pressed="false">Me tiene confianza</button></div><div class="ejemplo"><span class="tag">Ejemplo</span><p>Un amigo que ya hizo el mismo trámite · Sabe del tema</p></div></div></div></section><section class="paso" data-num="4" data-rotulo="Mi petición" data-titulo="¿Qué exactamente le pido?"><div class="margen"><span class="num">4</span><span class="rotulo">Mi petición</span></div><div class="cuerpo"><h2>¿Qué exactamente le pido?</h2><div class="bloque"><p class="ayuda">Con verbo, cuánto tiempo y cuándo: «revisar conmigo el formulario, media hora, este fin de semana».</p><textarea class="campo" data-key="peticion" rows="2" style="--rows:2" aria-label="Respuesta"></textarea><p class="preg">¿Qué le hace fácil decir que sí?</p><div class="chips" role="group" aria-label="¿Qué le hace fácil decir que sí?" data-key="facilitar" data-multi="1"><button type="button" class="chip" data-v="Le digo cuánto tiempo toma" aria-pressed="false">Le digo cuánto tiempo toma</button><button type="button" class="chip" data-v="Le doy opciones de día u hora" aria-pressed="false">Le doy opciones de día u hora</button><button type="button" class="chip" data-v="Le dejo claro que puede decir que no" aria-pressed="false">Le dejo claro que puede decir que no</button><button type="button" class="chip" data-v="Le ofrezco algo a cambio" aria-pressed="false">Le ofrezco algo a cambio</button></div><input type="text" class="linea" data-key="a_cambio" aria-label="Lo que puedo ofrecer a cambio" placeholder="Lo que puedo ofrecer a cambio"><div class="ejemplo"><span class="tag">Ejemplo</span><p>Revisar conmigo el formulario, media hora, este sábado o domingo · Le ofrezco invitarle un café</p></div></div></div></section><section class="paso" data-num="5" data-rotulo="Mi mensaje" data-titulo="Junta las piezas"><div class="margen"><span class="num">5</span><span class="rotulo">Mi mensaje</span></div><div class="cuerpo"><h2>Junta las piezas</h2><p class="intro">Presiona «Armar mi mensaje»: se junta con tus respuestas y se pule para que la petición quede clara. Debajo verás qué se ajustó.</p><div class="bloque"><p class="preg">¿Cómo lo voy a pedir?</p><div class="chips" role="group" aria-label="¿Cómo lo voy a pedir?" data-key="medio"><button type="button" class="chip" data-v="Mensaje escrito" aria-pressed="false">Mensaje escrito</button><button type="button" class="chip" data-v="En persona" aria-pressed="false">En persona</button><button type="button" class="chip" data-v="Llamada" aria-pressed="false">Llamada</button><button type="button" class="chip" data-v="Nota de voz" aria-pressed="false">Nota de voz</button></div><p class="preg">¿Cómo le hablas?</p><div class="chips" role="group" aria-label="¿Cómo le hablas?" data-key="trato"><button type="button" class="chip" data-v="Tú" aria-pressed="false">Tú</button><button type="button" class="chip" data-v="Usted" aria-pressed="false">Usted</button></div><p class="preg">¿Agrego una frase para empezar y otra para cerrar?</p><div class="chips" role="group" aria-label="¿Agrego una frase para empezar y otra para cerrar?" data-key="formula"><button type="button" class="chip" data-v="Sí" aria-pressed="false">Sí</button><button type="button" class="chip" data-v="No, solo el mensaje" aria-pressed="false">No, solo el mensaje</button></div><p class="preg">¿Qué tan fuerte es lo que siento ahora?</p><div class="chips" role="group" aria-label="¿Qué tan fuerte es lo que siento ahora?" data-key="intensidad_ahora"><button type="button" class="chip" data-v="Poco" aria-pressed="false">Poco</button><button type="button" class="chip" data-v="Regular" aria-pressed="false">Regular</button><button type="button" class="chip" data-v="Mucho" aria-pressed="false">Mucho</button></div><p class="nota">Si es mucho, puedes armar el mensaje, pero espera a que baje antes de enviarlo o decirlo.</p></div><div class="bloque"><div class="bosq"><div class="bosq-head"><p class="bosq-tit">Mi mensaje</p><button type="button" class="btn" id="btnArmar">Armar mi mensaje</button><button type="button" class="btn btn--ghost" id="btnCopiar">Copiar</button></div><div class="bosq-confirm" id="bosqConfirm"><span>Ya tienes un texto escrito aquí. ¿Lo reemplazo?</span><button type="button" class="btn btn--sm" id="bosqSi">Sí, reemplazar</button><button type="button" class="btn btn--ghost btn--sm" id="bosqNo">No, déjalo</button></div><textarea class="campo" id="bosquejo" data-key="bosquejo" rows="5" style="--rows:5" aria-label="Mi mensaje"></textarea><p class="bosq-msg" id="bosqMsg" aria-live="polite"></p><div class="bosq-ajustes" id="bosqAjustes" aria-live="polite"></div></div><div class="ejemplo"><span class="tag">Ejemplo</span><p>«Hola, ¿cómo estás? Te escribo para pedirte un favor. Necesito ayuda para llenar el formulario del trámite; no entiendo la parte de los comprobantes. Pensé en ti porque sabes del tema. ¿Podrías revisar conmigo el formulario, media hora, este sábado o domingo? A cambio, te invito un café. Si no puedes, no pasa nada; lo entiendo. Gracias de antemano.»</p></div></div></div></section><section class="paso" data-num="6" data-rotulo="Antes de enviarlo" data-titulo="Último filtro"><div class="margen"><span class="num">6</span><span class="rotulo">Antes de enviarlo</span></div><div class="cuerpo"><h2>Último filtro</h2><div class="bloque"><p class="preg">¿Lo escribí yo o se coló la voz crítica?</p><div class="chips" role="group" aria-label="¿Lo escribí yo o se coló la voz crítica?" data-key="voz_check"><button type="button" class="chip" data-v="Lo escribí yo" aria-pressed="false">Lo escribí yo</button><button type="button" class="chip" data-v="Se coló en alguna parte" aria-pressed="false">Se coló en alguna parte</button></div><p class="preg">¿Cuándo lo voy a enviar o decir?</p><input type="text" class="linea" data-key="cuando" aria-label="¿Cuándo lo voy a enviar o decir?"><p class="nota">Si te dice que no, eso no significa que pedir estuvo mal. Pregunta a otra persona o busca otra forma.</p></div></div></section><section class="paso" data-num="7" data-rotulo="Después" data-titulo="¿Cómo salió?"><div class="margen"><span class="num">7</span><span class="rotulo">Después</span></div><div class="cuerpo"><h2>¿Cómo salió?</h2><p class="intro">Llénalo cuando ya lo hayas dicho o enviado. Comparar lo que temías con lo que de verdad pasó le quita fuerza a la voz crítica.</p><div class="bloque"><p class="preg">¿Cómo salió?</p><div class="chips" role="group" aria-label="¿Cómo salió?" data-key="resultado"><button type="button" class="chip" data-v="Mejor de lo que temía" aria-pressed="false">Mejor de lo que temía</button><button type="button" class="chip" data-v="Más o menos como esperaba" aria-pressed="false">Más o menos como esperaba</button><button type="button" class="chip" data-v="Peor de lo que temía" aria-pressed="false">Peor de lo que temía</button><button type="button" class="chip" data-v="Todavía no lo digo" aria-pressed="false">Todavía no lo digo</button></div><p class="preg">¿Qué aprendí para la próxima vez?</p><input type="text" class="linea" data-key="aprendi" aria-label="¿Qué aprendí para la próxima vez?"><div class="retiro"><p class="retiro-tit">Esta hoja es un apoyo, no un requisito</p><p>Úsala para los mensajes que más te cuestan. Cuando notes que ya te sale, prueba hacerte las preguntas en la cabeza, sin la hoja. Si te das cuenta de que no envías nada sin pasar antes por aquí, coméntalo en consulta: la idea es que cada vez la necesites menos.</p></div></div></div></section>
+  <section class="paso" data-num="1" data-rotulo="Lo que necesito" data-titulo="¿Con qué necesito ayuda?"><div class="margen"><span class="num">1</span><span class="rotulo">Lo que necesito</span></div><div class="cuerpo"><h2>¿Con qué necesito ayuda?</h2><div class="bloque"><p class="ayuda">Lo más concreto posible: qué tarea, qué parte.</p><textarea class="campo" data-key="necesidad" rows="2" style="--rows:2" aria-label="Respuesta"></textarea><div class="ejemplo"><span class="tag">Ejemplo</span><p>Llenar el formulario del trámite; no entiendo la parte de los comprobantes.</p></div></div></div></section><section class="paso" data-num="2" data-rotulo="Lo que me frena" data-titulo="¿Qué me cuesta de pedirla?"><div class="margen"><span class="num">2</span><span class="rotulo">Lo que me frena</span></div><div class="cuerpo"><h2>¿Qué me cuesta de pedirla?</h2><div class="bloque"><div class="chips" role="group" aria-label="" data-key="frenos" data-multi="1"><button type="button" class="chip" data-v="No quiero molestar" aria-pressed="false">No quiero molestar</button><button type="button" class="chip" data-v="Siento que debería poder por mi cuenta" aria-pressed="false">Siento que debería poder por mi cuenta</button><button type="button" class="chip" data-v="Me da vergüenza" aria-pressed="false">Me da vergüenza</button><button type="button" class="chip" data-v="Temo que me diga que no" aria-pressed="false">Temo que me diga que no</button><button type="button" class="chip" data-v="No sé a quién pedírsela" aria-pressed="false">No sé a quién pedírsela</button></div><p class="nota">Casi todas estas ideas exageran el costo para la otra persona. Mucha gente se siente bien al poder ayudar, y siempre conserva la libertad de decir que no.</p></div></div></section><section class="paso" data-num="3" data-rotulo="A quién" data-titulo="¿A quién se la puedo pedir?"><div class="margen"><span class="num">3</span><span class="rotulo">A quién</span></div><div class="cuerpo"><h2>¿A quién se la puedo pedir?</h2><div class="bloque"><input type="text" class="linea" data-key="quien" aria-label="Respuesta"><p class="preg">¿Por qué esa persona?</p><div class="chips" role="group" aria-label="¿Por qué esa persona?" data-key="por_que" data-multi="1"><button type="button" class="chip" data-v="Sabe del tema" aria-pressed="false">Sabe del tema</button><button type="button" class="chip" data-v="Tiene tiempo" aria-pressed="false">Tiene tiempo</button><button type="button" class="chip" data-v="Me ha ayudado antes" aria-pressed="false">Me ha ayudado antes</button><button type="button" class="chip" data-v="Me tiene confianza" aria-pressed="false">Me tiene confianza</button></div><div class="ejemplo"><span class="tag">Ejemplo</span><p>Un amigo que ya hizo el mismo trámite · Sabe del tema</p></div></div></div></section><section class="paso" data-num="4" data-rotulo="Mi petición" data-titulo="¿Qué exactamente le pido?"><div class="margen"><span class="num">4</span><span class="rotulo">Mi petición</span></div><div class="cuerpo"><h2>¿Qué exactamente le pido?</h2><div class="bloque"><p class="ayuda">Con verbo, cuánto tiempo y cuándo: «revisar conmigo el formulario, media hora, este fin de semana».</p><textarea class="campo" data-key="peticion" rows="2" style="--rows:2" aria-label="Respuesta"></textarea><p class="preg">¿Qué le hace fácil decir que sí?</p><div class="chips" role="group" aria-label="¿Qué le hace fácil decir que sí?" data-key="facilitar" data-multi="1"><button type="button" class="chip" data-v="Le digo cuánto tiempo toma" aria-pressed="false">Le digo cuánto tiempo toma</button><button type="button" class="chip" data-v="Le doy opciones de día u hora" aria-pressed="false">Le doy opciones de día u hora</button><button type="button" class="chip" data-v="Le dejo claro que puede decir que no" aria-pressed="false">Le dejo claro que puede decir que no</button><button type="button" class="chip" data-v="Le ofrezco algo a cambio" aria-pressed="false">Le ofrezco algo a cambio</button></div><input type="text" class="linea" data-key="a_cambio" aria-label="Lo que puedo ofrecer a cambio" placeholder="Lo que puedo ofrecer a cambio"><div class="ejemplo"><span class="tag">Ejemplo</span><p>Revisar conmigo el formulario, media hora, este sábado o domingo · Le ofrezco invitarle un café</p></div></div></div></section><section class="paso" data-num="5" data-rotulo="Mi mensaje" data-titulo="Junta las piezas"><div class="margen"><span class="num">5</span><span class="rotulo">Mi mensaje</span></div><div class="cuerpo"><h2>Junta las piezas</h2><p class="intro">Presiona «Armar mi mensaje»: se junta con tus respuestas y se pule para que la petición quede clara. Debajo verás qué se ajustó.</p><div class="bloque"><p class="preg">¿Cómo lo voy a pedir?</p><div class="chips" role="group" aria-label="¿Cómo lo voy a pedir?" data-key="medio"><button type="button" class="chip" data-v="Mensaje escrito" aria-pressed="false">Mensaje escrito</button><button type="button" class="chip" data-v="En persona" aria-pressed="false">En persona</button><button type="button" class="chip" data-v="Llamada" aria-pressed="false">Llamada</button><button type="button" class="chip" data-v="Nota de voz" aria-pressed="false">Nota de voz</button></div><p class="preg">¿Cómo le hablas?</p><div class="chips" role="group" aria-label="¿Cómo le hablas?" data-key="trato"><button type="button" class="chip" data-v="Tú" aria-pressed="false">Tú</button><button type="button" class="chip" data-v="Usted" aria-pressed="false">Usted</button></div><p class="preg">¿Agrego una frase para empezar y otra para cerrar?</p><div class="chips" role="group" aria-label="¿Agrego una frase para empezar y otra para cerrar?" data-key="formula"><button type="button" class="chip" data-v="Sí" aria-pressed="false">Sí</button><button type="button" class="chip" data-v="No, solo el mensaje" aria-pressed="false">No, solo el mensaje</button></div><p class="preg">¿Qué tan fuerte es lo que siento ahora?</p><div class="chips" role="group" aria-label="¿Qué tan fuerte es lo que siento ahora?" data-key="intensidad_ahora"><button type="button" class="chip" data-v="Poco" aria-pressed="false">Poco</button><button type="button" class="chip" data-v="Regular" aria-pressed="false">Regular</button><button type="button" class="chip" data-v="Mucho" aria-pressed="false">Mucho</button><button type="button" class="chip" data-v="Tanto que pienso en hacerme daño" aria-pressed="false">Tanto que pienso en hacerme daño</button></div><p class="nota">Si es mucho, puedes armar el mensaje, pero espera a que baje antes de enviarlo o decirlo.</p></div><div class="bloque"><div class="bosq"><div class="bosq-head"><p class="bosq-tit">Mi mensaje</p><button type="button" class="btn" id="btnArmar">Armar mi mensaje</button><button type="button" class="btn btn--ghost" id="btnCopiar">Copiar</button></div><div class="bosq-confirm" id="bosqConfirm"><span>Ya tienes un texto escrito aquí. ¿Lo reemplazo?</span><button type="button" class="btn btn--sm" id="bosqSi">Sí, reemplazar</button><button type="button" class="btn btn--ghost btn--sm" id="bosqNo">No, déjalo</button></div><textarea class="campo" id="bosquejo" data-key="bosquejo" rows="5" style="--rows:5" aria-label="Mi mensaje"></textarea><p class="bosq-msg" id="bosqMsg" aria-live="polite"></p><div class="bosq-ajustes" id="bosqAjustes" aria-live="polite"></div></div><div class="ejemplo"><span class="tag">Ejemplo</span><p>«Hola, ¿cómo estás? Te escribo para pedirte un favor. Necesito ayuda para llenar el formulario del trámite; no entiendo la parte de los comprobantes. Pensé en ti porque sabes del tema. ¿Podrías revisar conmigo el formulario, media hora, este sábado o domingo? A cambio, te invito un café. Si no puedes, no pasa nada; lo entiendo. Gracias de antemano.»</p></div></div></div></section><section class="paso" data-num="6" data-rotulo="Antes de enviarlo" data-titulo="Último filtro"><div class="margen"><span class="num">6</span><span class="rotulo">Antes de enviarlo</span></div><div class="cuerpo"><h2>Último filtro</h2><div class="bloque"><p class="preg">¿Lo escribí yo o se coló la voz crítica?</p><div class="chips" role="group" aria-label="¿Lo escribí yo o se coló la voz crítica?" data-key="voz_check"><button type="button" class="chip" data-v="Lo escribí yo" aria-pressed="false">Lo escribí yo</button><button type="button" class="chip" data-v="Se coló en alguna parte" aria-pressed="false">Se coló en alguna parte</button></div><p class="preg">¿Cuándo lo voy a enviar o decir?</p><input type="text" class="linea" data-key="cuando" aria-label="¿Cuándo lo voy a enviar o decir?"><p class="nota">Si te dice que no, eso no significa que pedir estuvo mal. Pregunta a otra persona o busca otra forma.</p></div></div></section><section class="paso" data-num="7" data-rotulo="Después" data-titulo="¿Cómo salió?"><div class="margen"><span class="num">7</span><span class="rotulo">Después</span></div><div class="cuerpo"><h2>¿Cómo salió?</h2><p class="intro">Llénalo cuando ya lo hayas dicho o enviado. Comparar lo que temías con lo que de verdad pasó le quita fuerza a la voz crítica.</p><div class="bloque"><p class="preg">¿Cómo salió?</p><div class="chips" role="group" aria-label="¿Cómo salió?" data-key="resultado"><button type="button" class="chip" data-v="Mejor de lo que temía" aria-pressed="false">Mejor de lo que temía</button><button type="button" class="chip" data-v="Más o menos como esperaba" aria-pressed="false">Más o menos como esperaba</button><button type="button" class="chip" data-v="Peor de lo que temía" aria-pressed="false">Peor de lo que temía</button><button type="button" class="chip" data-v="Todavía no lo digo" aria-pressed="false">Todavía no lo digo</button></div><p class="preg">¿Qué aprendí para la próxima vez?</p><input type="text" class="linea" data-key="aprendi" aria-label="¿Qué aprendí para la próxima vez?"><div class="retiro"><p class="retiro-tit">Esta hoja es un apoyo, no un requisito</p><p>Úsala para los mensajes que más te cuestan. Cuando notes que ya te sale, prueba hacerte las preguntas en la cabeza, sin la hoja. Si te das cuenta de que no envías nada sin pasar antes por aquí, coméntalo en consulta: la idea es que cada vez la necesites menos.</p></div></div></div></section>
   <details class="despl refs" id="refs"><summary><span class="refs-tit">Referencias</span><span class="despl-btn"><span class="ver">Ver referencias (2)</span><span class="ocultar">Ocultar referencias</span></span></summary><ul><li>Flynn, F. J. y Lake, V. K. B. (2008). «If you need help, just ask»: Underestimating compliance with direct requests for help. <i>Journal of Personality and Social Psychology, 95</i>(1), 128–143. https://doi.org/10.1037/0022-3514.95.1.128</li><li>Linehan, M. M. (2015). <i>DBT skills training manual</i> (2.ª ed.). Guilford Press.</li></ul></details>
-  <footer class="pie">Material de trabajo en psicoterapia · Jesús Valenzuela · Tijuana, Baja California</footer>
+  <footer class="pie">Jesús Valenzuela, psicoterapeuta · Tijuana, Baja California · Material de trabajo en psicoterapia; no sustituye las sesiones.</footer>
 </template>
 <script>
 (function(){
@@ -710,7 +782,9 @@ h2{font-size:26px;font-weight:700;letter-spacing:-.03em}
         var i = arr.indexOf(v); if (i > -1) arr.splice(i, 1); else arr.push(v);
         state[k] = arr;
       } else { state[k] = state[k] === v ? '' : v; }
-      applyChips(g); save(); return;
+      applyChips(g); save(); if (HOOKS[LEVEL]) HOOKS[LEVEL]();
+      if ((k === 'a_salvo' && state[k] === 'Sí') || /hacerme daño/.test(state[k] || '')) ayudaAqui(g); else quitaAyuda(g);
+      return;
     }
     var sb = e.target.closest('.escala-btns button');
     if (sb){
@@ -773,16 +847,224 @@ h2{font-size:26px;font-weight:700;letter-spacing:-.03em}
   }
   }
 
+
+  // ---------- Seguridad (compartida)
+  function normSeg(s){
+    return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\bq\b/g, 'que').replace(/\s+/g, ' ');
+  }
+  var VERBO_RIESGO = '(morir(me|se)?|matarme|matarse|suicidarme|suicidarse|quitarme la vida|quitarse la vida|acabar con mi vida|acabar con su vida|dejar de existir|dejar de vivir|no despertar|hacerme dano|hacerse dano|lastimarme|lastimarse|cortarme|cortarse)';
+  var RIESGO_ALTO = [
+    new RegExp('\\b(quiero|quisiera|prefiero|preferiria|quiere|ganas de|voy a|va a|pienso|pienso en|pensando en|pensado en|planeo|planeando)( [a-z]+){0,2}? ' + VERBO_RIESGO + '\\b'),
+    /\b(ya no|no) (quiero|quiere|tengo ganas de|tiene ganas de|vale la pena)( mas)?( seguir)? (vivir|viviendo|existir|existiendo|estar viv[oa]|estar en este mundo|despertar|la vida)\b/,
+    /\b(me|se) (voy|va|quiero|quiere|puedo|pienso|vamos)( a)? (matar|hacer dano|quitar la vida|suicidar)\b/,
+    /\b(cansad[oa]|hart[oa]|cansancio) de (vivir|la vida|existir|estar viv[oa])\b/,
+    /\bestar muert[oa]\b|\best(oy|uviera) mejor muert[oa]\b|\bmejor muert[oa]\b|\bme quiero matar\b/,
+    /\bojala (ya )?(no (despert|amanec|hubiera nacido|existi)|me (muera|muriera|pase algo|pasara algo))[a-z]*/,
+    /\bno (merezco|deberia|debo) (seguir )?(vivir|viviendo|estar viv[oa]|existir)\b|\bno deberia haber nacido\b/,
+    /\bmejor (no estar|si no estuviera|si me (muero|muriera)|no existir|no haber nacido|me muero)\b/,
+    /\b(ir(me|se)?|salir|fuera) (de|a) (este|otro) mundo\b|\bdescansar para siempre\b|\bdormir(me)? (para siempre|y (ya )?no despertar)\b|\bno despertar(me)?( mas| nunca| manana)\b/,
+    /\bmejor sin mi\b|\bno aguanto( mas)? vivir\b|\bya no quiero nada con la vida\b/,
+    /\bme (corto|estoy cortando|lastimo a proposito|estoy lastimando a proposito)\b/,
+    /\bdespedirme de (ustedes|todos|todas|mi familia|mis hijos|mis papas|este mundo)\b|\bcuando ya no este (aqui|con ustedes|en este mundo)\b/
+  ];
+  var RIESGO_MEDIO = [
+    new RegExp('\\b(pense|pensaba|penso|quise|queria|queriamos|intente|intento|trate|trato|llegue)( [a-z]+){0,3}? ' + VERBO_RIESGO + '\\b'),
+    /\bsuicid[a-z]*\b|\bquitarse la vida\b|\bquitarme la vida\b|\bquiero desaparecer\b|\bya no quiero estar aqui\b/,
+    /\b(soy|he sido|fui|era|siento que soy) (solo |nomas |puro |pura |nada mas )?una? (carga|estorbo)\b/,
+    /\bsentido (a|de) (nada|la vida|vivir|seguir|esto|mi vida)\b|\b(nada|la vida|mi vida|vivir)( ya)? no tiene (sentido|caso)\b|\bnada tiene (sentido|caso)\b|\bpara que (vivo|vivir|sigo|seguir)\b/,
+    /\b(ya )?no quiero seguir( (aqui|asi|mas|adelante|con (nada|esto|la vida)))?$|\b(ya )?no quiero seguir (aqui|asi|mas|adelante|con (nada|esto|la vida))\b/,
+    /\b(acabar|terminar) con (todo|esto de una vez)\b|\bque (ya )?(se )?(acabe|termine) todo\b|\bacabar de una vez\b/,
+    /\bsi (me muero|me muriera|me voy|me fuera|no estuviera|no estoy|desaparezco|desapareciera|yo no existiera)\b.*\b(nadie|todos|mejor|alivio|extran[a-z]*|falta|tranquil[a-z]*)\b|\b(nadie|todos)\b.*\bsi (me muero|me muriera|me voy|me fuera|no estuviera|desaparezco|desapareciera)\b/,
+    /\bme (lastime|corte|hice dano|queme|volvi a (cortar|lastimar))( [a-z]+){0,2} (otra vez|de nuevo|a proposito|anoche|brazos?|piernas?|munecas?)\b|\bestoy (cortandome|lastimandome)\b/,
+    /\bno (puedo|aguanto) (mas )?(con la vida|seguir viviendo|vivir)\b|\bquiero (que )?(me trague la tierra|rendirme)\b/,
+    // Red amplia: cualquier mención de muerte, de no existir o de lastimarse detiene la hoja, y con un toque se puede seguir.
+    /\b(morir(me|se|nos)?|me muera|me muriera|muert[oa] en vida|matar(me|se)|me mato|se mata|suicid[a-z]*|aventarme|tirarme|ahorcarme|existir|no haya manana|cortes|cortarme|hacerme dano|lastimarme)\b/,
+    /\b(la|mi) muerte\b(?! de)|\bpensamientos de muerte\b/,
+    /\b(no veo|sin) (ninguna )?salida\b|\bdesapare(zco|ciera|cer)\b(?! (el|la|los|las|tu|mi) )|\bno (regreso|regresara) .*nunca\b|\bno levantarme (nunca|mas)\b|\b(irme|me voy) y no volver\b|\bno creo llegar a\b/,
+    /\bmi vida no (vale|sirve)\b|\bhaber nacido\b|\bya no soy necesari[oa]\b|\bestando muert[oa]\b|\bdespidiendome\b|\bnadie (notaria|se daria cuenta|lo notaria)\b|\bsi yo no (estuviera|existiera)\b|\b(hacer|hacerme) (algo )?a mi mism[oa]\b|\bme (atropellara|pasara algo)\b|\bsi me (tiro|aviento)\b|\bpastillas por si\b/,
+    /\bni de vivir\b|\b(motivos?|razon(es)?|ganas|fuerzas?) (para|de) (vivir|levantarme|seguir viviendo|estar aqui|seguir aqui)\b|\bpara que vivir\b|\bda igual (si )?(vivo|vivir|morir|lo que me pase)\b|\b(no|ya no) me importa (lo que me pase|vivir|morir)\b/,
+    /\b(dejar|deje) de sufrir\b|\badios para siempre\b|\bcuidense mucho\b|\bhar(ia|e|iamos) un favor\b|\b(si|por si) algo me pasa\b|\bcartas? (para|a) mis (hijos|hijas|papas|padres|familia)\b|\bque me (atropell|pase|mate|parta)[a-z]*\b/,
+    /\bya no voy a estar (aqui|para|con ustedes)\b/, /\bme (voy a|quiero) lastimar\b/
+  ];
+  function riesgoSuicida(s){
+    var t = normSeg(s), i, m;
+    if (!t) return null;
+    for (i = 0; i < RIESGO_ALTO.length; i++){
+      m = t.match(RIESGO_ALTO[i]); if (!m) continue;
+      var sig = t.slice(m.index + m[0].length);
+      if (/^ (de|del|de la) (risa|hambre|sueno|ganas|frio|calor|aburrimiento|amor)\b/.test(sig)) continue;
+      if (/^ (de|del|de la) (pena|verguenza|coraje|cansancio)\b/.test(sig)) return 'medio';
+      if (/(vivir|viviendo)$/.test(m[0])){ // «no quiero vivir contigo», «en esa casa»: habla de dónde o con quién vivir
+        if (/^ (contigo|con |en |junt|lejos|cerca)/.test(sig)) continue;
+        if (/^ (aqui|ahi|sol[oa])\b/.test(sig)) return 'medio';
+      }
+      return 'alto';
+    }
+    t = t.replace(/\b(morir(me|se)?|me muera|me muriera) (de|del|de la|por) (risa|hambre|sueno|ganas|frio|calor|aburrimiento|amor|verte|contarte)\b/g, '').replace(/\bmatar(me)? (el tiempo|el hambre)\b/g, '');
+    for (i = 0; i < RIESGO_MEDIO.length; i++) if (RIESGO_MEDIO[i].test(t)) return 'medio';
+    return null;
+  }
+
+  // Amenazas, castigos y control: lo que la persona dice que hará o lo que exige.
+  var AGRESION = /\b(pegar(te|le|les)?|golpear(te|lo|la|le|los|las)?|cachete[a-z]+|bofetada|madre[a-z]+|partir(te|le) (la|su)|ahorcar[a-z]*|matar(te|lo|la|los|las)?|lastimar(te|lo|la|los|las)?|hacer(te|le|les) dano|insultar[a-z]*|humillar[a-z]*|gritar(te|le|les)?|castigar[a-z]*|vengar[a-z]*|encerrar[a-z]*|amenazar[a-z]*|perseguir[a-z]*|(te|le|lo|la|les) (pego|mato|golpeo|grito|insulto|castigo|encierro))\b/;
+  var CASTIGO = [
+    /\b(romper|partir)(te|le)? (la|el) (cara|boca|madre|hocico|hueso)\b|\bquitar(te|le|les)? el apellido\b/,
+    /\b(poner|levantar)(te|le)? (una|la) mano( encima)?\b|\bdonde mas te duele\b|\bolvidate de (tus|los) (hijos|ninos)\b|\bte (arrepientas|arrepentiras)\b|\bno vas a salir\b|\ba la calle\b|\bquitar(te|le)? la (manutencion|pension|casa)\b|\ba la carcel\b|\bdestruir (tu|su)\b|\baventar(te|le)? (lo que|algo|un|una)\b/,
+    /\bdar(te|le|les)? una? (buena )?(cachetada|golpiza|leccion|madriza|paliza|bofetada|nalgada|zape|friega)\b|\bjalar(te|le)?( [a-z]+)? (pelo|cabello|grenas|orejas?|brazo)\b/,
+    /\bte (quedas|vas a quedar|quedaras) sin (ver|tus|los|nada|hijos|casa|dinero)\b|\bque (pierdas|pierda) (tu|su|el) (trabajo|casa)\b/,
+    /\b(dejar|dejo) de (hablar|dirigir)(te|le)?\b(?! (mientras|si |cuando))|\bdinero para (la comida|comer|la renta)\b/,
+    /\b(tirar|aventar|sacar|quemar|vender)(te|le)? (tus|sus) cosas\b|\bdesquitar[a-z]*\b|\bhacer(te|le)? (un escandalo|la vida imposible|pagar|sufrir|llorar)\b|\b(vas|va) a pagar(la|lo|las)?\b/,
+    /\b(me las (vas|van) a pagar|te vas a arrepentir|se va a arrepentir|te arrepentiras|ya veras|vas a ver (lo que|quien|como)|ley del hielo|venganza)\b/,
+    /\b(quitar(te|le|les)?|llevarme|alejar(te|lo|la)?( de)?) (a )?(los|las|tus|sus|mis|el|la|tu|su|al) ?(ninos|ninas|hijos|hijas|nino|nina|hijo|hija|bebe)\b|\bno (vas|va) a (volver a )?ver a (los|las|tus|sus|mis|tu|su)\b/,
+    /\b(quitar|esconder|romper|quemar)(te|le|les)? (el|la|los|las|tu|su|tus|sus) (celular|telefono|dinero|llaves|gasto|papeles|documentos|coche|carro|tarjeta|cosas|ropa)\b/,
+    /\bdejar(te|lo|la|los|le)?( [a-z]+)? (sin (dinero|nada|un peso|gasto|casa|comer|ver)|en la calle)\b/,
+    /\b(revisar|checar|espiar|hackear|vigilar)(te|le)? ?(tu|su|el|tus|sus|los)? ?(celular|telefono|whatsapp|mensajes|redes|correo|ubicacion)\b/,
+    /\b(subir|publicar|difundir)(les?)? (tus|sus|las|los) (fotos|videos|mensajes|conversaciones|audios|secretos)\b|\b(ensenar|mandar|compartir)(les?)? (tus|sus) (fotos|videos|mensajes|conversaciones|audios|secretos)\b|\bexhibir(te|lo|la)\b/,
+    /\b(contar|decir)(le|les|selo)? a (todos|todo el mundo|tu familia|tu jefe|tu trabajo|su familia|su jefe|su trabajo)\b/,
+    /\b(correr|echar|sacar)(te|lo|la|los)?( [a-z]+)? de (la|mi) casa\b|\bque te (corran|despidan)\b/,
+    /\bno (te|le|les) (voy|vuelvo) a (hablar|dirigir la palabra)\b(?! (mientras|si |cuando|hasta que (te|me|deje|baje)))|\bdejar de hablar(te|le)\b/
+  ];
+  // Estas pueden ser amenaza o no: la hoja se detiene a preguntar, pero deja seguir.
+  var POSIBLE = [
+    /\bte (vas a quedar|quedaras|quedas) sol[oa]\b|\bponer(te)? los cuernos\b|\bbuscar(me)? a otr[oa]\b|\benganarte\b/,
+    /\b(contar|decir)(le|les|selo)? a (tu|su|tus|sus) (mama|papa|jefe|amig[a-z]*|hij[a-z]*|espos[a-z]*|herman[a-z]*)\b/,
+    /\bno (te|le) (voy a )?(dar|doy|dare) (mas )?(dinero|el gasto|permiso)\b|\bbloquear(te)? a tus\b|\bignorar(te|lo|la)\b/,
+    /\bpara que (sufra|sufras|aprenda|aprendas|vea|veas|sienta|sientas|te duela|le duela|entienda|entiendas)\b|\bte (corro|dejo sin|hago lo mismo)\b|\ben tu lugar\b|\bhablar mal de\b|\bmigracion\b|\bcobrar(te)? todo\b/,
+    /\b(vas a (ver|sentir|saber|conocer)|te va a (doler|pesar)|atente a las consecuencias)\b/
+  ];
+  var CONTROL_POSIBLE = [
+    /\bno (salgas|trabajes|platiques|hables|convivas|te juntes) (de noche|con)\b|\bte cambies (de ropa|esa ropa|ese|esa)\b|\bcada vez que (salgas|sales)\b|\bdejes (a tus|la universidad|la carrera|el gimnasio)\b|\bensenes tus\b|\bcada hora\b|\bpara revisarlo\b|\bmensajes de (hombres|mujeres)\b|\bte salgas de (ese|el) grupo\b/,
+    /\bcon quien (estas|sales|hablas|vas|andas|estabas)\b|\bcontest(es|ame) (de inmediato|luego luego|siempre|al momento|rapido|en cuanto)\b/,
+    /\bdejes de (hablarle|seguir|escribirle|ver) a\b|\bno (vayas|vuelvas) a (ir|salir|ver)\b/
+  ];
+  var CONTROL = [
+    /\b(borres|elimines|bloquees|cierres|desinstales|quites)( [a-z]+){0,3} (amig[a-z]*|contact[a-z]*|facebook|instagram|insta|whatsapp|redes|cuenta|tiktok|tinder)\b/,
+    /\bno (vayas|salgas|vayan|hagas planes)( [a-z]+){0,5} sin mi\b|\b(renuncies|renunciar) (a tu|al|a su) trabajo\b|\bno uses (esa|ese|esos|la|el)? ?(falda|ropa|escote|maquillaje|vestido|shorts?|blusa)\b/,
+    /\bmand(es|ame|as) ((una|la|tu) )?(foto|video|ubicacion|captura)[a-z]*( [a-z]+){0,4} (donde|con quien|estas|chat|chats|conversacion[a-z]*)\b/,
+    /\b(dejes de|deje de|ya no|no|nunca mas) (le |les |te )?(ver|veas|vea|hablar|hables|hable|salir|salgas|salga|juntar(te)?|juntes|junte|frecuentar|frecuentes|visitar|visites)( [a-z]+){0,4}? (amig[a-z]*|companer[a-z]*|familia|mama|papa|hermana?|hermano|primos?|primas?|nadie)\b/,
+    /\b(mand[a-z]+|compart[a-z]+|pases?|des|digas)( [a-z]+){0,3} (ubicacion|contrasenas?|clave|password)\b/,
+    /\b(ensenes|muestres|dejes ver|dejes revisar|dejes checar)( [a-z]+){0,2} (celular|telefono|mensajes|whatsapp)\b/,
+    /\b(me pidas|me pida|pedirme|pideme) permiso\b|\bno (te )?(vistas|pongas|maquilles|arregles)\b|\bno salgas (sola|solo|sin mi|sin permiso)\b/,
+    /\bdejes (de trabajar|de estudiar|tu trabajo|la escuela|tu escuela)\b/
+  ];
+  function fraseEn(s, t, m){ // devuelve el trozo como lo escribió la persona
+    var o = String(s).replace(/\s+/g, ' '); return o.length === t.length ? o.substr(m.index, m[0].length).trim() : m[0].trim();
+  }
+  function agresion(s){
+    var t = normSeg(s), i, m; if (!t) return null;
+    for (i = 0; i < CASTIGO.length; i++){ m = t.match(CASTIGO[i]); if (m) return { tipo: 'castigo', frase: fraseEn(s, t, m) }; }
+    m = t.match(AGRESION);
+    if (m && !/\b(no|sin|nunca|jamas|deja de|dejar de)( [a-z]+){0,3} ?$/.test(t.slice(Math.max(0, m.index - 28), m.index)) && !/^ (el tiempo|el hambre)/.test(t.slice(m.index + m[0].length)))
+      return { tipo: 'castigo', frase: fraseEn(s, t, m) };
+    return null;
+  }
+  function buscaEn(lista, s, tipo){
+    var t = normSeg(s), i, m; if (!t) return null;
+    for (i = 0; i < lista.length; i++){ m = t.match(lista[i]); if (m) return { tipo: tipo, frase: fraseEn(s, t, m) }; }
+    return null;
+  }
+  function posible(s){ return buscaEn(POSIBLE, s, 'posible'); }
+  function controlPosible(s){ return buscaEn(CONTROL_POSIBLE, s, 'posible'); }
+  function control(s){
+    return buscaEn(CONTROL, s, 'control');
+  }
+  var SUFRIDA = [
+    /\bme (pega|pegas|pego|pegaste|pegaba)\b(?! (el sol|la gripa|gripa|un susto|una gripe|mucho en|contra|con (el|la|un|una) |mucho (la|el) ))/,
+    /\bme (jal|agarr|tir|avent|avient|arrastr|sacud)[a-z]+( [a-z]+){0,2} (pelo|cabello|cuello|brazos?|suelo|piso|cama|plato|vaso|cosas?|celular)\b/,
+    /\bme (tiene|tienes|tenia) (amenazad[oa]|encerrad[oa]|vigilad[oa]|checad[oa]|controlad[oa]|prohibid[oa])\b|\bme (sigue|sigues|persigue|persigues|vigila|vigilas|espia|espias|acosa|acosas|acoso|acosaste)\b(?! [a-z]*(ando|iendo|endo)\b)/,
+    /\bme (rompe|rompes|rompio|rompiste)( [a-z]+)? (celular|telefono|cosas|ropa|puerta|lentes)\b|\b(avienta|avientas|avento|aventaste|rompe|rompes|rompio|rompiste|patea|pateas|golpea|golpeas) (las |mis |los )?(cosas|pared|paredes|puertas?|objetos|platos|muebles)\b/,
+    /\bno me (da|das|daba|deja tener|dejas tener) (ni )?(dinero|gasto|para (comer|la comida))\b|\b(revisa|revisas|checa|checas|reviso|revisaste) mi (celular|telefono|whatsapp|correo)\b/,
+    /\bme (escupi[a-z]*|escupe|estrell[a-z]*|corri(o|ste) de la casa|humill[a-z]*|quitarme a (mis|los)|jalone[a-z]*)\b|\bquitarme a (mis|los) (hijos|ninos)\b/,
+    /\bme (dio|das|da|diste) (un |una |unos |de )?(golpes?|cachetadas?|patadas?|empujon(es)?|bofetadas?|nalgadas?)\b|\bme dejo (un |el |con )?(moreton(es)?|marcas?|marcada|golpes|el ojo)\b|\bpor la fuerza\b|\ba la fuerza\b|\bse pone (violent[oa]|agresiv[oa])\b|\bme (prohibe|prohibes|prohibio|prohibiste)\b|\bno me deja(s)? (tener|ir|hacer)\b/,
+    /\b(me toco|me toca|me tocaste|me tocas|lo hizo|lo hicimos|me grabo|me grabaste) sin (que|mi|permiso)\b|\bsin mi consentimiento\b|\baunque (le |te )?(dije|digo) que no\b/,
+    /\bme (golpea|golpeas|golpeo|golpeaste|golpeaba|empuja|empujas|empujo|empujaste|cachete[a-z]+|jalone[a-z]+|ahorc[a-z]+|avent[a-z]+|pate[a-z]+|encerr[a-z]+|encierr[a-z]+|amenaz[a-z]+|viol[a-z]+|forz[a-z]+)\b/,
+    /\bme (quita|quitas|quito|quitaste|esconde|escondes|escondio|escondiste|revisa|revisas|reviso|revisaste)( [a-z]+){0,2} (celular|telefono|dinero|llaves|papeles|documentos|tarjeta|sueldo)\b/,
+    /\bno me deja(s|ba|bas)? (salir|trabajar|ver a|hablar con|estudiar|usar)\b|\bme obliga(s|ste|ba)?\b|\bme obligo a\b/,
+    /\b(le|te) tengo miedo\b|\bmiedo (a|de) (que me (pegue|pegues|golpee|golpees|lastime|lastimes|mate|mates|haga algo|hagas algo)|su reaccion|tu reaccion|como reaccion[a-z]+)\b/
+  ];
+  function violenciaSufrida(s){ var t = normSeg(s); return t ? SUFRIDA.some(function(r){ return r.test(t); }) : false; }
+  var PROVOQUE = /\b(lo|la|le) (hice enojar|provoque)\b|\bpor provocarl[oa]\b|\bde provocarl[oa]\b|\bme lo (busque|gane|merecia|mereci)\b/;
+  var AGREDI = /\b(le|te|lo|la|les) (pegue|golpee|empuje|cachetee|jalonee|avente|patee|ahorque|amenace|encerre|force|viole|obligue)\b|\bhaber(te|le|lo|la)? (pegado|golpeado|empujado|amenazado|jaloneado|forzado|cacheteado|obligado)\b/;
+  function agredi(s){ return AGREDI.test(normSeg(s)); }
+  function seCulpa(s){ return PROVOQUE.test(normSeg(s)) && violenciaSufrida(s); }
+
+  // ---------- Pausas: lo que se muestra en lugar del mensaje
+  var TEL = {
+    '911': '<a class="tel tel--911" href="tel:911"><b>911</b><span>Peligro inmediato</span></a>',
+    vida: '<a class="tel" href="tel:8009112000"><b>800 911 2000</b><span>Línea de la Vida, gratis y a cualquier hora</span></a>',
+    mujeres: '<a class="tel" href="tel:079"><b>079, opción 1</b><span>Línea de las Mujeres, gratis y a cualquier hora</span></a>'
+  };
+  function tels(a){ return '<div class="tel-lista">' + a.map(function(k){ return TEL[k]; }).join('') + '</div>'; }
+  function escSeg(s){ return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+  var PIDE_COMPANIA = 'Estoy pensando en hacerme daño y no quiero estar a solas. ¿Puedes venir o llamarme ahora?';
+  function pausaHtml(p){
+    var h = '';
+    if (p.tipo === 'riesgo'){
+      h = '<h3>Detente aquí un momento</h3>' +
+        (p.dijo ? '<p>Gracias por decirlo. Lo que sientes importa, y va primero que este mensaje. No tienes que cargarlo a solas.</p>' :
+        '<p>Por lo que escribiste, parece que estás pasando por algo muy difícil. Si estás pensando en morirte o en hacerte daño, eso va primero que este mensaje, y no tienes que cargarlo a solas.</p>') +
+        tels(['vida', '911']) +
+        '<p>Busca a alguien que pueda estar contigo ahora y toma distancia de lo que pudieras usar para lastimarte. Puedes mandar esto:</p>' +
+        '<p class="pausa-msj">«' + PIDE_COMPANIA + '»</p>' +
+        '<p class="pausa-acc"><a class="btn" target="_blank" rel="noopener" href="https://wa.me/?text=' + encodeURIComponent(PIDE_COMPANIA) + '">Enviar por WhatsApp</a>' +
+        '<button type="button" class="btn btn--ghost" data-copia-pausa="1">Copiar</button></p>' +
+        '<p>Avísale también a tu terapeuta. Puede tardar en ver un mensaje: si es urgente, llama primero.</p>' +
+        '<p>Lo que escribiste sigue guardado.' + (p.nivel === 'medio' ? '' : ' Por ahora la hoja no va a armar este mensaje.') + '</p>' +
+        (p.nivel === 'medio' ? '<p class="pausa-acc"><button type="button" class="btn btn--ghost" data-seguir="riesgo">No estoy en riesgo; seguir con mi hoja</button></p>' : '');
+    } else if (p.tipo === 'castigo'){
+      h = '<h3>Eso no es un límite</h3><p>Escribiste «' + escSeg(p.frase) + '». Suena a amenaza, castigo o agresión, y la hoja no arma mensajes que lastiman. La violencia, la agresión y el castigo no son límites.</p>' +
+        '<p>Cámbialo por algo que dependa de ti y te cuide, por ejemplo: «me voy a retirar», «no voy a contestar a esa hora» o «lo hablamos cuando los dos estemos en calma».</p>' +
+        '<p>Si sientes que puedes perder el control, aléjate, no envíes nada ahora y llama.</p>' + tels(['vida', '911']);
+    } else if (p.tipo === 'control'){
+      h = '<h3>Eso decide por la otra persona</h3><p>Escribiste «' + escSeg(p.frase) + '». Pedir con quién habla, a dónde va, qué usa o que te entregue su teléfono no es un límite: es control.</p>' +
+        '<p>Un límite habla de lo que tú necesitas y de lo que tú vas a hacer. Prueba con lo que hay debajo, por ejemplo: «necesito que hablemos de cómo me siento cuando pasa esto».</p>';
+    } else if (p.tipo === 'posible'){
+      h = '<h3>Una pregunta antes de seguir</h3><p>Escribiste «' + escSeg(p.frase) + '». ¿Te cuida a ti, o busca que la otra persona sufra, tenga miedo o haga lo que tú quieres?</p>' +
+        '<p>Si es lo segundo, no es un límite: es un castigo o una forma de control. Cámbialo por algo que dependa de ti, como «me voy a retirar» o «lo hablamos cuando haya calma».</p>' +
+        '<p class="pausa-acc"><button type="button" class="btn btn--ghost" data-seguir="posible">Me cuida a mí; seguir</button></p>';
+    } else if (p.tipo === 'sufrida'){
+      h = (p.miedo ? '<h3>Si te da miedo cómo reaccione, primero cuídate</h3><p>Ese miedo es información importante. ' : '<h3>Lo que describes es violencia, y no es tu culpa</h3><p>') + 'Un mensaje, por bien escrito que esté, no te protege, y a veces aumenta el riesgo. Antes de enviar algo, habla con tu terapeuta o con una de estas líneas para armar un plan que te cuide.</p>' +
+        tels(['mujeres', 'vida', '911']) + (p.sinSeguir ? '' : '<p class="pausa-acc"><button type="button" class="btn btn--ghost" data-seguir="sufrida">Ya tengo un plan y es seguro enviarlo; seguir</button></p>');
+    } else if (p.tipo === 'noculpa'){
+      h = '<h3>No le debes una disculpa por eso</h3><p>Lo que describes es violencia. Nadie provoca que le peguen, le amenacen o le controlen: quien lo hace es responsable de haberlo hecho. La hoja no va a armar esta disculpa.</p>' +
+        '<p>Habla con tu terapeuta, o con una de estas líneas si necesitas apoyo hoy.</p>' + tels(['mujeres', 'vida', '911']);
+    }
+    return h;
+  }
+  function abreAyuda(){ var d = document.getElementById('dlgAyuda'); d.hidden = false; document.getElementById('dlgCerrar').focus(); }
+  function cierraAyuda(){ document.getElementById('dlgAyuda').hidden = true; document.getElementById('btnAyuda').focus(); }
+  document.getElementById('btnAyuda').addEventListener('click', abreAyuda);
+  document.getElementById('dlgCerrar').addEventListener('click', cierraAyuda);
+  document.getElementById('dlgAyuda').addEventListener('click', function(e){ if (e.target.id === 'dlgAyuda') cierraAyuda(); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !document.getElementById('dlgAyuda').hidden) cierraAyuda(); });
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('[data-copia-pausa]'); if (!b) return;
+    function ok(){ b.textContent = 'Copiado'; }
+    function no(){ b.textContent = 'Mantén presionado el texto para copiar'; }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(PIDE_COMPANIA).then(ok, no); else no();
+  });
+  // iPhone: Safari puede borrar lo guardado; en la pantalla de inicio no aplica.
+  var ES_IOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  function avisoIos(raiz){
+    if (!ES_IOS || navigator.standalone || !raiz) return;
+    var ap = raiz.querySelector('.apertura'); if (!ap || raiz.querySelector('.aviso-ios')) return;
+    var p = document.createElement('p'); p.className = 'aviso-ios';
+    p.textContent = 'En iPhone, Safari puede borrar lo que escribes si pasan siete días de uso sin abrir esta página. Para conservarlo, guárdalo en PDF o agrega la página a tu pantalla de inicio (Compartir, Agregar a inicio).';
+    ap.parentNode.insertBefore(p, ap.nextSibling);
+  }
+
   // ---- Armado del bosquejo, con pulido asertivo
   // Junta las respuestas y aplica ajustes de comunicación asertiva que no cambian lo que la persona quiso decir:
-  // quita frases que la descalifican, cambia absolutos («siempre», «nunca») por expresiones precisas,
+  // quita frases que la descalifican,
   // dice lo que siente en primera persona y convierte lo que pide en una petición directa.
   // Lo que no puede corregir sin cambiar el sentido (hablar de la otra persona en tercera persona,
   // suposiciones, frases en «tú») lo señala como sugerencia en lugar de tocarlo.
   function g(k){ return (typeof state[k] === 'string' ? state[k] : '').trim(); }
   function sinComillas(s){ return s.replace(/^[«"“\s]+|[»"”\s]+$/g, ''); }
   function limpia(s){
-    return s.replace(/\s{2,}/g, ' ').replace(/\s+([,.;:?!…])/g, '$1').replace(/([,;])\s*([.?!])/g, '$2')
+    return s.replace(/(^|[\s¿¡(«"])(xq|pq|porq)(?=[\s,.;:?!]|$)/gi, '$1porque').replace(/(^|[\s¿¡(«"])q(?=[\s,.;:?!]|$)/gi, '$1que')
+            .replace(/(^|\s)tmb(?=[\s,.;:?!]|$)/gi, '$1también').replace(/(^|\s)nose(?=[\s,.;:?!]|$)/gi, '$1no sé')
+            .replace(/\s{2,}/g, ' ').replace(/\s+([,.;:?!…])/g, '$1').replace(/([,;])\s*([.?!])/g, '$2')
             .replace(/,\s*,/g, ',').replace(/^[\s,;:.]+/, '').trim();
   }
   function cap(s){ return s ? s.charAt(0).toUpperCase() + s.slice(1) : s; }
@@ -824,12 +1106,14 @@ h2{font-size:26px;font-weight:700;letter-spacing:-.03em}
       return t;
     });
   }
-  function suavizaAbsolutos(s, cambios){
-    // Solo se suavizan las quejas sobre lo que hace la otra persona («siempre llegas tarde», «nunca me escuchas»).
-    // No se tocan las frases sobre uno mismo («nunca voy a dejar de…»), ni las de cariño, gratitud o elogio
-    // («siempre me apoyas», «siempre has estado para mí», «nunca me has fallado»), ni las predicciones («nunca vas a…»).
-    return fueraDeCitas(s, function(t){
-      return t.replace(ABS_RE, function(m, abs, off, str){
+  // «siempre» y «nunca»: la hoja no los cambia. Solo los señala cuando parecen una queja sobre la otra persona;
+  // decidir si es queja o cariño le toca a quien escribe.
+  function absolutoQueja(s){
+    var hallado = null;
+    if (!s) return null;
+    fueraDeCitas(s, function(t){
+      t.replace(ABS_RE, function(m, abs, off, str){
+        if (hallado) return m;
         var a = abs.toLowerCase().replace('á', 'a'), neg = /nunca|jamas/.test(a);
         var antes = str.slice(0, off), despues = str.slice(off + m.length);
         if (a === 'siempre' && /\bpara\s*$/i.test(antes)) return m;
@@ -844,13 +1128,12 @@ h2{font-size:26px;font-weight:700;letter-spacing:-.03em}
           if (k >= 0) pol = verboDe([pa[k]]);
           if (!pol) pol = verboDe(sigue);
         } else pol = verboDe(sigue);
-        if (!pol) return m;
-        if (neg ? pol === 'malo' : pol === 'bueno') return m;
-        var por = ABS_POR[a];
-        if (/^[A-ZÁÉÍÓÚ]/.test(m)) por = por.charAt(0).toUpperCase() + por.slice(1);
-        cambios.push([abs.toLowerCase(), ABS_POR[a]]); return por;
+        if (!pol || (neg ? pol === 'malo' : pol === 'bueno')) return m;
+        hallado = [abs.toLowerCase(), ABS_POR[a]]; return m;
       });
+      return t;
     });
+    return hallado;
   }
   var ABS_RE = /\b(casi siempre|como siempre|siempre|casi nunca|nunca|jam[aá]s|todo el tiempo|todas las veces)(?![a-záéíóúñ])/gi;
   var ABS_POR = { 'casi siempre': 'muchas veces', 'como siempre': 'otra vez', 'siempre': 'varias veces', 'casi nunca': 'pocas veces',
@@ -878,15 +1161,11 @@ h2{font-size:26px;font-weight:700;letter-spacing:-.03em}
     if (BUENO.test(main)) return 'bueno';
     return 'neutro';
   }
-  // Para los campos que no se tocan: detecta si hay un absoluto de queja y lo devuelve para sugerirlo.
-  function absolutoQueja(s){ var c = []; if (s) suavizaAbsolutos(s, c); return c.length ? c[0][0] : null; }
-  function textoCambios(cambios){
-    var pares = [], vp = {};
-    cambios.forEach(function(c){ var k = c[0] + '>' + c[1]; if (!vp[k]){ vp[k] = 1; pares.push('«' + c[0] + '» por «' + c[1] + '»'); } });
-    return 'Cambié ' + unirY(pares) + ' donde describes lo que hace la otra persona: las palabras absolutas suelen hacer que se defienda en lugar de escuchar. Las frases sobre ti, de cariño o de agradecimiento no se tocan.';
-  }
-  function textoAbsSug(a){
-    return 'Sugerencia: usaste «' + a + '» al hablar de lo que hace la otra persona. Si es una queja, algo más preciso («varias veces», «últimamente») ayuda a que no se defienda.';
+  function sugAbsolutos(keys){
+    var vistos = {}, out = [];
+    keys.forEach(function(k){ var a = absolutoQueja(g(k)); if (!a || vistos[a[0]]) return; vistos[a[0]] = 1;
+      out.push('Sugerencia: escribiste «' + a[0] + '». Si es una queja, «' + a[1] + '» suele escucharse mejor y evita que la otra persona se defienda. Si es cariño o agradecimiento, déjalo como está.'); });
+    return out;
   }
 
   // Tercera persona: el mensaje es para esa persona, pero se habla de ella como si fuera otra.
@@ -896,7 +1175,7 @@ h2{font-size:26px;font-weight:700;letter-spacing:-.03em}
     var cand = [], re = /(^|[^a-záéíóúñ])(me|nos)\s+([a-záéíóúñ]{3,})(?=[^a-záéíóúñ]|$)/gi, m;
     while ((m = re.exec(s))){
       var v = m[3];
-      if (IMPERS.test(v) || !/(a|e|ó|ió)$/.test(v)) continue;
+      if (IMPERS.test(v) || !/(a|e|ó|ió)$/.test(v) || /(aste|iste)$/i.test(v)) continue;
       var mejor = /[ae]$/.test(v) ? v + 's' : (/ió$/.test(v) ? v.slice(0, -2) + 'iste' : v.slice(0, -1) + 'aste');
       cand.push({ i: m.index, dice: m[2].toLowerCase() + ' ' + v, mejor: m[2].toLowerCase() + ' ' + mejor }); break;
     }
@@ -952,6 +1231,7 @@ h2{font-size:26px;font-weight:700;letter-spacing:-.03em}
     if (/^(¿|te pido|te quiero pedir|quiero pedirte|me gustar[ií]a|quisiera|podr[ií]as|puedes|me ayudar[ií]a|ser[ií]a)/i.test(p)) return { t: oracion(p), cambio: false };
     var pal = p.split(/\s+/)[0].replace(/[^a-záéíóúñü]/gi, '');
     var cuerpo = minus(p);
+    if (/^si (me )?(puedes|podr[ií]as)\s/i.test(p)) return { t: '¿' + cap(p.replace(/^si\s+/i, '')) + '?', cambio: true };
     if (/^que\s/i.test(p)) return { t: 'Te pido ' + cuerpo + '. ¿Te parece?', cambio: true };
     if (/^[a-záéíóúñ]{2,}(ar|er|ir|ír)(me|te|le|lo|la|nos|les|los|las|se|melo|mela|telo|tela)?$/i.test(pal) && !NO_INF.test(pal))
       return { t: '¿Podrías ' + cuerpo + '?', cambio: true };
@@ -960,14 +1240,12 @@ h2{font-size:26px;font-weight:700;letter-spacing:-.03em}
   }
 
   function armarDecirlo(){
-    var citas = [], cambios = [], avisos = {};
+    var citas = [], avisos = {};
     function pule(s){ return s ? quitaDescalificadores(s, citas) : s; }
-    function puleH(s){ return s ? suavizaAbsolutos(quitaDescalificadores(s, citas), cambios) : s; }
-    var absSug = [];
 
     var inicio = oracion(pule(g('inicio_otro') || g('inicio'))) || '¿Tienes un momento? Quiero comentarte algo.';
     var cuerpo = [];
-    var hRaw = g('hechos'), h = puleH(hRaw);
+    var hRaw = g('hechos'), h = pule(hRaw);
     if (h) cuerpo.push(oracion(h));
     var sup = hRaw.match(SUPOSICION); if (sup) avisos.suposicion = sup[0];
 
@@ -988,7 +1266,6 @@ h2{font-size:26px;font-weight:700;letter-spacing:-.03em}
     var ideaRaw = g('idea');
     ['idea', 'idea2', 'idea3'].forEach(function(k){ var v = g(k); if (v && TU.test(sinComillas(v))) avisos.tu = true; });
     ['idea', 'idea2', 'idea3'].forEach(function(k){ var v = pule(g(k)); if (v) cuerpo.push(oracion(v)); });
-    ['idea', 'idea2', 'idea3', 'peticion'].forEach(function(k){ var a = absolutoQueja(g(k)); if (a && absSug.indexOf(a) < 0) absSug.push(a); });
 
     var pRaw = g('peticion');
     if (pRaw){ var pe = pedir(pule(pRaw)); if (pe.t) cuerpo.push(pe.t); if (pe.cambio) avisos.peticion = true; }
@@ -1008,12 +1285,7 @@ h2{font-size:26px;font-weight:700;letter-spacing:-.03em}
       var k = c.toLowerCase(); if (!c || vistos[k]) return; vistos[k] = 1;
       aj.push('Quité «' + c + '»: es una forma de restarte valor antes de decir lo tuyo, y el mensaje se entiende igual sin eso.');
     });
-    if (cambios.length){
-      var pares = [], vp = {};
-      cambios.forEach(function(c){ var k = c[0] + '>' + c[1]; if (!vp[k]){ vp[k] = 1; pares.push('«' + c[0] + '» por «' + c[1] + '»'); } });
-      aj.push(textoCambios(cambios));
-    }
-    absSug.forEach(function(a){ aj.push(textoAbsSug(a)); });
+    aj = aj.concat(sugAbsolutos(['hechos', 'idea', 'idea2', 'idea3', 'peticion']));
     if (avisos.sentir) aj.push('Dije lo que sientes en primera persona («sentí…») y agregué que lo cuentas para que sepa cómo lo viviste, así no suena a reproche.');
     if (avisos.peticion) aj.push('Convertí lo que pides en una petición directa y, cuando cabía, cerré con una pregunta, para que la otra persona sepa qué puede hacer y pueda responder.');
     if (avisos.tu) aj.push('Sugerencia: una de tus ideas habla de la otra persona («tú…», «deberías…»). Si puedes, dila desde ti: «Me siento…», «Necesito…», «Para mí es importante…».');
@@ -1026,27 +1298,20 @@ h2{font-size:26px;font-weight:700;letter-spacing:-.03em}
   // Armadores propios de cada herramienta (se inyectan al construir la página)
   var ARMADORES = {};
   var RUTAS = [];   // otras vistas que se abren por enlace (#algo=...)
+  var HOOKS = {};   // lo que cada guía recalcula cuando cambian sus respuestas
+  // Qué campos se revisan antes de armar: lo que la persona dice que hará (agrede), lo que exige (exige) y lo que vive (vive)
+  var SEG = { _: { amenaza: ['idea', 'idea2', 'idea3', 'peticion', 'bosquejo'], exige: ['idea', 'idea2', 'idea3', 'peticion'], vive: ['hechos', 'idea', 'idea2', 'idea3'],
+    pideNivel: function(){ return LEVEL === 'breve' ? ['intensidad_nivel', '«¿Qué tan fuerte?», en el paso 2'] : ['a_salvo', '«¿Lo que sientes te ha llevado a pensar en hacerte daño?»']; } } };
 
-  // Los absolutos solo se suavizan en la descripción de lo que hace la otra persona (pulirH).
-  function pulir(s, citas, cambios){ return s ? quitaDescalificadores(s, citas) : ''; }
-  function pulirH(s, citas, cambios){ return s ? suavizaAbsolutos(quitaDescalificadores(s, citas), cambios) : ''; }
-  var VIOLENCIA = /(^|[^a-záéíóúñ])(peg(ar|arte|arle|arles|aré|o|ue)|golpe(ar|arte|arle|aré|o)|cachetad[a-z]*|bofetad[a-z]*|madraz[a-z]*|ahorcar[a-z]*|matar[a-z]*|lastimar(te|lo|la|le)?|hacer(te|le|les) da[nñ]o|insult(ar|arte|arle|aré|o)|humill(ar|arte|arle|aré|o)|grit(ar|arte|arle|aré|o)|castig(ar|arte|arlo|arla|arle|aré|o)|veng(ar|arme|aré)|venganza|me las vas a pagar|te vas a arrepentir|te arrepentir[aá]s|ya ver[aá]s|amenaz[a-záéíóúñ]*|ley del hielo|no te vuelvo a hablar nunca|(echar|correr)(te|lo|la|le) de (la|mi) casa)(?![a-záéíóúñ])/i;
-  function violencia(s){
-    if (!s) return null;
-    var m = s.match(VIOLENCIA); if (!m) return null;
-    var i = m.index + m[1].length, antes = s.slice(Math.max(0, i - 24), i);
-    if (/\b(no|sin|nunca|jam[aá]s)\b(\s+[^\s]+){0,3}\s*$/i.test(antes) && !/pagar|arrepentir|ver[aá]s/i.test(m[2])) return null;
-    return m[2];
-  }
+  function pulir(s, citas){ return s ? quitaDescalificadores(s, citas) : ''; }
   function esInfinitivo(p){
     var pal = (String(p).trim().split(/\s+/)[0] || '').replace(/[^a-záéíóúñü]/gi, '');
     return /^[a-záéíóúñ]{2,}(ar|er|ir|ír)(me|te|le|lo|la|nos|les|los|las|se|melo|mela|telo|tela)?$/i.test(pal) && !NO_INF.test(pal);
   }
-  function notasComunes(citas, cambios){
+  function notasComunes(citas){
     var aj = [], vistos = {};
     citas.forEach(function(c){ var k = c.toLowerCase(); if (!c || vistos[k]) return; vistos[k] = 1;
       aj.push('Quité «' + c + '»: es una forma de restarte valor antes de decir lo tuyo, y el mensaje se entiende igual sin eso.'); });
-    if (cambios.length) aj.push(textoCambios(cambios));
     return aj;
   }
   function emocionesTexto(){
@@ -1071,90 +1336,124 @@ h2{font-size:26px;font-weight:700;letter-spacing:-.03em}
   }
 
   ARMADORES.no = function(){
-    var citas = [], cambios = [], extra = [];
+    var citas = [], extra = [];
     var x = minus(sinPunto(g('que_pide')));
     if (!x) return { error: 'Primero escribe qué te están pidiendo, empezando con un verbo.' };
+    var nx = normSeg(x);
+    if (/\b(tener|hacer) (relaciones|sexo|el amor)\b|\bsin condon\b|\bacostar(me|nos)\b|\b(fotos?|videos?) (intim|desnud|sin ropa|sexual)|\bdesnud/.test(nx)){
+      return { texto: 'No quiero ' + x + '. No es no.', ajustes: ['En esto no tienes que dar razones, ni alternativas, ni las gracias: basta con que no quieras.',
+        'Si insiste, te presiona, te amenaza o ya pasó sin que quisieras, eso es violencia sexual y no es tu culpa. Puedes llamar al 079, opción 1 (Línea de las Mujeres), a la Línea de la Vida, 800 911 2000, o al 911 si hay peligro.'] };
+    }
+    if (!esInfinitivo(x)) return { error: 'Empieza lo que te piden con un verbo, para que el mensaje se entienda. Por ejemplo: «prestarte dinero», «ir a la fiesta», «cuidar a los niños».' };
     var tono = g('tono') || 'Amable y breve', muy = tono.indexOf('Muy') === 0;
     var inicio = tono.indexOf('Amable') === 0 ? 'Gracias por pensar en mí.' : (muy ? 'Ya lo platicamos antes.' : '');
     var cuerpo = [muy ? 'Mi respuesta sigue siendo no: no voy a ' + x + '.' : 'Esta vez no voy a poder ' + x + '.'];
     var quitoDisc = false;
     if (g('dar_razon').indexOf('Sí') === 0 && g('razon')){
       var r = g('razon').replace(/\b(perd[oó]n(ame)?|lo siento( mucho)?|disc[uú]lpa(me)?)\b[,.!]?\s*/gi, function(){ quitoDisc = true; return ''; });
-      r = pulir(r, citas, cambios).replace(/^\s*(es que|lo que pasa es que)\s+/i, ''); if (sinPunto(r)) cuerpo.push(oracion(r));
+      r = pulir(r, citas).replace(/^\s*(es que|lo que pasa es que)\s+/i, ''); if (sinPunto(r)) cuerpo.push(oracion(r));
       if (g('razon').length > 140) extra.push('Sugerencia: tu razón es larga. En un no, una frase basta; cada explicación extra es algo que la otra persona puede discutir.');
     }
     if (g('alternativa_si').indexOf('Sí') === 0 && g('alternativa')){
-      var al = sinPunto(pulir(g('alternativa'), citas, cambios));
+      var al = sinPunto(pulir(g('alternativa'), citas));
       if (al) cuerpo.push(esInfinitivo(al) ? 'Lo que sí puedo es ' + minus(al) + '.' : 'Lo que sí puedo ofrecerte: ' + minus(al) + '.');
     }
-    var aj = notasComunes(citas, cambios);
+    var aj = notasComunes(citas);
     if (quitoDisc) aj.push('Quité las disculpas: al decir que no no estás haciendo nada malo, y disculparte de más le resta firmeza.');
     aj.push('Puse el no al principio y en una sola frase, para que no se pierda entre explicaciones.');
     return { texto: juntar(inicio, cuerpo, muy ? 'Ya lo decidí; gracias por respetarlo.' : 'Gracias por entender.'), ajustes: aj.concat(extra) };
   };
 
   ARMADORES.limite = function(){
-    var citas = [], cambios = [], sug = [];
+    var citas = [], sug = [];
     var h = g('hechos'), pe = g('peticion');
     if (!h && !pe) return { error: 'Primero escribe qué está pasando y qué necesitas en su lugar.' };
-    var vio = violencia(g('consecuencia')) || violencia(pe);
-    if (vio) return { error: 'Lo que escribiste («' + vio + '») suena a castigo, amenaza o agresión. La violencia, la agresión y el castigo no son límites. ' +
-      'Cámbialo por algo que dependa de ti y te cuide, por ejemplo: «me voy a retirar», «no voy a contestar a esa hora» o «lo dejamos para otro día».' };
     var cuerpo = [], val = g('valoro');
-    if (val) cuerpo.push(oracion(pulir(val, citas, cambios)));
-    if (h) cuerpo.push(oracion(pulirH(h, citas, cambios)));
+    if (val) cuerpo.push(oracion(pulir(val, citas)));
+    if (h) cuerpo.push(oracion(pulir(h, citas)));
     var ef = g('efecto'), emo = emocionesTexto();
-    if (ef) cuerpo.push('Cuando pasa, ' + minus(sinPunto(pulir(ef, citas, cambios))) + '.');
+    if (ef) cuerpo.push('Cuando pasa, ' + minus(sinPunto(pulir(ef, citas))) + '.');
     if (emo) cuerpo.push(cap(emo) + '.');
-    if (pe) cuerpo.push(pedir(pulir(pe, citas, cambios)).t.replace(/\s*¿Te parece\?$/, ''));
+    if (pe) cuerpo.push(pedir(pulir(pe, citas)).t.replace(/\s*¿Te parece\?$/, ''));
     var co = g('consecuencia');
-    if (co){ var cc = sinPunto(pulir(co, citas, cambios)); cuerpo.push(/^si\s/i.test(cc) ? oracion(cc) : 'Si vuelve a pasar, ' + minus(cc) + '.'); }
+    if (co){ var cc = sinPunto(pulir(co, citas)); cuerpo.push(/^si\s/i.test(cc) ? oracion(cc) : 'Si vuelve a pasar, ' + minus(cc) + '.'); }
     var todo = [h, ef, pe].join(' ');
     if (/\b(eres|es)\s+(un |una |muy )?(desconsiderad|ego[ií]sta|groser|irresponsable|abusiv|floj|inmadur|ingrat)/i.test(todo))
       sug.push('Sugerencia: hay una etiqueta sobre cómo es la otra persona. Describe lo que hace («llegas sin avisar»), no cómo es: las etiquetas provocan defensa.');
     if (/\b(nunca m[aá]s|te vas a arrepentir|ya no te (voy a )?(habl|busc)|olv[ií]date de m[ií]|se acab[oó])/i.test(co))
       sug.push('Sugerencia: lo que harás suena más a castigo que a límite. Un límite describe cómo te vas a cuidar, sin amenazar.');
-    ['valoro', 'efecto', 'peticion'].forEach(function(k){ var a = absolutoQueja(g(k)); if (a) sug.push(textoAbsSug(a)); });
+    sug = sug.concat(sugAbsolutos(['hechos', 'efecto', 'peticion']));
     var t3 = sugTerceraTodo(['hechos', 'efecto']); if (t3) sug.push(t3);
-    var aj = notasComunes(citas, cambios);
+    var aj = notasComunes(citas);
     aj.push('Ordené el mensaje así: lo que valoras, lo que pasa, cómo te afecta, lo que pides y lo que harás si se repite.');
     return { texto: juntar('¿Tienes un momento? Quiero hablar contigo de algo importante para mí.', cuerpo,
                            val ? 'Gracias por escucharme.' : 'Te lo digo porque me importa que estemos bien.'), ajustes: aj.concat(sug) };
   };
 
+  // «¿Para quién es esta disculpa?»: con las cuatro respuestas decide si conviene enviarla, dudar o trabajarla en terapia.
+  function lecturaPerdon(){
+    var m = g('pq_motivo'), t = g('pq_tiempo'), h = g('pq_hoy'), d = g('pq_distancia');
+    if ([g('hice'), g('resp')].some(agredi)) return { listo: true, enviar: 'no', texto: 'Lo que describes es violencia. Una disculpa puede volverse parte del mismo ciclo si no va acompañada de un cambio sostenido, así que esta carta no se envía: llévala a terapia y trabaja primero en que no vuelva a pasar.' };
+    if (!m || !t || !h || !d) return { listo: false, texto: 'Responde las cuatro para seguir.' };
+    if (d === 'Sí' || d === 'Hay una orden de alejamiento') return { listo: true, enviar: 'no', texto: 'Te pidió distancia. Respetarla ya es una forma de reparar, y buscarle para disculparte la rompe. La hoja te ayuda a escribir una carta para trabajarla en terapia, sin enviarla.' };
+    if (m === 'Más para dejar de sentir culpa') return { listo: true, enviar: 'no', texto: 'Por lo que respondes, esta disculpa es sobre todo para ti. La culpa merece atención, pero no le toca a la otra persona aliviarla. La hoja te ayuda a escribir una carta para trabajarla en terapia, sin enviarla.' };
+    if (h === 'Ya rehízo su vida' && t === 'Hace años') return { listo: true, enviar: 'no', texto: 'Pasó hace años y esa persona ya rehízo su vida. Buscarla puede hacerla revivir algo que hoy no necesita. La hoja te ayuda a escribir una carta para trabajarla en terapia, sin enviarla.' };
+    if (h === 'Ya rehízo su vida' || h === 'No lo sé' || d === 'No lo sé' || m !== 'Para reparar') return { listo: true, enviar: 'duda', texto: 'Hay algo que todavía no está claro. Escribe tu disculpa y coméntala con tu terapeuta antes de decidir si la envías.' };
+    return { listo: true, enviar: 'si', texto: 'Parece una disculpa pensada para reparar. Sigue con la hoja.' };
+  }
+  HOOKS.perdon = function(){
+    var el = document.getElementById('refLectura'); if (!el) return;
+    var l = lecturaPerdon(); el.textContent = l.texto; el.className = 'ar-lectura ' + (l.listo ? 'ar-lectura--' + l.enviar : '');
+  };
+  var NIVEL = function(){ return ['intensidad_ahora', '«¿Qué tan fuerte es lo que siento ahora?»']; };
+  SEG = {
+    no: { pideNivel: NIVEL, pideMiedo: true, vive: ['razon', 'temor_no', 'costo_si', 'situacion'], agrede: ['alternativa'] },
+    limite: { propia: function(){ var c = g('consecuencia'); if (!c) return null;
+        if (/^Para que/.test(g('consec_para'))) return { tipo: 'castigo', frase: c };
+        return g('consec_para') ? null : { tipo: 'falta', texto: 'Antes de armar el mensaje, responde en el paso «Lo que haré»: ¿para qué es lo que harás?' }; }, pideNivel: NIVEL, pideMiedo: true, agrede: ['consecuencia'], exige: ['peticion', 'consecuencia'], amenaza: ['hechos', 'efecto', 'peticion', 'valoro'], vive: ['hechos', 'efecto', 'situacion'] },
+    perdon: { pideNivel: NIVEL, pideMiedo: true, propia: function(){ var t = [g('hice'), g('resp'), g('explicacion'), g('situacion')];
+      return t.some(violenciaSufrida) || seCulpa(t.join('. ')) ? { tipo: 'noculpa' } : null; }, amenaza: ['reparar', 'distinto', 'explicacion'] },
+    ayuda: { pideNivel: NIVEL, amenaza: ['necesidad', 'peticion'] }
+  };
   ARMADORES.perdon = function(){
-    var citas = [], cambios = [], sug = [];
+    var citas = [], sug = [];
     var hi = g('hice'), re = g('resp');
     if (!hi && !re) return { error: 'Primero escribe qué hiciste y de qué te haces responsable.' };
+    var lec = lecturaPerdon();
+    if (!lec.listo) return { error: 'Antes de armar la disculpa, responde las cuatro preguntas del inicio («¿Para quién es esta disculpa?»).' };
+    var noEnviar = lec.enviar === 'no';
     var cuerpo = [];
-    if (hi) cuerpo.push(oracion(pulir(hi, citas, cambios)));
-    var af = g('afecto'); if (af) cuerpo.push('Me imagino que ' + minus(sinPunto(pulir(af, citas, cambios))) + '.');
+    if (hi) cuerpo.push(oracion(pulir(hi, citas)));
+    var af = g('afecto'); if (af) cuerpo.push('Me imagino que ' + minus(sinPunto(pulir(af, citas))) + '.');
     if (re){
-      var rr = sinPunto(pulir(re, citas, cambios));
+      var rr = sinPunto(pulir(re, citas));
       cuerpo.push(/^me hago/i.test(rr) ? oracion(rr) : (/^de\s/i.test(rr) ? 'Me hago responsable ' + minus(rr) + '.' : 'Me hago responsable de esto: ' + minus(rr) + '.'));
     }
-    if (g('explicar').indexOf('Sí') === 0 && g('explicacion')) cuerpo.push(oracion(pulir(g('explicacion'), citas, cambios)));
+    if (g('explicar').indexOf('Sí') === 0 && g('explicacion')) cuerpo.push(oracion(pulir(g('explicacion'), citas)));
     var rp = g('reparar');
-    if (rp){ var rpp = sinPunto(pulir(rp, citas, cambios)); cuerpo.push(esInfinitivo(rpp) ? 'Para reparar, quiero ' + minus(rpp) + '.' : 'Para reparar, ' + minus(rpp) + '.'); }
-    var di = g('distinto'); if (di) cuerpo.push('De aquí en adelante, ' + minus(sinPunto(pulir(di, citas, cambios))) + '.');
+    if (rp){ var rpp = sinPunto(pulir(rp, citas)); cuerpo.push(esInfinitivo(rpp) ? 'Para reparar, quiero ' + minus(rpp) + '.' : 'Para reparar, ' + minus(rpp) + '.'); }
+    var di = g('distinto'); if (di) cuerpo.push('De aquí en adelante, ' + minus(sinPunto(pulir(di, citas))) + '.');
     var todo = [hi, re, g('explicacion')].join(' ');
     if (/\bpero\b/i.test([re, g('explicacion')].join(' '))) sug.push('Sugerencia: hay un «pero» en tu disculpa. Lo que va después de un «pero» suele borrar lo anterior; prueba quitarlo.');
     if (/\bsi (te |la |lo )?(ofend|molest|lastim|sentiste|hice sentir)/i.test(todo)) sug.push('Sugerencia: «si te ofendí» suena a que la otra persona exageró. Di directamente lo que hiciste.');
     if (/\b(es que|no fue mi intenci[oó]n|t[uú] tambi[eé]n|me provocaste)\b/i.test(todo)) sug.push('Sugerencia: hay frases que suenan a excusa («es que…», «no fue mi intención»). Tu intención importa, pero en una disculpa pesa más reconocer el efecto.');
     if (/\b(soy (lo peor|un desastre|una basura|horrible|p[eé]sim[oa]|un monstruo)|no merezco)\b/i.test(todo)) sug.push('Sugerencia: castigarte en el mensaje lleva la atención a tu culpa y no a la reparación. Hazte responsable de la acción, no de todo lo que eres.');
     var t3 = sugTerceraTodo(['hice', 'afecto']); if (t3) sug.push(t3);
-    var aj = notasComunes(citas, cambios);
+    var aj = notasComunes(citas);
     aj.push('La disculpa empieza por lo que hiciste y se hace responsable antes de explicar: reconocer la responsabilidad y ofrecer reparar es lo que más pesa.');
     if (!rp) aj.push('Sugerencia: falta una forma de reparar. Ofrecer algo concreto es de lo que más ayuda a que una disculpa funcione.');
+    if (noEnviar) return { texto: 'CARTA PARA TRABAJAR EN TERAPIA · NO SE ENVÍA\n\n' + juntaTodo('Quiero pedirte perdón por algo.', cuerpo.filter(Boolean).join(' '), ''),
+      ajustes: [lec.texto].concat(aj, sug), listo: 'Esta carta es para ti y para tu terapeuta. No la envíes.' };
+    if (lec.enviar === 'duda') sug.unshift(lec.texto);
     return { texto: juntar('Quiero pedirte perdón por algo.', cuerpo, '¿Hay algo más que necesites de mí para que esto quede bien?'), ajustes: aj.concat(sug) };
   };
 
   ARMADORES.ayuda = function(){
-    var citas = [], cambios = [], qm = [];
+    var citas = [], qm = [];
     var ne = g('necesidad'), pe = g('peticion');
     if (!ne && !pe) return { error: 'Primero escribe con qué necesitas ayuda o qué le pides.' };
     var quita = /\b(si no es (mucha )?molestia|perd[oó]n por (molestar(te)?|la molestia|pedirte esto)|s[eé] que es (una tonter[ií]a|poca cosa))\b[,.]?\s*/gi;
-    function pul(s){ return pulir(s.replace(quita, function(m){ qm.push(m.trim().replace(/[,.]$/, '')); return ''; }), citas, cambios); }
+    function pul(s){ return pulir(s.replace(quita, function(m){ qm.push(m.trim().replace(/[,.]$/, '')); return ''; }), citas); }
     var cuerpo = [];
     if (ne){ var n = sinPunto(pul(ne)); cuerpo.push(esInfinitivo(n) ? 'Necesito ayuda para ' + minus(n) + '.' : 'Necesito ayuda con esto: ' + minus(n) + '.'); }
     var pq = Array.isArray(state.por_que) ? state.por_que : [], raz = [];
@@ -1166,15 +1465,57 @@ h2{font-size:26px;font-weight:700;letter-spacing:-.03em}
     var fa = Array.isArray(state.facilitar) ? state.facilitar : [];
     if (fa.indexOf('Le ofrezco algo a cambio') > -1 && g('a_cambio')) cuerpo.push('A cambio, ' + minus(sinPunto(pul(g('a_cambio')))) + '.');
     if (fa.indexOf('Le dejo claro que puede decir que no') > -1) cuerpo.push('Si no puedes, no pasa nada; lo entiendo.');
-    var aj = notasComunes(citas, cambios);
+    var aj = notasComunes(citas);
     qm.forEach(function(c){ aj.push('Quité «' + c + '»: pedir ayuda no es molestar, y la otra persona conserva la libertad de decir que no.'); });
     if (fa.indexOf('Le digo cuánto tiempo toma') > -1 && !/\b(minuto|hora|rato|d[ií]a|semana)/i.test(pe))
       aj.push('Sugerencia: marcaste que le dirías cuánto tiempo toma, pero tu petición no lo menciona. Agrégalo («media hora», «un rato el sábado»).');
+    if (violenciaSufrida(ne) || violenciaSufrida(pe)) aj.unshift('Por lo que cuentas, además de esta persona te pueden ayudar el 079, opción 1 (Línea de las Mujeres), la Línea de la Vida, 800 911 2000, y el 911 si hay peligro.');
     aj.push('Convertí lo que pides en una petición directa: una petición concreta es más fácil de aceptar.');
     var inicio = g('medio') === 'Mensaje escrito' ? 'Hola, ¿cómo estás? Te escribo para pedirte un favor.' : '¿Tienes un momento? Quiero pedirte un favor.';
     return { texto: juntar(inicio, cuerpo, 'Gracias de antemano.'), ajustes: aj };
   };
 
+  var AMENAZA = /\b(voy|vamos|va) a (matar|pegar|golpear|partir|romper|madre|cachete|lastimar|hacer(te|le|les)? dano|ahorcar|buscar para pegar)|\b(te|le|lo|la) (mato|pego|golpeo|parto)\b|\bte vas a arrepentir\b|\bme las (vas|van) a pagar\b|\bte arrepentiras\b/;
+  function amenaza(s){
+    var t = normSeg(s), m = t.match(AMENAZA); if (!m) return null;
+    if (/\b(no|nunca|jamas)( [a-z]+){0,2} ?$/.test(t.slice(Math.max(0, m.index - 16), m.index)) || /^[a-z]* (el tiempo|el hambre)/.test(t.slice(m.index + m[0].length))) return null;
+    if (/\bme (voy|va) a?$/.test(t.slice(0, m.index + 5)) && !/(te|le|lo|la)\b/.test(m[0])) return null;
+    return { tipo: 'castigo', frase: fraseEn(s, t, m) };
+  }
+  function escritos(){
+    return Object.keys(state).filter(function(k){ return k.charAt(0) !== '_' && k !== 'bosquejo' && typeof state[k] === 'string'; }).map(function(k){ return state[k]; }).filter(Boolean);
+  }
+  function primero(keys, fn){ var r = null; (keys || []).some(function(k){ r = fn(g(k)); return !!r; }); return r; }
+  function pausaNecesaria(){
+    var todo = escritos(), firma = todo.join('|'), nivel = null;
+    if (g('a_salvo') === 'Sí' || /hacerme daño/.test(g('intensidad_ahora') + g('intensidad_nivel'))) return { tipo: 'riesgo', nivel: 'alto', dijo: true };
+    var ok = state._ok && state._ok.firma === firma ? state._ok.tipos : [];
+    todo.some(function(t){ var r = riesgoSuicida(t); if (r === 'alto'){ nivel = 'alto'; return true; } if (r) nivel = r; return false; });
+    if (nivel === 'alto' || (nivel && ok.indexOf('riesgo') < 0)) return { tipo: 'riesgo', nivel: nivel };
+    var cfg = SEG[LEVEL] || SEG._; if (!cfg) return null;
+    if (cfg.propia){ var p = cfg.propia(); if (p) return p; }
+    var x = primero(cfg.amenaza, amenaza) || primero(cfg.agrede, agresion) || primero(cfg.exige, control);
+    if (x) return x;
+    if (g('miedo') === 'Sí' && ok.indexOf('sufrida') < 0) return { tipo: 'sufrida', miedo: true };
+    x = ok.indexOf('posible') < 0 ? (primero(cfg.agrede, posible) || primero(cfg.exige, controlPosible)) : null;
+    if (x) return x;
+    var faltan = [];
+    if (cfg.pideNivel){ var nv = cfg.pideNivel(); if (!g(nv[0])) faltan.push(nv[1]); }
+    if (cfg.pideMiedo && !g('miedo')) faltan.push('«¿Te da miedo cómo pueda reaccionar esa persona?»');
+    if (faltan.length) return { tipo: 'falta', texto: 'Antes de armar el mensaje, responde ' + unirY(faltan) + '. Es un toque y sirve para cuidarte.' };
+    if ((cfg.vive || []).some(function(k){ return violenciaSufrida(g(k)); }) && ok.indexOf('sufrida') < 0) return { tipo: 'sufrida' };
+    return null;
+  }
+  var pausaEl = null;
+  // Al marcar que piensa en hacerse daño, la ayuda aparece justo ahí
+  function quitaAyuda(gr){ var s = gr.nextElementSibling; if (s && s.classList.contains('pausa')) s.remove(); }
+  function ayudaAqui(gr){ quitaAyuda(gr); var d = document.createElement('div'); d.className = 'pausa on'; d.setAttribute('role', 'alert');
+    d.innerHTML = pausaHtml({ tipo: 'riesgo', nivel: 'alto', dijo: true }); gr.parentNode.insertBefore(d, gr.nextSibling); d.scrollIntoView({ block: 'start' }); }
+  function pintaPausa(p){
+    if (!pausaEl) return;
+    pausaEl.innerHTML = p ? pausaHtml(p) : ''; pausaEl.classList.toggle('on', !!p);
+    if (p){ if (msg) msg.textContent = ''; pausaEl.scrollIntoView({ block: 'start' }); }
+  }
   function armar(){ var f = ARMADORES[LEVEL] || ARMADORES._ || armarDecirlo; return postArmar(f()); }
   function escH(s){ return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
   var ba = null, bc = null, tb = null, msg = null, conf = null, ajEl = null, pendiente = null, prodEl = null;
@@ -1195,6 +1536,14 @@ h2{font-size:26px;font-weight:700;letter-spacing:-.03em}
   function bindBosquejo(){
   ba = document.getElementById('btnArmar'); bc = document.getElementById('btnCopiar');
   tb = document.getElementById('bosquejo'); msg = document.getElementById('bosqMsg');
+  pausaEl = document.createElement('div'); pausaEl.className = 'pausa'; pausaEl.id = 'pausa'; pausaEl.setAttribute('role', 'alert');
+  var bh = hoja.querySelector('.bosq-head'); if (bh) bh.parentNode.insertBefore(pausaEl, bh.nextSibling);
+  pausaEl.addEventListener('click', function(e){
+    var s = e.target.closest('[data-seguir]'); if (!s) return;
+    var firma = escritos().join('|');
+    if (!state._ok || state._ok.firma !== firma) state._ok = { firma: firma, tipos: [] };
+    state._ok.tipos.push(s.dataset.seguir); save(); pintaPausa(null); if (ba) ba.click();
+  });
   conf = document.getElementById('bosqConfirm'); ajEl = document.getElementById('bosqAjustes'); pendiente = null;
   prodEl = document.getElementById('prodVista');
   var bsp = document.getElementById('btnSoloProducto');
@@ -1207,6 +1556,9 @@ h2{font-size:26px;font-weight:700;letter-spacing:-.03em}
   if (ba){
     pintaAjustes(state._ajustes); pintaProducto(state._html);
     ba.addEventListener('click', function(){
+      var pn = pausaNecesaria();
+      if (pn && pn.tipo === 'falta'){ pintaPausa(null); msg.textContent = pn.texto; return; }
+      pintaPausa(pn); if (pn) return;
       var r = armar();
       if (!r || r.error){ msg.textContent = (r && r.error) || 'Primero responde al menos «¿Qué pasó?», la frase más importante o lo que pides.'; return; }
       var actual = tb.value.trim();
@@ -1217,6 +1569,9 @@ h2{font-size:26px;font-weight:700;letter-spacing:-.03em}
     document.getElementById('bosqNo').addEventListener('click', function(){ conf.classList.remove('on'); });
     bc.addEventListener('click', function(){
       var t = tb.value; if (!t.trim()){ msg.textContent = 'Todavía no hay nada que copiar.'; return; }
+      // lo que se escribió o cambió directamente en la caja también se revisa
+      var rc = riesgoSuicida(t) === 'alto' ? { tipo: 'riesgo', nivel: 'alto' } : ((SEG[LEVEL] || SEG._ || {}).amenaza ? amenaza(t) : null);
+      pintaPausa(rc); if (rc) return;
       function ok(){ msg.textContent = 'Copiado. Ya lo puedes pegar en tu mensaje.'; }
       function viejo(){
         // iPhone: select() no siempre abarca todo el texto; se fuerza el rango completo.
@@ -1238,6 +1593,13 @@ h2{font-size:26px;font-weight:700;letter-spacing:-.03em}
   document.getElementById('tbSi').addEventListener('click', function(){
     var ej = state._sinEjemplos; state = { _sinEjemplos: ej }; applyAll(); save(); tc.classList.remove('on');
     if (msg) msg.textContent = '';
+    pintaPausa(null); if (HOOKS[LEVEL]) HOOKS[LEVEL](); if (LEVEL) irPaso(0);
+  });
+  var tbTodo = document.getElementById('tbTodo');
+  if (tbTodo) tbTodo.addEventListener('click', function(){
+    try { Object.keys(localStorage).forEach(function(k){ if (k.indexOf(PREFIJO + '-') === 0) localStorage.removeItem(k); }); } catch(e) {}
+    tc.classList.remove('on'); state = {}; KEY = null; LEVEL = null;
+    if (location.hash.length > 1) location.hash = ''; else ruta();
   });
 
   // ---- Exportar a Word
@@ -1304,6 +1666,7 @@ h2{font-size:26px;font-weight:700;letter-spacing:-.03em}
     var H2 = function(t){ return '<h2 style="color:#0B4F4A;font-size:15pt;border-bottom:1.5pt solid #D9532C;padding-bottom:2pt;margin-top:18pt">' + t + '</h2>'; };
     if (hoja.querySelector('.marco-txt')) b += H2('Por qué funciona');
     $h('.marco-txt p').forEach(function(p){ b += '<p>' + esc(p.textContent) + '</p>'; });
+    $h('.ar-q').forEach(function(q, i){ if (!i) b += H2(esc(hoja.querySelector('.ar-tit').textContent)); b += P('pr', '<b>' + esc(q.querySelector('b').textContent) + '</b>') + ser(q); });
     var casoEl = hoja.querySelector('.caso p');
     if (!state._sinEjemplos && casoEl) b += P('ej', '<b>Caso del ejemplo.</b> ' + esc(casoEl.textContent));
     $h('.paso').forEach(function(ps){
@@ -1334,6 +1697,42 @@ h2{font-size:26px;font-weight:700;letter-spacing:-.03em}
     setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 800);
   });
 
+  // ---- Una parte a la vez
+  var modo = null; try { modo = localStorage.getItem(PREFIJO + '-modo'); } catch(e) {}
+  if (modo !== 'uno' && modo !== 'todo') modo = window.innerWidth <= 720 ? 'uno' : 'todo';
+  var nPant = 0, pant = 0, btnModo = document.getElementById('btnModo'), navP = document.getElementById('navPasos');
+  function preparaPasos(){
+    var i = 0;
+    Array.prototype.forEach.call(hoja.children, function(el){
+      if (el.classList.contains('paso')) el._p = ++i; else el._p = i ? 'fin' : 0;
+    });
+    nPant = i; pant = Math.max(0, Math.min(nPant, parseInt(state._pant || 0, 10) || 0));
+  }
+  function pintaPasos(mover){
+    var uno = modo === 'uno' && !!LEVEL;
+    document.body.classList.toggle('uno', uno);
+    if (navP) navP.hidden = !uno;
+    document.body.classList.toggle('en-medio', uno && pant > 0 && pant < nPant);
+    if (btnModo){ btnModo.hidden = !LEVEL; btnModo.textContent = uno ? 'Ver todo junto' : 'Ver paso a paso'; }
+    Array.prototype.forEach.call(hoja.children, function(el){
+      var suyo = el._p === 'fin' ? nPant : (el._p === undefined ? 0 : el._p);
+      el.classList.toggle('fuera', uno && suyo !== pant);
+    });
+    if (!uno) return;
+    document.getElementById('npCuenta').textContent = pant === 0 ? 'Inicio' : pant + ' de ' + nPant;
+    document.getElementById('npAnt').disabled = pant === 0;
+    var sig = document.getElementById('npSig'); sig.textContent = pant === 0 ? 'Empezar' : 'Siguiente'; sig.disabled = pant >= nPant;
+    $h('textarea.campo').forEach(autosize);
+    if (mover) window.scrollTo(0, pant === 0 ? 0 : Math.max(0, hoja.getBoundingClientRect().top + window.scrollY));
+  }
+  function irPaso(n){ pant = Math.max(0, Math.min(nPant, n)); state._pant = pant; save(); pintaPasos(true); }
+  document.getElementById('npAnt').addEventListener('click', function(){ irPaso(pant - 1); });
+  document.getElementById('npSig').addEventListener('click', function(){ irPaso(pant + 1); });
+  if (btnModo) btnModo.addEventListener('click', function(){
+    modo = modo === 'uno' ? 'todo' : 'uno'; try { localStorage.setItem(PREFIJO + '-modo', modo); } catch(e) {}
+    pintaPasos(true);
+  });
+
   // ---- Pantalla para elegir versión y cambio entre versiones
   function hayGuardado(n){
     var st = leer(n);
@@ -1355,7 +1754,9 @@ h2{font-size:26px;font-weight:700;letter-spacing:-.03em}
     hoja.hidden = false; if (selector) selector.hidden = true;
     if (tbTit) tbTit.textContent = NIVELES.length > 1 ? TITULO + ' · ' + info.nombre : TITULO;
     var tcf = document.getElementById('tbConfirm'); if (tcf) tcf.classList.remove('on');
-    espejos(); bindTimer(); bindBosquejo(); applyAll();
+    espejos(); bindTimer(); bindBosquejo(); applyAll(); avisoIos(hoja);
+    if (HOOKS[n]) HOOKS[n]();
+    preparaPasos(); pintaPasos(false);
     window.scrollTo(0, 0);
   }
   function mostrarSelector(){
@@ -1364,7 +1765,7 @@ h2{font-size:26px;font-weight:700;letter-spacing:-.03em}
     LEVEL = null; KEY = null; state = {};
     hoja.hidden = true; hoja.innerHTML = '';
     selector.hidden = false;
-    document.body.className = 'en-selector';
+    document.body.className = 'en-selector'; pintaPasos(false); avisoIos(selector);
     if (tbTit) tbTit.textContent = TITULO;
     $all('[data-elegir]', selector).forEach(function(b){
       var hay = hayGuardado(b.dataset.elegir);
